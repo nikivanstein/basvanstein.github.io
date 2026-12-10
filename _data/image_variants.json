@@ -458,6 +458,108 @@
   ],
   "hash": "f54f8d0fc42dc025aadd0782802e68c2396f8e30"
  },
+ "/img/llamea/llamea-lace-final.png": {
+  "width": 600,
+  "height": 300,
+  "type": "image/jpeg",
+  "src": "/images/optimized/img/llamea/llamea-lace-final-600.jpg",
+  "webp": "/images/optimized/img/llamea/llamea-lace-final-320.webp 320w, /images/optimized/img/llamea/llamea-lace-final-480.webp 480w, /images/optimized/img/llamea/llamea-lace-final-600.webp 600w",
+  "files": [
+   "images/optimized/img/llamea/llamea-lace-final-320.webp",
+   "images/optimized/img/llamea/llamea-lace-final-480.webp",
+   "images/optimized/img/llamea/llamea-lace-final-600.webp",
+   "images/optimized/img/llamea/llamea-lace-final-600.jpg"
+  ],
+  "hash": "0d1370fe3c9d1359c0809544528c155675662843"
+ },
+ "/img/llamea/llamea-mobo-final.png": {
+  "width": 600,
+  "height": 300,
+  "type": "image/jpeg",
+  "src": "/images/optimized/img/llamea/llamea-mobo-final-600.jpg",
+  "webp": "/images/optimized/img/llamea/llamea-mobo-final-320.webp 320w, /images/optimized/img/llamea/llamea-mobo-final-480.webp 480w, /images/optimized/img/llamea/llamea-mobo-final-600.webp 600w",
+  "files": [
+   "images/optimized/img/llamea/llamea-mobo-final-320.webp",
+   "images/optimized/img/llamea/llamea-mobo-final-480.webp",
+   "images/optimized/img/llamea/llamea-mobo-final-600.webp",
+   "images/optimized/img/llamea/llamea-mobo-final-600.jpg"
+  ],
+  "hash": "6e7b25cef2531971bfb0bf8298c5fbce5344fba4"
+ },
+ "/img/llamea/llamea-opbench.png": {
+  "width": 600,
+  "height": 300,
+  "type": "image/jpeg",
+  "src": "/images/optimized/img/llamea/llamea-opbench-600.jpg",
+  "webp": "/images/optimized/img/llamea/llamea-opbench-320.webp 320w, /images/optimized/img/llamea/llamea-opbench-480.webp 480w, /images/optimized/img/llamea/llamea-opbench-600.webp 600w",
+  "files": [
+   "images/optimized/img/llamea/llamea-opbench-320.webp",
+   "images/optimized/img/llamea/llamea-opbench-480.webp",
+   "images/optimized/img/llamea/llamea-opbench-600.webp",
+   "images/optimized/img/llamea/llamea-opbench-600.jpg"
+  ],
+  "hash": "67b149af10060d2ff3104f1e6170614aa958a69b"
+ },
+ "/img/llamea/llamea-priors-final.png": {
+  "width": 600,
+  "height": 300,
+  "type": "image/png",
+  "src": "/images/optimized/img/llamea/llamea-priors-final-600.png",
+  "webp": "/images/optimized/img/llamea/llamea-priors-final-320.webp 320w, /images/optimized/img/llamea/llamea-priors-final-480.webp 480w, /images/optimized/img/llamea/llamea-priors-final-600.webp 600w",
+  "files": [
+   "images/optimized/img/llamea/llamea-priors-final-320.webp",
+   "images/optimized/img/llamea/llamea-priors-final-480.webp",
+   "images/optimized/img/llamea/llamea-priors-final-600.webp",
+   "images/optimized/img/llamea/llamea-priors-final-600.png"
+  ],
+  "hash": "fd6b05bd6b4fe03b02ca1c90d71760cbe9bd76e1"
+ },
+ "/img/llamea/llamea-problems.png": {
+  "width": 1200,
+  "height": 600,
+  "type": "image/png",
+  "src": "/images/optimized/img/llamea/llamea-problems-1200.png",
+  "webp": "/images/optimized/img/llamea/llamea-problems-320.webp 320w, /images/optimized/img/llamea/llamea-problems-480.webp 480w, /images/optimized/img/llamea/llamea-problems-640.webp 640w, /images/optimized/img/llamea/llamea-problems-960.webp 960w, /images/optimized/img/llamea/llamea-problems-1200.webp 1200w",
+  "files": [
+   "images/optimized/img/llamea/llamea-problems-320.webp",
+   "images/optimized/img/llamea/llamea-problems-480.webp",
+   "images/optimized/img/llamea/llamea-problems-640.webp",
+   "images/optimized/img/llamea/llamea-problems-960.webp",
+   "images/optimized/img/llamea/llamea-problems-1200.webp",
+   "images/optimized/img/llamea/llamea-problems-1200.png"
+  ],
+  "hash": "f661c4abcc07973591a0439903833e2903a7cefa"
+ },
+ "/img/llamea/llamea-proxy.png": {
+  "width": 1200,
+  "height": 600,
+  "type": "image/png",
+  "src": "/images/optimized/img/llamea/llamea-proxy-1200.png",
+  "webp": "/images/optimized/img/llamea/llamea-proxy-320.webp 320w, /images/optimized/img/llamea/llamea-proxy-480.webp 480w, /images/optimized/img/llamea/llamea-proxy-640.webp 640w, /images/optimized/img/llamea/llamea-proxy-960.webp 960w, /images/optimized/img/llamea/llamea-proxy-1200.webp 1200w",
+  "files": [
+   "images/optimized/img/llamea/llamea-proxy-320.webp",
+   "images/optimized/img/llamea/llamea-proxy-480.webp",
+   "images/optimized/img/llamea/llamea-proxy-640.webp",
+   "images/optimized/img/llamea/llamea-proxy-960.webp",
+   "images/optimized/img/llamea/llamea-proxy-1200.webp",
+   "images/optimized/img/llamea/llamea-proxy-1200.png"
+  ],
+  "hash": "a4a9ca3f5fa0b81aaebedff3fd137f4f181e4fe4"
+ },
+ "/img/llamea/llamea-sage-final.png": {
+  "width": 600,
+  "height": 300,
+  "type": "image/png",
+  "src": "/images/optimized/img/llamea/llamea-sage-final-600.png",
+  "webp": "/images/optimized/img/llamea/llamea-sage-final-320.webp 320w, /images/optimized/img/llamea/llamea-sage-final-480.webp 480w, /images/optimized/img/llamea/llamea-sage-final-600.webp 600w",
+  "files": [
+   "images/optimized/img/llamea/llamea-sage-final-320.webp",
+   "images/optimized/img/llamea/llamea-sage-final-480.webp",
+   "images/optimized/img/llamea/llamea-sage-final-600.webp",
+   "images/optimized/img/llamea/llamea-sage-final-600.png"
+  ],
+  "hash": "7e03b86ce56f6f667135693b55854c38274f9a02"
+ },
  "/img/llamea/llamea1.png": {
   "width": 600,
   "height": 300,

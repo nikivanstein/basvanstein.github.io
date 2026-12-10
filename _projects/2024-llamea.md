@@ -123,6 +123,34 @@ The research on LLaMEA and generated algorithms from LLaMEA have won the followi
     </article>
   </div>
 
+  <div class="grid__item">
+    <article class="archive__item" itemscope="" itemtype="http://schema.org/CreativeWork">
+      <div class="archive__item-teaser">
+        <a href="https://arxiv.org/abs/2601.21511" target="_blank" rel="permalink">
+          {% include img.html src="/img/llamea/llamea-sage-final.png" alt="LLaMEA-SAGE: Guiding Automated Algorithm Design with Structural Feedback from Explainable AI" sizes="(max-width: 600px) 100vw, 170px" %}
+        </a>
+      </div>
+      <h2 class="archive__item-title" itemprop="headline">
+        <a href="https://arxiv.org/abs/2601.21511" target="_blank" rel="permalink">LLaMEA-SAGE</a>
+      </h2>
+      <p class="archive__item-excerpt" itemprop="description">Guiding automated algorithm design with structural feedback from explainable AI.</p>
+    </article>
+  </div>
+
+  <div class="grid__item">
+    <article class="archive__item" itemscope="" itemtype="http://schema.org/CreativeWork">
+      <div class="archive__item-teaser">
+        <a href="https://arxiv.org/abs/2607.08791" target="_blank" rel="permalink">
+          {% include img.html src="/img/llamea/llamea-mobo-final.png" alt="LLM-Driven Evolutionary Generation of Multi-Objective Bayesian Optimization Algorithms" sizes="(max-width: 600px) 100vw, 170px" %}
+        </a>
+      </div>
+      <h2 class="archive__item-title" itemprop="headline">
+        <a href="https://arxiv.org/abs/2607.08791" target="_blank" rel="permalink">Multi-Objective BO</a>
+      </h2>
+      <p class="archive__item-excerpt" itemprop="description">LLM-driven evolutionary generation of multi-objective Bayesian optimization algorithms.</p>
+    </article>
+  </div>
+
 </div>
 
 <h3 style="clear:both">Benchmarking and Analysis</h3>
@@ -170,6 +198,34 @@ The research on LLaMEA and generated algorithms from LLaMEA have won the followi
     </article>
   </div>
 
+  <div class="grid__item">
+    <article class="archive__item" itemscope="" itemtype="http://schema.org/CreativeWork">
+      <div class="archive__item-teaser">
+        <a href="https://arxiv.org/abs/2603.02792" target="_blank" rel="permalink">
+          {% include img.html src="/img/llamea/llamea-priors-final.png" alt="From Heuristic Selection to Automated Algorithm Design: LLMs Benefit from Strong Priors" sizes="(max-width: 600px) 100vw, 170px" %}
+        </a>
+      </div>
+      <h2 class="archive__item-title" itemprop="headline">
+        <a href="https://arxiv.org/abs/2603.02792" target="_blank" rel="permalink">LLMs Benefit from Strong Priors</a>
+      </h2>
+      <p class="archive__item-excerpt" itemprop="description">From heuristic selection to automated algorithm design.</p>
+    </article>
+  </div>
+
+  <div class="grid__item">
+    <article class="archive__item" itemscope="" itemtype="http://schema.org/CreativeWork">
+      <div class="archive__item-teaser">
+        <a href="https://arxiv.org/abs/2612.11438" target="_blank" rel="permalink">
+          {% include img.html src="/img/llamea/llamea-opbench.png" alt="LLM-OpBench: Efficient Benchmarking and Selection of LLM Operators for Automated Algorithm Design" sizes="(max-width: 600px) 100vw, 170px" %}
+        </a>
+      </div>
+      <h2 class="archive__item-title" itemprop="headline">
+        <a href="https://arxiv.org/abs/2612.11438" target="_blank" rel="permalink">LLM-OpBench</a>
+      </h2>
+      <p class="archive__item-excerpt" itemprop="description">Efficient benchmarking and selection of LLM operators for automated algorithm design.</p>
+    </article>
+  </div>
+
 </div>
 
 <h3 style="clear:both">Real World Applications</h3>
@@ -186,6 +242,48 @@ The research on LLaMEA and generated algorithms from LLaMEA have won the followi
         <a href="https://dl.acm.org/doi/10.1145/3712255.3734288" target="_blank" rel="permalink">Optimizing Photonic Structures</a>
       </h2>
       <p class="archive__item-excerpt" itemprop="description">Large language model driven algorithm discovery for photonic structure optimization.</p>
+    </article>
+  </div>
+
+  <div class="grid__item">
+    <article class="archive__item" itemscope="" itemtype="http://schema.org/CreativeWork">
+      <div class="archive__item-teaser">
+        <a href="https://arxiv.org/abs/2602.04529" target="_blank" rel="permalink">
+          {% include img.html src="/img/llamea/llamea-proxy.png" alt="Landscape-aware Automated Algorithm Design: An Efficient Framework for Real-world Optimization" sizes="(max-width: 600px) 100vw, 170px" %}
+        </a>
+      </div>
+      <h2 class="archive__item-title" itemprop="headline">
+        <a href="https://arxiv.org/abs/2602.04529" target="_blank" rel="permalink">Landscape-aware AAD</a>
+      </h2>
+      <p class="archive__item-excerpt" itemprop="description">An efficient framework for automated algorithm design on real-world optimization problems.</p>
+    </article>
+  </div>
+
+  <div class="grid__item">
+    <article class="archive__item" itemscope="" itemtype="http://schema.org/CreativeWork">
+      <div class="archive__item-teaser">
+        <a href="https://arxiv.org/abs/2601.18846" target="_blank" rel="permalink">
+          {% include img.html src="/img/llamea/llamea-problems.png" alt="LLM Driven Design of Continuous Optimization Problems with Controllable High-level Properties" sizes="(max-width: 600px) 100vw, 170px" %}
+        </a>
+      </div>
+      <h2 class="archive__item-title" itemprop="headline">
+        <a href="https://arxiv.org/abs/2601.18846" target="_blank" rel="permalink">Designing Optimization Problems</a>
+      </h2>
+      <p class="archive__item-excerpt" itemprop="description">LLM-driven design of continuous optimization problems with controllable high-level properties.</p>
+    </article>
+  </div>
+
+  <div class="grid__item">
+    <article class="archive__item" itemscope="" itemtype="http://schema.org/CreativeWork">
+      <div class="archive__item-teaser">
+        <a href="https://arxiv.org/abs/2608.16416" target="_blank" rel="permalink">
+          {% include img.html src="/img/llamea/llamea-lace-final.png" alt="Evolving Executable Pipeline Programs for AutoML with Language Models" sizes="(max-width: 600px) 100vw, 170px" %}
+        </a>
+      </div>
+      <h2 class="archive__item-title" itemprop="headline">
+        <a href="https://arxiv.org/abs/2608.16416" target="_blank" rel="permalink">AutoML Pipeline Programs</a>
+      </h2>
+      <p class="archive__item-excerpt" itemprop="description">Evolving executable pipeline programs for AutoML with language models.</p>
     </article>
   </div>
 
