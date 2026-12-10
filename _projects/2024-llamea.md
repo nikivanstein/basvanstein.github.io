@@ -170,6 +170,20 @@ The research on LLaMEA and generated algorithms from LLaMEA have won the followi
     </article>
   </div>
 
+  <div class="grid__item">
+    <article class="archive__item" itemscope="" itemtype="http://schema.org/CreativeWork">
+      <div class="archive__item-teaser">
+        <a href="https://arxiv.org/abs/2612.11438" target="_blank" rel="permalink">
+          {% include img.html src="/img/llamea/llamea-opbench.png" alt="LLM-OpBench: Efficient Benchmarking and Selection of LLM Operators for Automated Algorithm Design" sizes="(max-width: 600px) 100vw, 170px" %}
+        </a>
+      </div>
+      <h2 class="archive__item-title" itemprop="headline">
+        <a href="https://arxiv.org/abs/2612.11438" target="_blank" rel="permalink">LLM-OpBench</a>
+      </h2>
+      <p class="archive__item-excerpt" itemprop="description">Efficient benchmarking and selection of LLM operators for automated algorithm design.</p>
+    </article>
+  </div>
+
 </div>
 
 <h3 style="clear:both">Real World Applications</h3>
