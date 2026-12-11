@@ -1,0 +1,660 @@
+source,target,weight,pub_ids
+Anna V. Kononova,Thomas Bäck,33,P046;P053;P054;P056;P058;P059;P064;P066;P070;P077;P078;P079;P086;P095;P096;P099;P100;P107;P111;P118;P124;P132;P133;P135;P136;P137;P140;P144;P147;P160;P166;P171;P176
+Qi Huang,Thomas Bäck,13,P046;P057;P065;P106;P141;P142;P150;P156;P158;P159;P171;P173;P174
+Roy de Winter,Thomas Bäck,12,P016;P027;P033;P041;P046;P048;P054;P058;P067;P068;P079;P082
+Anna V. Kononova,Diederick Vermetten,11,P034;P038;P042;P045;P051;P053;P054;P064;P091;P103;P144
+Hao Wang,Thomas Bäck,11,P002;P006;P008;P009;P010;P012;P013;P015;P020;P025;P054
+Elena Raponi,Thomas Bäck,10,P043;P073;P106;P109;P112;P119;P134;P149;P152;P154
+Stefan Menzel,Thomas Bäck,8,P018;P019;P022;P024;P031;P032;P035;P049
+Bernhard Sendhoff,Thiago Rios,8,P018;P019;P022;P024;P031;P032;P035;P049
+Bernhard Sendhoff,Thomas Bäck,8,P018;P019;P022;P024;P031;P032;P035;P049
+Thiago Rios,Thomas Bäck,8,P018;P019;P022;P024;P031;P032;P035;P049
+Bernhard Sendhoff,Stefan Menzel,8,P018;P019;P022;P024;P031;P032;P035;P049
+Stefan Menzel,Thiago Rios,8,P018;P019;P022;P024;P031;P032;P035;P049
+Furong Ye,Thomas Bäck,8,P054;P141;P142;P144;P146;P153;P159;P178
+Anna V. Kononova,Kirill Antonov,7,P054;P056;P059;P066;P077;P086;P133
+Fu Xing Long,Thomas Bäck,7,P040;P052;P053;P079;P080;P085;P098
+Sofoklis Kitharidis,Thomas Bäck,7,P122;P125;P142;P145;P153;P156;P163
+Michael T.M. Emmerich,Thomas Bäck,7,P002;P006;P008;P012;P013;P023;P026
+Kirill Antonov,Thomas Bäck,7,P054;P056;P059;P066;P077;P086;P133
+Diederick Vermetten,Thomas Bäck,6,P053;P054;P064;P083;P087;P144
+Matthijs van Leeuwen,Thomas Bäck,6,P005;P009;P150;P158;P173;P174
+Haoran Yin,Thomas Bäck,6,P096;P099;P100;P111;P135;P144
+Anna V. Kononova,Haoran Yin,6,P096;P099;P100;P111;P135;P144
+Fu Xing Long,Peter Krause,5,P040;P052;P080;P085;P098
+Peter Krause,Thomas Bäck,5,P040;P052;P080;P085;P098
+Patricia Wollstadt,Thomas Bäck,5,P018;P022;P024;P032;P049
+Patricia Wollstadt,Thiago Rios,5,P018;P022;P024;P032;P049
+Qi Huang,Zhong Li,5,P120;P150;P158;P173;P174
+Anna V. Kononova,Fabio Caraffini,5,P029;P034;P038;P042;P051
+Matthijs van Leeuwen,Zhong Li,5,P120;P150;P158;P173;P174
+Matthijs van Leeuwen,Qi Huang,5,P120;P150;P158;P173;P174
+Patricia Wollstadt,Stefan Menzel,5,P018;P022;P024;P032;P049
+Markus Gitterle,Thomas Bäck,5,P040;P052;P080;P085;P098
+Lincen Yang,Matthijs van Leeuwen,5,P120;P150;P158;P173;P174
+Anna V. Kononova,Roy de Winter,5,P046;P054;P058;P069;P079
+Lincen Yang,Zhong Li,5,P120;P150;P158;P173;P174
+Lincen Yang,Qi Huang,5,P120;P150;P158;P173;P174
+Moritz Frenzel,Peter Krause,5,P040;P052;P080;P085;P098
+Moritz Frenzel,Thomas Bäck,5,P040;P052;P080;P085;P098
+Fu Xing Long,Markus Gitterle,5,P040;P052;P080;P085;P098
+Fu Xing Long,Moritz Frenzel,5,P040;P052;P080;P085;P098
+Markus Gitterle,Moritz Frenzel,5,P040;P052;P080;P085;P098
+Thomas Bäck,Wojtek Kowalczyk,5,P002;P003;P006;P008;P015
+Bernhard Sendhoff,Patricia Wollstadt,5,P018;P022;P024;P032;P049
+Hao Wang,Michael T.M. Emmerich,5,P002;P006;P008;P012;P013
+Markus Gitterle,Peter Krause,5,P040;P052;P080;P085;P098
+Hao Wang,Wojtek Kowalczyk,4,P002;P006;P008;P015
+Thomas Bäck,Zhong Li,4,P150;P158;P173;P174
+Lincen Yang,Thomas Bäck,4,P150;P158;P173;P174
+Diederick Vermetten,Fabio Caraffini,4,P034;P038;P042;P051
+Alexander Zeiser,Thomas Bäck,4,P030;P044;P050;P055
+Aske Plaat,Thomas Bäck,4,P107;P137;P138;P140
+Annie Wong,Aske Plaat,4,P107;P127;P137;P140
+Furong Ye,Qi Huang,3,P141;P142;P159
+Anna V. Kononova,Teus Tukker,3,P059;P077;P133
+Michael T.M. Emmerich,Wojtek Kowalczyk,3,P002;P006;P008
+Kirill Antonov,Teus Tukker,3,P059;P077;P133
+Christiaan Lamers,Thomas Bäck,3,P060;P110;P139
+Anna V. Kononova,Tiago Botari,3,P059;P077;P133
+Ahmed Nabil Belbachir,Thomas Bäck,3,P060;P110;P139
+Christian Internò,Thomas Bäck,3,P073;P112;P149
+Christian Internò,Markus Olhofer,3,P073;P112;P149
+Barbara Hammer,Christian Internò,3,P073;P112;P149
+Barbara Hammer,Markus Olhofer,3,P073;P112;P149
+Barbara Hammer,Elena Raponi,3,P073;P112;P149
+Christian Internò,Elena Raponi,3,P073;P112;P149
+Barbara Hammer,Yaochu Jin,3,P073;P112;P149
+André Thomaser,Anna V. Kononova,3,P070;P078;P079
+Barbara Hammer,Thomas Bäck,3,P073;P112;P149
+Thomas Bäck,Tiago Botari,3,P059;P077;P133
+Ahmed Nabil Belbachir,Christiaan Lamers,3,P060;P110;P139
+Teus Tukker,Thomas Bäck,3,P059;P077;P133
+Markus Olhofer,Thomas Bäck,3,P073;P112;P149
+André Thomaser,Thomas Bäck,3,P070;P078;P079
+Elena Raponi,Markus Olhofer,3,P073;P112;P149
+Christian Internò,Yaochu Jin,3,P073;P112;P149
+Adrian König,Elena Raponi,3,P106;P119;P152
+Adrian König,Thomas Bäck,3,P106;P119;P152
+Thomas Bäck,Tobias Preintner,3,P106;P119;P152
+Anna V. Kononova,Annie Wong,3,P107;P137;P140
+Anna V. Kononova,Aske Plaat,3,P107;P137;P140
+Annie Wong,Thomas Bäck,3,P107;P137;P140
+Adrian König,Tobias Preintner,3,P106;P119;P152
+Kirill Antonov,Tiago Botari,3,P059;P077;P133
+Teus Tukker,Tiago Botari,3,P059;P077;P133
+Roman Kalkreuth,Thomas Bäck,3,P053;P054;P066
+Thomas Bäck,Yaochu Jin,3,P073;P112;P149
+Markus Olhofer,Yaochu Jin,3,P073;P112;P149
+Anna V. Kononova,Roman Kalkreuth,3,P053;P054;P066
+Elena Raponi,Yaochu Jin,3,P073;P112;P149
+Elena Raponi,Tobias Preintner,3,P106;P119;P152
+Anna V. Kononova,Fu Xing Long,3,P045;P053;P079
+Moritz Seiler,Thomas Bäck,2,P130;P176
+Furong Ye,Sofoklis Kitharidis,2,P142;P153
+Qi Huang,Sofoklis Kitharidis,2,P142;P156
+Francesca Da Ros,Thomas Bäck,2,P138;P176
+Bernd Wagner,Thomas Bäck,2,P153;P171
+Michael T.M. Emmerich,Yali Wang,2,P023;P026
+Thomas Bäck,Yali Wang,2,P023;P026
+Fei Liu,Thomas Bäck,2,P166;P176
+Anna V. Kononova,Fei Liu,2,P166;P176
+Matthijs van Leeuwen,Yuxuan Zhu,2,P120;P150
+Matthijs van Leeuwen,Mohammad Mohammadi Amiri,2,P120;P150
+Cor Veenman,Sofoklis Kitharidis,2,P122;P163
+Cor Veenman,Thomas Bäck,2,P122;P163
+Yuxuan Zhu,Zhong Li,2,P120;P150
+Anna V. Kononova,Jakub Kudela,2,P136;P147
+Jakub Kudela,Thomas Bäck,2,P136;P147
+Lars Kotthoff,Thomas Bäck,2,P095;P132
+Aske Plaat,Max van Duijn,2,P097;P170
+Diederick Vermetten,Fu Xing Long,2,P045;P053
+Bapi Dutta,Indu Bala,2,P108;P164
+Bapi Dutta,Thomas Bäck,2,P108;P164
+Bekir Özcan,Thomas Bäck,2,P044;P050
+Alexander Zeiser,Bekir Özcan,2,P044;P050
+Thomas Bäck,Weixuan Yuan,2,P106;P119
+Tobias Preintner,Weixuan Yuan,2,P106;P119
+Anupam Yadav,Thomas Bäck,2,P108;P164
+Mohammad Mohammadi Amiri,Zhong Li,2,P120;P150
+Mohammad Mohammadi Amiri,Yuxuan Zhu,2,P120;P150
+Mohammad Mohammadi Amiri,Qi Huang,2,P120;P150
+Lucas Correia,Thomas Bäck,2,P118;P171
+Asteris Apostolidis,Thomas Bäck,2,P037;P039
+Lincen Yang,Mohammad Mohammadi Amiri,2,P120;P150
+Asteris Apostolidis,Marios Kefalas,2,P037;P039
+Lincen Yang,Yuxuan Zhu,2,P120;P150
+Anna V. Kononova,Lucas Correia,2,P118;P171
+Dikshit Chauhan,Thomas Bäck,2,P108;P164
+Dikshit Chauhan,Indu Bala,2,P108;P164
+Indu Bala,Thomas Bäck,2,P108;P164
+Anupam Yadav,Bapi Dutta,2,P108;P164
+Anupam Yadav,Dikshit Chauhan,2,P108;P164
+Anupam Yadav,Indu Bala,2,P108;P164
+Qi Huang,Yuxuan Zhu,2,P120;P150
+Marios Kefalas,Thomas Bäck,2,P037;P039
+Elena Raponi,Ivan Olarte Rodriguez,2,P102;P134
+Anna V. Kononova,Lars Kotthoff,2,P095;P132
+Elena Raponi,Qi Huang,2,P101;P106
+Elena Raponi,Weixuan Yuan,2,P106;P119
+Adrian König,Weixuan Yuan,2,P106;P119
+Bapi Dutta,Dikshit Chauhan,2,P108;P164
+Anna V. Kononova,Qi Huang,2,P046;P171
+Marc Eric Vogt,Thomas Bäck,2,P070;P078
+Ana Nikolikj,Tome Eftimov,2,P075;P129
+Ana Nikolikj,Gašper Petelin,2,P075;P129
+Kirill Antonov,Marijn Siemons,2,P086;P090
+Gašper Petelin,Tome Eftimov,2,P075;P129
+Gjorgjina Cenikj,Tome Eftimov,2,P075;P129
+Ana Nikolikj,Carola Doerr,2,P075;P129
+Diederick Vermetten,Furong Ye,2,P054;P144
+Kaifeng Yang,Roman Kalkreuth,2,P053;P066
+Kaifeng Yang,Thomas Bäck,2,P053;P066
+Ana Nikolikj,Gjorgjina Cenikj,2,P075;P129
+Carola Doerr,Gašper Petelin,2,P075;P129
+Carola Doerr,Gjorgjina Cenikj,2,P075;P129
+Carola Doerr,Tome Eftimov,2,P075;P129
+Gašper Petelin,Gjorgjina Cenikj,2,P075;P129
+Anna V. Kononova,Kaifeng Yang,2,P053;P066
+Anna V. Kononova,Furong Ye,2,P054;P144
+Diederick Vermetten,Roman Kalkreuth,2,P053;P054
+Anthonie Schaap,Sofoklis Kitharidis,2,P092;P145
+André Thomaser,Marc Eric Vogt,2,P070;P078
+Anna V. Kononova,Marc Eric Vogt,2,P070;P078
+Anna V. Kononova,Sarah L. Thomson,2,P072;P091
+Kirill Antonov,Roman Kalkreuth,2,P054;P066
+Thomas Bäck,Yi Chu,1,P178
+Michael T.M. Emmerich,Zhiwei Yang,1,P001
+Pepijn van Heiningen,Thomas Bäck,1,P007
+Hao Wang,Josef Meinhardt,1,P009
+Hao Wang,Matthijs van Leeuwen,1,P009
+Hao Wang,Sebastian Kreissl,1,P009
+Hao Wang,Stephan Purr,1,P009
+Josef Meinhardt,Matthijs van Leeuwen,1,P009
+Josef Meinhardt,Sebastian Kreissl,1,P009
+Josef Meinhardt,Stephan Purr,1,P009
+Josef Meinhardt,Thomas Bäck,1,P009
+Matthijs van Leeuwen,Sebastian Kreissl,1,P009
+Matthijs van Leeuwen,Stephan Purr,1,P009
+Sebastian Kreissl,Stephan Purr,1,P009
+Sebastian Kreissl,Thomas Bäck,1,P009
+Adam Viktorin,Michal Pluháček,1,P161
+Adam Viktorin,Roman Senkerik,1,P161
+Adam Viktorin,Thomas Bäck,1,P161
+Michal Pluháček,Roman Senkerik,1,P161
+Michal Pluháček,Thomas Bäck,1,P161
+Roman Senkerik,Thomas Bäck,1,P161
+Cor Veenman,Jan N. van Rijn,1,P163
+Jan N. van Rijn,Sofoklis Kitharidis,1,P163
+Qi Huang,Zhao Yang,1,P158
+Thomas Bäck,Zhao Yang,1,P158
+Zhao Yang,Zhong Li,1,P158
+Anna V. Kononova,Johana Chen,1,P160
+Anna V. Kononova,Robert Cabri,1,P160
+Johana Chen,Robert Cabri,1,P160
+Johana Chen,Thomas Bäck,1,P160
+Robert Cabri,Thomas Bäck,1,P160
+Jiawen Kong,Thomas Bäck,1,P024
+Roy de Winter,V Bertram,1,P033
+Thomas Bäck,V Bertram,1,P033
+Anna V. Kononova,Leandro Minku,1,P034
+Diederick Vermetten,Leandro Minku,1,P034
+Fabio Caraffini,Leandro Minku,1,P034
+Anna V. Kononova,Koen Ponse,1,P036
+Matthijs van Leeuwen,Zhao Yang,1,P158
+Stefan Menzel,Zhao Xu,1,P018
+Thiago Rios,Zhao Xu,1,P018
+Thomas Bäck,Zhao Xu,1,P018
+Thomas Bäck,Xin Guo,1,P021
+Bernhard Sendhoff,Jiawen Kong,1,P024
+Jiawen Kong,Patricia Wollstadt,1,P024
+Jiawen Kong,Stefan Menzel,1,P024
+Jiawen Kong,Thiago Rios,1,P024
+Qi Huang,Wei Chen,1,P065
+Thomas Bäck,Wei Chen,1,P065
+Kaifeng Yang,Kirill Antonov,1,P066
+Bas Milatz,Julian Blank,1,P067
+Bas Milatz,Kalyanmoy Deb,1,P067
+Bas Milatz,Roy de Winter,1,P067
+Bas Milatz,Thomas Bäck,1,P067
+Julian Blank,Kalyanmoy Deb,1,P067
+Christiaan Lamers,Paris Giampouras,1,P060
+Christiaan Lamers,Rene Vidal,1,P060
+Paris Giampouras,Rene Vidal,1,P060
+Paris Giampouras,Thomas Bäck,1,P060
+Rene Vidal,Thomas Bäck,1,P060
+Cees van Leeuwen,Daan van den Berg,1,P063
+Cees van Leeuwen,Sarah L. Thomson,1,P063
+Daan van den Berg,Sarah L. Thomson,1,P063
+Jacob de Nobel,Kirill Antonov,1,P054
+Jacob de Nobel,Roman Kalkreuth,1,P054
+Jacob de Nobel,Roy de Winter,1,P054
+Jacob de Nobel,Thomas Bäck,1,P054
+Kirill Antonov,Roy de Winter,1,P054
+Roman Kalkreuth,Roy de Winter,1,P054
+Ahmed Nabil Belbachir,Paris Giampouras,1,P060
+Ahmed Nabil Belbachir,Rene Vidal,1,P060
+Fei Liu,Moritz Seiler,1,P176
+Fei Liu,Nguyen Dang,1,P176
+Fei Liu,Phong Le,1,P176
+Fei Liu,Rong Qu,1,P176
+Francesca Da Ros,Moritz Seiler,1,P176
+Francesca Da Ros,Nguyen Dang,1,P176
+Francesca Da Ros,Phong Le,1,P176
+Francesca Da Ros,Rong Qu,1,P176
+Miltiadis Kofinas,Shadnan Azwad Khan,1,P081
+Miltiadis Kofinas,Vidya Prasad,1,P081
+Osman Mutlu,Qi Huang,1,P081
+Osman Mutlu,Shadnan Azwad Khan,1,P081
+Osman Mutlu,Vidya Prasad,1,P081
+Qi Huang,Shadnan Azwad Khan,1,P081
+Qi Huang,Vidya Prasad,1,P081
+Shadnan Azwad Khan,Vidya Prasad,1,P081
+Elena Ranguelova,Vidya Prasad,1,P081
+Emanuele Mezzi,Miltiadis Kofinas,1,P081
+Emanuele Mezzi,Osman Mutlu,1,P081
+Emanuele Mezzi,Qi Huang,1,P081
+Emanuele Mezzi,Shadnan Azwad Khan,1,P081
+Emanuele Mezzi,Vidya Prasad,1,P081
+Miltiadis Kofinas,Osman Mutlu,1,P081
+Miltiadis Kofinas,Qi Huang,1,P081
+André Thomaser,Fu Xing Long,1,P079
+André Thomaser,Roy de Winter,1,P079
+Fu Xing Long,Roy de Winter,1,P079
+Elena Ranguelova,Emanuele Mezzi,1,P081
+Elena Ranguelova,Miltiadis Kofinas,1,P081
+Elena Ranguelova,Osman Mutlu,1,P081
+Elena Ranguelova,Qi Huang,1,P081
+Elena Ranguelova,Shadnan Azwad Khan,1,P081
+Julian Blank,Roy de Winter,1,P067
+Julian Blank,Thomas Bäck,1,P067
+Kalyanmoy Deb,Roy de Winter,1,P067
+Kalyanmoy Deb,Thomas Bäck,1,P067
+P Bronkhorst,Roy de Winter,1,P068
+P Bronkhorst,Thomas Bäck,1,P068
+Anna V. Kononova,L van Rooij,1,P069
+L van Rooij,Roy de Winter,1,P069
+Giovanni Iacca,Jaume Bacardit,1,P088
+Giovanni Iacca,John McCall,1,P088
+Giovanni Iacca,Martin Fyvie,1,P088
+Giovanni Iacca,Ryan Zhou,1,P088
+Giovanni Iacca,Stefano Cagnoni,1,P088
+Giovanni Iacca,Ting Hu,1,P088
+Jaume Bacardit,John McCall,1,P088
+Jaume Bacardit,Martin Fyvie,1,P088
+Alexander E.I. Brownlee,Ting Hu,1,P088
+David Walker,Giovanni Iacca,1,P088
+David Walker,Jaume Bacardit,1,P088
+David Walker,John McCall,1,P088
+David Walker,Martin Fyvie,1,P088
+David Walker,Ryan Zhou,1,P088
+David Walker,Stefano Cagnoni,1,P088
+David Walker,Ting Hu,1,P088
+Ralf Kohlhaas,Thomas Bäck,1,P086
+Alexander E.I. Brownlee,David Walker,1,P088
+Alexander E.I. Brownlee,Giovanni Iacca,1,P088
+Alexander E.I. Brownlee,Jaume Bacardit,1,P088
+Alexander E.I. Brownlee,John McCall,1,P088
+Alexander E.I. Brownlee,Martin Fyvie,1,P088
+Alexander E.I. Brownlee,Ryan Zhou,1,P088
+Alexander E.I. Brownlee,Stefano Cagnoni,1,P088
+Diederick Vermetten,Martijn Halsema,1,P083
+Martijn Halsema,Thomas Bäck,1,P083
+Ananta Shahane,Yingjie Fan,1,P084
+Anna V. Kononova,Marijn Siemons,1,P086
+Anna V. Kononova,Ralf Kohlhaas,1,P086
+Kirill Antonov,Ralf Kohlhaas,1,P086
+Marijn Siemons,Ralf Kohlhaas,1,P086
+Marijn Siemons,Thomas Bäck,1,P086
+Jerome Loicq,Johannes Algera,1,P090
+Jerome Loicq,Kirill Antonov,1,P090
+Jerome Loicq,Marijn Siemons,1,P090
+Jerome Loicq,Martijn Veen,1,P090
+Jerome Loicq,Nandini Bhattacharya,1,P090
+Jerome Loicq,René Berlich,1,P090
+Jerome Loicq,Stefan Philippi,1,P090
+Johannes Algera,Kirill Antonov,1,P090
+Irina Malysheva,Jerome Loicq,1,P090
+Irina Malysheva,Johannes Algera,1,P090
+Irina Malysheva,Kirill Antonov,1,P090
+Irina Malysheva,Marijn Siemons,1,P090
+Irina Malysheva,Martijn Veen,1,P090
+Irina Malysheva,Nandini Bhattacharya,1,P090
+Irina Malysheva,René Berlich,1,P090
+Irina Malysheva,Stefan Philippi,1,P090
+Martin Fyvie,Stefano Cagnoni,1,P088
+Martin Fyvie,Ting Hu,1,P088
+Ryan Zhou,Stefano Cagnoni,1,P088
+Ryan Zhou,Ting Hu,1,P088
+Stefano Cagnoni,Ting Hu,1,P088
+Aske Plaat,Koen Ponse,1,P089
+Aske Plaat,Thomas M. Moerland,1,P089
+Koen Ponse,Thomas M. Moerland,1,P089
+Jaume Bacardit,Ryan Zhou,1,P088
+Jaume Bacardit,Stefano Cagnoni,1,P088
+Jaume Bacardit,Ting Hu,1,P088
+John McCall,Martin Fyvie,1,P088
+John McCall,Ryan Zhou,1,P088
+John McCall,Stefano Cagnoni,1,P088
+John McCall,Ting Hu,1,P088
+Martin Fyvie,Ryan Zhou,1,P088
+Emma Hart,Quentin Renau,1,P091
+Emma Hart,Sarah L. Thomson,1,P091
+Quentin Renau,Sarah L. Thomson,1,P091
+Suzan Al-Nassar,Yingjie Fan,1,P094
+Stefan Menzel,Xin Yao,1,P049
+Thiago Rios,Xin Yao,1,P049
+Thomas Bäck,Xin Yao,1,P049
+Diederick Vermetten,Kaifeng Yang,1,P053
+Nandini Bhattacharya,René Berlich,1,P090
+Nandini Bhattacharya,Stefan Philippi,1,P090
+René Berlich,Stefan Philippi,1,P090
+Anna V. Kononova,Emma Hart,1,P091
+Anna V. Kononova,Quentin Renau,1,P091
+Diederick Vermetten,Emma Hart,1,P091
+Diederick Vermetten,Quentin Renau,1,P091
+Diederick Vermetten,Sarah L. Thomson,1,P091
+Kirill Antonov,Stefan Philippi,1,P090
+Marijn Siemons,Martijn Veen,1,P090
+Marijn Siemons,Nandini Bhattacharya,1,P090
+Marijn Siemons,René Berlich,1,P090
+Marijn Siemons,Stefan Philippi,1,P090
+Martijn Veen,Nandini Bhattacharya,1,P090
+Martijn Veen,René Berlich,1,P090
+Martijn Veen,Stefan Philippi,1,P090
+Johannes Algera,Marijn Siemons,1,P090
+Johannes Algera,Martijn Veen,1,P090
+Johannes Algera,Nandini Bhattacharya,1,P090
+Johannes Algera,René Berlich,1,P090
+Johannes Algera,Stefan Philippi,1,P090
+Kirill Antonov,Martijn Veen,1,P090
+Kirill Antonov,Nandini Bhattacharya,1,P090
+Kirill Antonov,René Berlich,1,P090
+Max van Duijn,Peter van der Putten,1,P097
+Mike Preuss,Peter van der Putten,1,P097
+Adrian König,Qi Huang,1,P106
+Qi Huang,Tobias Preintner,1,P106
+Qi Huang,Weixuan Yuan,1,P106
+Roeland C.H.J. van Ham,Thomas Bäck,1,P043
+Roeland C.H.J. van Ham,Zahra Sadeghi,1,P043
+Thomas Bäck,Zahra Sadeghi,1,P043
+Hao Wang,Roy de Winter,1,P054
+Aske Plaat,Kees Joost Batenburg,1,P097
+Aske Plaat,Mike Preuss,1,P097
+Aske Plaat,Peter van der Putten,1,P097
+Kees Joost Batenburg,Max van Duijn,1,P097
+Kees Joost Batenburg,Mike Preuss,1,P097
+Kees Joost Batenburg,Peter van der Putten,1,P097
+Max van Duijn,Mike Preuss,1,P097
+Furong Ye,Hao Wang,1,P054
+Furong Ye,Jacob de Nobel,1,P054
+Furong Ye,Kirill Antonov,1,P054
+Furong Ye,Roman Kalkreuth,1,P054
+Furong Ye,Roy de Winter,1,P054
+Hao Wang,Jacob de Nobel,1,P054
+Hao Wang,Kirill Antonov,1,P054
+Hao Wang,Roman Kalkreuth,1,P054
+Fu Xing Long,Kaifeng Yang,1,P053
+Fu Xing Long,Roman Kalkreuth,1,P053
+Anna V. Kononova,Hao Wang,1,P054
+Anna V. Kononova,Jacob de Nobel,1,P054
+Diederick Vermetten,Hao Wang,1,P054
+Diederick Vermetten,Jacob de Nobel,1,P054
+Diederick Vermetten,Kirill Antonov,1,P054
+Diederick Vermetten,Roy de Winter,1,P054
+Gabriela Ochoa,Haoran Yin,1,P111
+Gabriela Ochoa,Thomas Bäck,1,P111
+Aske Plaat,Xi Chen,1,P114
+Aske Plaat,Peiwen Xing,1,P117
+Anna V. Kononova,JC Goos,1,P118
+Anna V. Kononova,P Klein,1,P118
+JC Goos,Lucas Correia,1,P118
+JC Goos,P Klein,1,P118
+Patricia Wollstadt,Xin Yao,1,P049
+Sneha Saha,Stefan Menzel,1,P049
+Sneha Saha,Thiago Rios,1,P049
+Sneha Saha,Thomas Bäck,1,P049
+Sneha Saha,Xin Yao,1,P049
+Elena Raponi,Wenhu Li,1,P109
+Thomas Bäck,Wenhu Li,1,P109
+Anna V. Kononova,Gabriela Ochoa,1,P111
+Bernhard Sendhoff,Xin Yao,1,P049
+Leandro Minku,Patricia Wollstadt,1,P049
+Leandro Minku,Sneha Saha,1,P049
+Leandro Minku,Stefan Menzel,1,P049
+Leandro Minku,Thiago Rios,1,P049
+Leandro Minku,Thomas Bäck,1,P049
+Leandro Minku,Xin Yao,1,P049
+Patricia Wollstadt,Sneha Saha,1,P049
+Alexander Zeiser,Christoph Kracke,1,P044
+Bekir Özcan,Christoph Kracke,1,P044
+Christoph Kracke,Thomas Bäck,1,P044
+Qi Huang,Roy de Winter,1,P046
+Gideon Hanse,Roy de Winter,1,P048
+Gideon Hanse,Thomas Bäck,1,P048
+Bernhard Sendhoff,Leandro Minku,1,P049
+Bernhard Sendhoff,Sneha Saha,1,P049
+Annie Wong,Joost Broekens,1,P127
+Annie Wong,Suzan Verberne,1,P127
+Aske Plaat,Joost Broekens,1,P127
+Aske Plaat,Suzan Verberne,1,P127
+Joost Broekens,Suzan Verberne,1,P127
+Britta Grimme,Heike Trautmann,1,P130
+Britta Grimme,Moritz Seiler,1,P130
+Britta Grimme,Thomas Bäck,1,P130
+Elena Raponi,Roeland C.H.J. van Ham,1,P043
+Elena Raponi,Zahra Sadeghi,1,P043
+Niek Bouman,Roeland C.H.J. van Ham,1,P043
+Niek Bouman,Thomas Bäck,1,P043
+Niek Bouman,Zahra Sadeghi,1,P043
+Ben van Werkhoven,Floris-Jan Willemsen,1,P121
+Matīss Kalnāre,Sofoklis Kitharidis,1,P125
+Matīss Kalnāre,Thomas Bäck,1,P125
+Dirk van den Herik,Marios Kefalas,1,P037
+Dirk van den Herik,Thomas Bäck,1,P037
+Juan de Santiago Rojo Jr.,Marios Kefalas,1,P037
+Juan de Santiago Rojo Jr.,Thomas Bäck,1,P037
+Asteris Apostolidis,Mitra Baratchi,1,P039
+Marios Kefalas,Mitra Baratchi,1,P039
+Mitra Baratchi,Thomas Bäck,1,P039
+Elena Raponi,Niek Bouman,1,P043
+JC Goos,Thomas Bäck,1,P118
+Lucas Correia,P Klein,1,P118
+P Klein,Thomas Bäck,1,P118
+Anna V. Kononova,Maria Loleyt,1,P036
+Koen Ponse,Maria Loleyt,1,P036
+Asteris Apostolidis,Dirk van den Herik,1,P037
+Asteris Apostolidis,Juan de Santiago Rojo Jr.,1,P037
+Dirk van den Herik,Juan de Santiago Rojo Jr.,1,P037
+Shuaiqun Pan,Zhao Wei,1,P135
+Thomas Bäck,Yew-Soon Ong,1,P135
+Thomas Bäck,Zhao Wei,1,P135
+Yew-Soon Ong,Zhao Wei,1,P135
+Aske Plaat,Francesca Da Ros,1,P138
+Aske Plaat,Tarik Začiragić,1,P138
+Francesca Da Ros,Tarik Začiragić,1,P138
+Tarik Začiragić,Thomas Bäck,1,P138
+Haoran Yin,Yew-Soon Ong,1,P135
+Haoran Yin,Zhao Wei,1,P135
+Jian Cheng Wong,Shuaiqun Pan,1,P135
+Jian Cheng Wong,Thomas Bäck,1,P135
+Jian Cheng Wong,Yew-Soon Ong,1,P135
+Jian Cheng Wong,Zhao Wei,1,P135
+Shuaiqun Pan,Thomas Bäck,1,P135
+Shuaiqun Pan,Yew-Soon Ong,1,P135
+Ivan Olarte Rodriguez,Thomas Bäck,1,P134
+Jelle Westra,Thomas Bäck,1,P134
+Anna V. Kononova,Jian Cheng Wong,1,P135
+Anna V. Kononova,Shuaiqun Pan,1,P135
+Anna V. Kononova,Yew-Soon Ong,1,P135
+Anna V. Kononova,Zhao Wei,1,P135
+Haoran Yin,Jian Cheng Wong,1,P135
+Haoran Yin,Shuaiqun Pan,1,P135
+Britta Grimme,Urban Škvorc,1,P130
+Heike Trautmann,Moritz Seiler,1,P130
+Heike Trautmann,Thomas Bäck,1,P130
+Heike Trautmann,Urban Škvorc,1,P130
+Moritz Seiler,Urban Škvorc,1,P130
+Thomas Bäck,Urban Škvorc,1,P130
+Elena Raponi,Jelle Westra,1,P134
+Ivan Olarte Rodriguez,Jelle Westra,1,P134
+Boris Naujoks,Tobias Glasmachers,1,P147
+Jakub Kudela,Michael Hellwig,1,P147
+Jakub Kudela,Olaf Mersmann,1,P147
+Jakub Kudela,Sebastian Krey,1,P147
+Jakub Kudela,Thomas Bartz-Beielstein,1,P147
+Jakub Kudela,Tobias Glasmachers,1,P147
+Michael Hellwig,Olaf Mersmann,1,P147
+Michael Hellwig,Sebastian Krey,1,P147
+Anna V. Kononova,Thomas Bartz-Beielstein,1,P147
+Anna V. Kononova,Tobias Glasmachers,1,P147
+Boris Naujoks,Jakub Kudela,1,P147
+Boris Naujoks,Michael Hellwig,1,P147
+Boris Naujoks,Olaf Mersmann,1,P147
+Boris Naujoks,Sebastian Krey,1,P147
+Boris Naujoks,Thomas Bartz-Beielstein,1,P147
+Boris Naujoks,Thomas Bäck,1,P147
+Furong Ye,Haoran Yin,1,P144
+Anthonie Schaap,Thomas Bäck,1,P145
+Frank Neumann,Furong Ye,1,P146
+Frank Neumann,Thomas Bäck,1,P146
+Anna V. Kononova,Boris Naujoks,1,P147
+Anna V. Kononova,Michael Hellwig,1,P147
+Anna V. Kononova,Olaf Mersmann,1,P147
+Anna V. Kononova,Sebastian Krey,1,P147
+Ananta Shahane,Furong Ye,1,P141
+Ananta Shahane,Qi Huang,1,P141
+Ananta Shahane,Thomas Bäck,1,P141
+Furong Ye,Marius Ottolini,1,P142
+Marius Ottolini,Qi Huang,1,P142
+Marius Ottolini,Sofoklis Kitharidis,1,P142
+Marius Ottolini,Thomas Bäck,1,P142
+Diederick Vermetten,Haoran Yin,1,P144
+Thomas Bäck,Yuxuan Zhu,1,P150
+Thomas Bäck,Zaiwen Wen,1,P150
+Yuxuan Zhu,Zaiwen Wen,1,P150
+Zaiwen Wen,Zhong Li,1,P150
+Aske Plaat,Po-Kai Chen,1,P151
+Adrian König,Phillip Müller,1,P152
+Adrian König,Sebastian Illing,1,P152
+Adrian König,Yunfei Deng,1,P152
+Ali Raza,Markus Olhofer,1,P149
+Ali Raza,Thomas Bäck,1,P149
+Ali Raza,Yaochu Jin,1,P149
+Lincen Yang,Zaiwen Wen,1,P150
+Matthijs van Leeuwen,Zaiwen Wen,1,P150
+Mohammad Mohammadi Amiri,Thomas Bäck,1,P150
+Mohammad Mohammadi Amiri,Zaiwen Wen,1,P150
+Qi Huang,Zaiwen Wen,1,P150
+Sebastian Krey,Thomas Bäck,1,P147
+Sebastian Krey,Tobias Glasmachers,1,P147
+Thomas Bartz-Beielstein,Thomas Bäck,1,P147
+Thomas Bartz-Beielstein,Tobias Glasmachers,1,P147
+Thomas Bäck,Tobias Glasmachers,1,P147
+Ali Raza,Barbara Hammer,1,P149
+Ali Raza,Christian Internò,1,P149
+Ali Raza,Elena Raponi,1,P149
+Michael Hellwig,Thomas Bartz-Beielstein,1,P147
+Michael Hellwig,Thomas Bäck,1,P147
+Michael Hellwig,Tobias Glasmachers,1,P147
+Olaf Mersmann,Sebastian Krey,1,P147
+Olaf Mersmann,Thomas Bartz-Beielstein,1,P147
+Olaf Mersmann,Thomas Bäck,1,P147
+Olaf Mersmann,Tobias Glasmachers,1,P147
+Sebastian Krey,Thomas Bartz-Beielstein,1,P147
+Jiayang Shi,Matthijs van Leeuwen,1,P158
+Jiayang Shi,Qi Huang,1,P158
+Jiayang Shi,Thomas Bäck,1,P158
+Jiayang Shi,Zhao Yang,1,P158
+Jiayang Shi,Zhong Li,1,P158
+Lincen Yang,Zhao Yang,1,P158
+Bernhard Sendhoff,Zhao Xu,1,P018
+Patricia Wollstadt,Zhao Xu,1,P018
+Elena Raponi,Reuben Brasher,1,P154
+Florian Neukart,Georgios Laskaris,1,P154
+Florian Neukart,Reuben Brasher,1,P154
+Florian Neukart,Thomas Bäck,1,P154
+Georgios Laskaris,Reuben Brasher,1,P154
+Georgios Laskaris,Thomas Bäck,1,P154
+Reuben Brasher,Thomas Bäck,1,P154
+Jiayang Shi,Lincen Yang,1,P158
+Sebastian Illing,Tobias Preintner,1,P152
+Sebastian Illing,Yunfei Deng,1,P152
+Thomas Bäck,Yunfei Deng,1,P152
+Tobias Preintner,Yunfei Deng,1,P152
+Bernd Wagner,Furong Ye,1,P153
+Bernd Wagner,Sofoklis Kitharidis,1,P153
+Elena Raponi,Florian Neukart,1,P154
+Elena Raponi,Georgios Laskaris,1,P154
+Elena Raponi,Phillip Müller,1,P152
+Elena Raponi,Sebastian Illing,1,P152
+Elena Raponi,Yunfei Deng,1,P152
+Phillip Müller,Sebastian Illing,1,P152
+Phillip Müller,Thomas Bäck,1,P152
+Phillip Müller,Tobias Preintner,1,P152
+Phillip Müller,Yunfei Deng,1,P152
+Sebastian Illing,Thomas Bäck,1,P152
+Chuan Luo,Jianqiang Wang,1,P178
+Chuan Luo,Thomas Bäck,1,P178
+Chuan Luo,Yi Chu,1,P178
+Furong Ye,Jianqiang Wang,1,P178
+Furong Ye,Yi Chu,1,P178
+Jianqiang Wang,Thomas Bäck,1,P178
+Jianqiang Wang,Yi Chu,1,P178
+Stephan Purr,Thomas Bäck,1,P009
+Nguyen Dang,Phong Le,1,P176
+Nguyen Dang,Rong Qu,1,P176
+Nguyen Dang,Thomas Bäck,1,P176
+Phong Le,Rong Qu,1,P176
+Phong Le,Thomas Bäck,1,P176
+Rong Qu,Thomas Bäck,1,P176
+Jiahuizi Luo,Thomas Bäck,1,P177
+Chuan Luo,Furong Ye,1,P178
+Anna V. Kononova,Bernd Wagner,1,P171
+Bernd Wagner,Lucas Correia,1,P171
+Bernd Wagner,Qi Huang,1,P171
+Lucas Correia,Qi Huang,1,P171
+Lincen Yang,Yang Cao,1,P174
+Moritz Seiler,Nguyen Dang,1,P176
+Moritz Seiler,Phong Le,1,P176
+Moritz Seiler,Rong Qu,1,P176
+Jan N. van Rijn,Thomas Bäck,1,P163
+Aske Plaat,Sai Krishna Reddy Mulakkayala,1,P165
+Anna V. Kononova,Cristina Rossetti,1,P166
+Cristina Rossetti,Fei Liu,1,P166
+Cristina Rossetti,Thomas Bäck,1,P166
+Farrukh Baratov,Suzan Verberne,1,P168
+Aske Plaat,Michiel T. van der Meer,1,P170
+Max van Duijn,Michiel T. van der Meer,1,P170
+Elizabeth Polgreen,Fei Liu,1,P176
+Elizabeth Polgreen,Francesca Da Ros,1,P176
+Elizabeth Polgreen,Moritz Seiler,1,P176
+Elizabeth Polgreen,Nguyen Dang,1,P176
+Elizabeth Polgreen,Phong Le,1,P176
+Elizabeth Polgreen,Rong Qu,1,P176
+Elizabeth Polgreen,Thomas Bäck,1,P176
+Fei Liu,Francesca Da Ros,1,P176
+Yang Cao,Zhong Li,1,P174
+Yuhang Wang,Zhong Li,1,P174
+Anna V. Kononova,Elizabeth Polgreen,1,P176
+Anna V. Kononova,Francesca Da Ros,1,P176
+Anna V. Kononova,Moritz Seiler,1,P176
+Anna V. Kononova,Nguyen Dang,1,P176
+Anna V. Kononova,Phong Le,1,P176
+Anna V. Kononova,Rong Qu,1,P176
+Lincen Yang,Yuhang Wang,1,P174
+Matthijs van Leeuwen,Yang Cao,1,P174
+Matthijs van Leeuwen,Yuhang Wang,1,P174
+Qi Huang,Yang Cao,1,P174
+Qi Huang,Yuhang Wang,1,P174
+Thomas Bäck,Yang Cao,1,P174
+Thomas Bäck,Yuhang Wang,1,P174
+Yang Cao,Yuhang Wang,1,P174
+Hao Wang,Sander van Rijn,1,P010
+Sander van Rijn,Thomas Bäck,1,P010
+Marcel van der Holst,Thierry van der Spek,1,P014
+Marcel van der Holst,Thomas Bäck,1,P014
+Thierry van der Spek,Thomas Bäck,1,P014
+Matthys Dijkman,Roy de Winter,1,P016
+Matthys Dijkman,Thomas Bäck,1,P016
+Mounir Hader,Suzan Verberne,1,P017

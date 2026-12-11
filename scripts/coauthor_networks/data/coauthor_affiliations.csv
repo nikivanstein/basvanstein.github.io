@@ -1,0 +1,202 @@
+name,institution,affiliation_source,confidence,affiliation_note
+Thomas Bäck,leiden,scholar,high,also Chief Scientist NORCE
+Anna V. Kononova,leiden,scholar,high,
+Qi Huang,leiden,scholar,high,
+Diederick Vermetten,sorbonne,scholar,high,PhD at Leiden
+Elena Raponi,leiden,scholar,high,
+Roy de Winter,tudelft,scholar,high,PhD at Leiden (with C-Job)
+Aske Plaat,leiden,scholar,high,
+Hao Wang,leiden,scholar,high,
+Bernhard Sendhoff,hri,scholar,high,
+Fu Xing Long,bmw,known,medium,industrial PhD BMW Group / Leiden
+Furong Ye,sorbonne,scholar,high,PhD at Leiden
+Kirill Antonov,leiden,scholar,high,
+Michael T.M. Emmerich,jyu,scholar,high,formerly Leiden
+Sofoklis Kitharidis,leiden,scholar,high,
+Stefan Menzel,hri,known,high,
+Thiago Rios,hri,scholar,high,
+Matthijs van Leeuwen,leiden,scholar,high,
+Haoran Yin,leiden,scholar,high,
+Wojtek Kowalczyk,leiden,scholar,high,
+Fabio Caraffini,swansea,scholar,high,
+Lincen Yang,leiden,scholar,high,
+Markus Gitterle,bmw,assumed,medium,BMW crash-optimisation papers
+Moritz Frenzel,bmw,assumed,medium,BMW crash-optimisation papers
+Patricia Wollstadt,hri,scholar,high,
+Peter Krause,divis,assumed,low,verify
+Zhong Li,leiden,scholar,high,also Great Bay University
+Alexander Zeiser,leiden,assumed,medium,industrial PhD
+Annie Wong,leiden,scholar,high,
+Adrian König,bmw,assumed,medium,BMW 3D/CAD papers
+Ahmed Nabil Belbachir,norce,scholar,high,
+Ananta Shahane,leiden,assumed,high,
+André Thomaser,leiden,assumed,medium,PhD at Leiden (vehicle dynamics)
+Barbara Hammer,bielefeld,scholar,high,
+Christiaan Lamers,leiden,assumed,high,
+Christian Internò,bielefeld,scholar,high,
+Markus Olhofer,hri,scholar,high,
+Roman Kalkreuth,rwth,scholar,high,formerly Leiden
+Sarah L. Thomson,napier,scholar,high,
+Suzan Verberne,leiden,scholar,high,
+Teus Tukker,asml,assumed,low,verify
+Tiago Botari,asml,scholar,high,
+Tobias Preintner,bmw,scholar,high,
+Yaochu Jin,westlake,scholar,high,
+Ana Nikolikj,jsi,scholar,high,
+Anthonie Schaap,leiden,assumed,high,student
+Anupam Yadav,nitj,scholar,high,
+Asteris Apostolidis,klm,scholar,high,
+Bapi Dutta,nus,scholar,high,
+Bekir Özcan,tudarmstadt,scholar,medium,email domain only
+Bernd Wagner,leiden,assumed,medium,
+Carola Doerr,sorbonne,scholar,high,
+Cor Veenman,leiden,scholar,high,also TNO
+Dikshit Chauhan,nus,scholar,high,
+Fei Liu,zurich,scholar,high,
+Francesca Da Ros,cro,scholar,high,
+Gašper Petelin,jsi,scholar,high,
+Gjorgjina Cenikj,jsi,scholar,high,
+Indu Bala,adelaide,scholar,high,
+Ivan Olarte Rodriguez,leiden,scholar,high,
+Jakub Kudela,brno,scholar,high,
+Kaifeng Yang,nwafu,scholar,high,
+Koen Ponse,leiden,scholar,high,
+Lars Kotthoff,standrews,scholar,high,
+Leandro Minku,birmingham,scholar,high,
+Lucas Correia,leiden,scholar,high,industrial PhD with Mercedes-Benz
+Marc Eric Vogt,bmw,known,high,BMW Group Munich (confirmed by Niki van Stein)
+Marijn Siemons,tno,assumed,low,verify (photonic spectrometer)
+Marios Kefalas,leiden,scholar,high,
+Max van Duijn,leiden,scholar,high,
+Mohammad Mohammadi Amiri,rpi,assumed,low,verify
+Moritz Seiler,paderborn,scholar,high,
+Tome Eftimov,jsi,scholar,high,
+Weixuan Yuan,bmw,assumed,low,verify
+Yali Wang,leiden,scholar,high,
+Yingjie Fan,leiden,scholar,high,
+Yuxuan Zhu,leiden,assumed,low,verify
+Adam Viktorin,utb,scholar,high,
+Alexander E.I. Brownlee,stirling,scholar,high,
+Ali Raza,hri,scholar,high,
+Bas Milatz,leiden,assumed,low,verify
+Ben van Werkhoven,leiden,scholar,high,
+Boris Naujoks,thkoeln,scholar,high,
+Britta Grimme,paderborn,assumed,low,verify
+Cees van Leeuwen,kuleuven,scholar,medium,
+Christoph Kracke,leiden,assumed,low,verify (additive manufacturing partner)
+Chuan Luo,beihang,scholar,high,
+Cristina Rossetti,polito,scholar,high,
+Daan van den Berg,vu,scholar,high,
+David Walker,exeter,scholar,high,
+Dirk van den Herik,klm,assumed,low,verify
+Elena Ranguelova,esc,known,medium,
+Elizabeth Polgreen,edinburgh,known,medium,
+Emanuele Mezzi,vu,scholar,high,
+Emma Hart,napier,scholar,high,
+Farrukh Baratov,leiden,scholar,high,
+Florian Neukart,leiden,scholar,medium,also Terra Quantum
+Floris-Jan Willemsen,leiden,scholar,high,
+Frank Neumann,adelaide,scholar,high,
+Gabriela Ochoa,stirling,scholar,high,
+Georgios Laskaris,leiden,assumed,low,Scholar: Deon Policy Institute - verify location
+Gideon Hanse,leiden,assumed,high,student
+Giovanni Iacca,trento,scholar,high,
+Heike Trautmann,paderborn,scholar,high,
+Irina Malysheva,tno,assumed,low,verify
+JC Goos,mercedes,assumed,low,verify
+Jacob de Nobel,leiden,scholar,high,
+Jan N. van Rijn,leiden,scholar,high,
+Jaume Bacardit,newcastle,scholar,high,
+Jelle Westra,leiden,assumed,high,student
+Jerome Loicq,tudelft,scholar,high,
+Jiahuizi Luo,leiden,assumed,high,student
+Jian Cheng Wong,astar,scholar,high,
+Jianqiang Wang,beihang,assumed,low,verify
+Jiawen Kong,leiden,assumed,high,
+Jiayang Shi,cwi,scholar,high,
+Johana Chen,leiden,assumed,high,student
+Johannes Algera,tudelft,scholar,high,
+John McCall,rgu,scholar,high,
+Joost Broekens,leiden,scholar,high,
+Josef Meinhardt,bmw,assumed,medium,car-body manufacturing paper
+Juan de Santiago Rojo Jr.,klm,assumed,low,verify
+Julian Blank,msu,scholar,high,
+Kalyanmoy Deb,alabama,scholar,high,formerly Michigan State
+Kees Joost Batenburg,leiden,scholar,high,
+L van Rooij,leiden,assumed,high,student
+Marcel van der Holst,leiden,assumed,low,verify
+Maria Loleyt,leiden,assumed,high,student
+Marius Ottolini,leiden,assumed,high,student
+Martijn Halsema,leiden,assumed,high,student
+Martijn Veen,tno,assumed,low,verify
+Martin Fyvie,rgu,scholar,high,
+Matthys Dijkman,cjob,assumed,medium,ship-design paper
+Matīss Kalnāre,leiden,assumed,high,student
+Michael Hellwig,fhv,scholar,high,
+Michal Pluháček,agh,scholar,high,
+Michiel T. van der Meer,leiden,scholar,high,
+Mike Preuss,leiden,scholar,high,
+Miltiadis Kofinas,vu,scholar,high,
+Mitra Baratchi,leiden,scholar,high,
+Mounir Hader,leiden,assumed,high,student
+Nandini Bhattacharya,tudelft,scholar,high,
+Nguyen Dang,standrews,scholar,high,
+Niek Bouman,keygene,assumed,medium,genomic-prediction paper
+Olaf Mersmann,hbrs,scholar,high,
+Osman Mutlu,wur,scholar,high,
+P Bronkhorst,cjob,assumed,low,verify
+P Klein,mercedes,assumed,low,verify
+Paris Giampouras,warwick,scholar,high,
+Peiwen Xing,leiden,assumed,high,student
+Pepijn van Heiningen,leiden,assumed,high,student
+Peter van der Putten,leiden,scholar,high,
+Phillip Müller,augsburg,scholar,medium,
+Phong Le,standrews,scholar,high,
+Po-Kai Chen,leiden,assumed,high,student
+Quentin Renau,napier,scholar,high,
+Ralf Kohlhaas,tno,assumed,low,verify
+Rene Vidal,upenn,scholar,high,
+René Berlich,fraunhofer_iof,assumed,low,verify
+Reuben Brasher,terraquantum,scholar,high,
+Robert Cabri,leiden,assumed,medium,
+Roeland C.H.J. van Ham,keygene,scholar,high,
+Roman Senkerik,utb,scholar,high,
+Rong Qu,nottingham,known,medium,
+Ryan Zhou,queens,scholar,high,
+Sai Krishna Reddy Mulakkayala,leiden,assumed,high,student
+Sander van Rijn,esc,scholar,high,PhD at Leiden
+Sebastian Illing,bmw,assumed,low,verify
+Sebastian Kreissl,bmw,assumed,medium,car-body manufacturing paper
+Sebastian Krey,gwdg,scholar,high,
+Shadnan Azwad Khan,sorbonne,scholar,high,
+Shuaiqun Pan,astar,scholar,high,also Leiden
+Sneha Saha,hri,scholar,high,
+Stefan Philippi,tno,assumed,low,verify
+Stefano Cagnoni,parma,scholar,high,
+Stephan Purr,bmw,assumed,medium,car-body manufacturing paper
+Suzan Al-Nassar,leiden,assumed,high,student
+Tarik Začiragić,leiden,scholar,high,
+Thierry van der Spek,leiden,assumed,medium,student
+Thomas Bartz-Beielstein,thkoeln,scholar,high,
+Thomas M. Moerland,leiden,scholar,high,
+Ting Hu,queens,scholar,high,
+Tobias Glasmachers,bochum,known,medium,Scholar email: IDSIA
+Urban Škvorc,jsi,scholar,high,
+V Bertram,dnv,assumed,medium,ship-design paper (Volker Bertram)
+Vidya Prasad,asml,scholar,high,
+Wei Chen,leiden,assumed,medium,
+Wenhu Li,leiden,assumed,high,student
+Xi Chen,leiden,assumed,high,student
+Xin Guo,leiden,assumed,high,
+Xin Yao,lingnan,known,medium,
+Yang Cao,greatbay,scholar,high,
+Yew-Soon Ong,ntu,scholar,high,also A*STAR
+Yi Chu,beihang,assumed,low,verify
+Yuhang Wang,kuleuven,scholar,high,
+Yunfei Deng,tum,scholar,high,
+Zahra Sadeghi,leiden,assumed,low,verify
+Zaiwen Wen,pku,known,medium,
+Zhao Wei,astar,scholar,high,
+Zhao Xu,nec,known,medium,
+Zhao Yang,vu,scholar,high,
+Zhiwei Yang,nudt,scholar,high,email still LIACS

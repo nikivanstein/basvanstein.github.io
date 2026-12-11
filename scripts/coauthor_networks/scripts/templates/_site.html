@@ -1,0 +1,114 @@
+<!-- Shared look for both pages: the design tokens of nikivanstein.nl (light "plot paper" and dark "lab" theme),
+     the Geist font, theme sync with the parent page, and auto-sizing when embedded in an iframe.
+     build_interactive.py inserts this file in place of the SITE marker in each template. -->
+<style>
+  @font-face { font-family: "Geist"; font-style: normal; font-weight: 100 900; font-display: swap;
+               src: url("/assets/fonts/Geist-Variable.woff2") format("woff2"); }
+  @font-face { font-family: "Geist Mono"; font-style: normal; font-weight: 100 900; font-display: swap;
+               src: url("/assets/fonts/GeistMono-Variable.woff2") format("woff2"); }
+  :root {
+    --sans: "Geist", system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    --mono: "Geist Mono", ui-monospace, "SF Mono", Menlo, monospace;
+    --bg: #FFFFFF; --bg2: #F7F8FA; --land: #ECEEF4; --text: #2A2E45; --strong: #001158; --text2: #5A5F76;
+    --muted: #A2A6B6; --line: #E2E4EB; --line2: #CBCED9; --panel: #FFFFFF; --chip: #E8EAF2; --chip-fg: #001158;
+    --on: #001158; --on-fg: #FFFFFF; --halo: #FFFFFF; --edge: #A2A6B6; --swatch: #CBCED9; --link: #2B3B80;
+    --focus: 0 0 0 3px rgba(90, 155, 80, .35);
+    --shadow: 0 2px 4px rgba(0, 17, 88, .05), 0 8px 24px rgba(0, 17, 88, .10);
+    color-scheme: light;
+  }
+  html[data-theme="dark"] {
+    --bg: #050819; --bg2: #0A0F26; --land: #131A38; --text: #B4BAD6; --strong: #F4F6FC; --text2: #8890B5;
+    --muted: #5A6390; --line: rgba(180, 186, 214, .12); --line2: rgba(180, 186, 214, .24); --panel: #0D1330;
+    --chip: #151C3D; --chip-fg: #F4F6FC; --on: #7CE06A; --on-fg: #050819; --halo: #050819; --edge: #4A5380;
+    --swatch: #36406B; --link: #9BEA8C; --focus: 0 0 0 3px rgba(124, 224, 106, .4);
+    --shadow: 0 20px 48px rgba(0, 0, 0, .45), 0 0 0 1px rgba(180, 186, 214, .12);
+    color-scheme: dark;
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--bg); color: var(--text); font: 14px/1.5 var(--sans); }
+  .wrap { max-width: 1200px; margin: 0 auto; padding: 24px 16px 8px; }
+  h1 { font-size: 28px; font-weight: 600; letter-spacing: -.03em; color: var(--strong); margin: 0 0 6px; }
+  .sub { color: var(--text2); margin: 0 0 14px; max-width: 900px; }
+  .controls { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; margin-bottom: 10px; }
+  /* chips and buttons as on the site (.x-chip): mono, hairline border, filled when on */
+  .chip { display: inline-flex; align-items: center; gap: 7px; min-height: 30px; padding: 0 12px; border-radius: 999px;
+          background: var(--bg); color: var(--text2); border: 1px solid var(--line2); cursor: pointer;
+          font: 12px/1.2 var(--mono); user-select: none; transition: border-color .12s, color .12s, background .12s; }
+  .chip:hover { border-color: var(--strong); color: var(--strong); }
+  .chip .dot { width: 10px; height: 10px; border-radius: 50%; flex: none; }
+  .btn, .seg button { font: 12px/1.2 var(--mono); color: var(--text2); }
+  input { font: inherit; font-size: 13px; color: var(--text); }
+  .btn { min-height: 30px; padding: 0 12px; border-radius: 999px; border: 1px solid var(--line2); background: var(--bg); cursor: pointer; }
+  .btn:hover { border-color: var(--strong); color: var(--strong); }
+  input { padding: 6px 10px; border: 1px solid var(--line2); border-radius: 8px; background: var(--bg); }
+  input:focus, .btn:focus-visible, .chip:focus-visible { outline: none; box-shadow: var(--focus); }
+  .stage { position: relative; border: 1px solid var(--line); border-radius: 12px; overflow: hidden; background: var(--bg); }
+  .tip { position: absolute; pointer-events: none; background: var(--panel); color: var(--text); box-shadow: var(--shadow);
+         border: 1px solid var(--line); border-radius: 10px; padding: 10px 12px; font-size: 13px; opacity: 0;
+         transition: opacity .12s; z-index: 5; }
+  .tip b, .panel h2, .panel h3 { color: var(--strong); }
+  .tip b { font-size: 14px; font-weight: 600; }
+  .meta { color: var(--text2); }
+  .panel { position: absolute; top: 10px; right: 10px; max-height: calc(100% - 20px); overflow: auto;
+           background: var(--panel); box-shadow: var(--shadow); border: 1px solid var(--line); border-radius: 12px;
+           padding: 14px 16px; display: none; z-index: 6; }
+  .panel h2 { font-size: 17px; font-weight: 600; letter-spacing: -.015em; margin: 0 22px 2px 0; }
+  .panel .close { position: absolute; top: 8px; right: 10px; border: 0; background: none; font-size: 20px; cursor: pointer;
+                  color: var(--text2); }
+  .legend { display: flex; flex-wrap: wrap; gap: 18px; align-items: center; color: var(--text2); margin-top: 10px;
+            font: 11px/1.4 var(--mono); letter-spacing: .02em; }
+  .lab { fill: var(--strong); paint-order: stroke; stroke: var(--halo); stroke-linejoin: round; pointer-events: none;
+         font-family: var(--sans); }
+  /* inside an iframe on the website: the page around it carries the title */
+  html.embed body { background: transparent; }
+  html.embed h1 { display: none; }
+  html.embed .wrap { max-width: none; padding: 0 1px 2px; }
+</style>
+<script>
+window.SITE = (function () {
+  // Same-origin iframe on the website? Then follow the parent's theme and size the frame to fit.
+  let host = null;
+  try { if (window.frameElement && window.parent.document) host = window.parent; } catch (e) { host = null; }
+  const root = document.documentElement;
+  if (host) root.classList.add("embed");
+  function detect() {
+    if (host) { const t = host.document.documentElement.getAttribute("data-theme"); if (t) return t; }
+    let t = null;
+    try { t = localStorage.getItem("theme"); } catch (e) {}
+    if (t === "light" || t === "dark") return t;
+    return window.matchMedia && matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light";
+  }
+  root.setAttribute("data-theme", detect());
+  const subs = [];
+  const update = () => { const t = detect(); if (t !== root.getAttribute("data-theme")) {
+    root.setAttribute("data-theme", t); subs.forEach(f => f(t)); } };
+  if (host) new MutationObserver(update).observe(host.document.documentElement, {attributes: true, attributeFilter: ["data-theme"]});
+  else if (window.matchMedia) matchMedia("(prefers-color-scheme: dark)").addEventListener("change", update);
+  window.addEventListener("storage", update);
+
+  // viewport height of the visible window (inside an iframe, 'vh' would be the frame's own height)
+  const setVh = () => root.style.setProperty("--vh", ((host || window).innerHeight / 100) + "px");
+  setVh(); (host || window).addEventListener("resize", setVh);
+  if (host) {
+    const fit = () => { window.frameElement.style.height = Math.ceil(document.body.scrollHeight) + "px"; };
+    window.addEventListener("load", fit);
+    document.addEventListener("DOMContentLoaded", () => new ResizeObserver(fit).observe(document.body));
+  }
+
+  // Marks in the site's colours: navy/cyan (academia), green (institutes), orange (industry), per theme.
+  const SECTOR = {
+    light: {"academia": "#2B4AA8", "research institute": "#4E9145", "industry": "#C9520F"},
+    dark:  {"academia": "#5BC8F5", "research institute": "#7CE06A", "industry": "#E07B3F"},
+  };
+  // The 8 research themes keep the validated colour-blind-safe palette of the static figures (common.py PALETTE);
+  // in the dark theme each colour is lifted a little so it reads on the ink background.
+  const THEME_DARK = ["#4D9BF0", "#F5874E", "#1FD1A8", "#F5B820", "#F291B8", "#2FB34A", "#8F78F0", "#F06566"];
+  return {
+    embed: !!host,
+    theme: () => root.getAttribute("data-theme"),
+    onTheme: f => subs.push(f),
+    sector: (s, fallback) => SECTOR[root.getAttribute("data-theme")][s] || fallback,
+    themeColor: (i, light) => root.getAttribute("data-theme") === "dark" ? (THEME_DARK[i] || light) : light,
+  };
+})();
+</script>

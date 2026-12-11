@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Where my co-authors work</title>
+<!--SITE-->
+<style>
+  .seg { display: inline-flex; border: 1px solid var(--line2); border-radius: 999px; overflow: hidden; }
+  .seg button { min-height: 30px; padding: 0 14px; border: 0; background: var(--bg); cursor: pointer; border-right: 1px solid var(--line2); }
+  .seg button:last-child { border-right: 0; }
+  .seg button:hover { color: var(--strong); }
+  .seg button.on { background: var(--on); color: var(--on-fg); }
+  .chip.off { opacity: .45; text-decoration: line-through; }
+  svg { display: block; width: 100%; height: auto; max-height: calc(var(--vh, 1vh) * 80); cursor: grab; }
+  svg:active { cursor: grabbing; }
+  .country { fill: var(--land); stroke: var(--bg); vector-effect: non-scaling-stroke; stroke-width: .6; }
+  .arc { fill: none; vector-effect: non-scaling-stroke; stroke-linecap: round; transition: opacity .15s; }
+  .inst { stroke: var(--halo); vector-effect: non-scaling-stroke; stroke-width: 1.2; cursor: pointer; transition: opacity .15s; }
+  .star { fill: var(--strong); }
+  svg.focus .arc:not(.hl) { opacity: .06; }
+  svg.focus .inst:not(.hl) { opacity: .25; }
+  .tip { max-width: 320px; }
+  .tip ul, .panel ul { margin: 6px 0 0; padding-left: 16px; }
+  .panel { width: 320px; }
+  .legend svg { width: auto; height: auto; cursor: default; vertical-align: middle; }
+  .loading { position: absolute; inset: 0; display: grid; place-items: center; color: var(--text2); }
+  @media (max-width: 640px) { .panel { left: 10px; width: auto; } }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <h1 id="title">Where my co-authors work</h1>
+  <p class="sub" id="sub"></p>
+  <div class="controls">
+    <div class="seg" id="views"></div>
+    <span id="chips" style="display:flex;gap:6px;flex-wrap:wrap"></span>
+  </div>
+  <div class="stage" id="stage">
+    <svg id="svg"></svg>
+    <div class="loading" id="loading">Loading map…</div>
+    <div class="tip" id="tip"></div>
+    <div class="panel" id="panel"><button class="close" id="close" aria-label="Close">×</button><div id="pbody"></div></div>
+  </div>
+  <div class="legend">
+    <span>Circle size: joint publications <svg id="sizes"></svg></span>
+    <span>Lines run from the home institution (★) to each co-author's current institution</span>
+    <span>Scroll to zoom · drag to pan · click a circle for names</span>
+  </div>
+</div>
+<!--LIBS-->
+<script>
+const DATA = /*__DATA__*/null;
+(async function () {
+  const W = 1200, H = 620;
+  const {inst, sectorColor} = DATA;
+  const home = inst.find(d => d.key === DATA.home);
+  const others = inst.filter(d => d.key !== DATA.home).sort((a, b) => b.nPapers - a.nPapers);
+  document.getElementById("title").textContent = `Where ${DATA.ego}'s co-authors work`;
+  document.getElementById("sub").textContent =
+    `${DATA.nPeople} co-authors on ${DATA.nPubs} publications, at ${inst.length} institutions in ${DATA.nCountries} countries. ` +
+    `Circle area and line width grow with the number of joint publications; colour shows the sector.`;
+
+  const world = window.WORLD_DATA || await (await fetch(window.WORLD_URL)).json();
+  document.getElementById("loading").remove();
+  const countries = topojson.feature(world, world.objects.countries).features.filter(f => f.id !== "010");
+
+  const proj = d3.geoNaturalEarth1().fitExtent([[10, 10], [W - 10, H - 10]],
+    {type: "MultiPoint", coordinates: [[-112, 62], [152, -42], [-112, -42], [152, 66], ...inst.map(d => [d.lon, d.lat])]});
+  const path = d3.geoPath(proj);
+  const svg = d3.select("#svg").attr("viewBox", `0 0 ${W} ${H}`);
+  const root = svg.append("g");
+  root.append("g").selectAll("path").data(countries).join("path").attr("class", "country").attr("d", path);
+  inst.forEach(d => { [d.px, d.py] = proj([d.lon, d.lat]); d.r0 = Math.sqrt(18 + 26 * d.nPapers) / 1.6; });
+
+  const sectors = Object.keys(sectorColor);
+  const hidden = new Set();
+  const arcs = root.append("g").selectAll("path").data(others.slice().reverse()).join("path").attr("class", "arc")
+    .attr("d", d => path({type: "LineString", coordinates: [[home.lon, home.lat], [d.lon, d.lat]]}))
+    .attr("stroke", d => SITE.sector(d.sector, sectorColor[d.sector])).attr("stroke-opacity", .5)
+    .attr("stroke-width", d => 0.7 + 0.6 * Math.sqrt(d.nPapers));
+  const dots = root.append("g").selectAll("circle").data(others.slice().reverse()).join("circle").attr("class", "inst")
+    .attr("cx", d => d.px).attr("cy", d => d.py).attr("fill", d => SITE.sector(d.sector, sectorColor[d.sector]));
+  const star = root.append("path").attr("class", "inst star")
+    .attr("d", d3.symbol(d3.symbolStar, 260)()).datum(home);
+  const gLab = root.append("g");
+
+  // ----- zoom + presets
+  let K = 1;
+  const ppu = () => svg.node().getBoundingClientRect().width / W;
+  // marks grow a little when zooming in, then keep a constant on-screen size
+  const shrink = () => Math.pow(Math.min(K, 4), 0.35) / K;
+  function resize() {
+    dots.attr("r", d => d.r0 * shrink());
+    star.attr("transform", `translate(${home.px},${home.py}) scale(${shrink()})`);
+  }
+  const zoom = d3.zoom().scaleExtent([1, 80]).translateExtent([[-50, -50], [W + 50, H + 50]])
+    .on("zoom", ev => { root.attr("transform", ev.transform); K = ev.transform.k; resize(); })
+    .on("end", placeLabels);
+  svg.call(zoom).on("dblclick.zoom", null);
+
+  const VIEWS = {"World": null, "Europe": [[-11, 43], [28, 63.5]], "Netherlands": [[3.6, 51.25], [6.2, 52.6]]};
+  const vbtn = d3.select("#views").selectAll("button").data(Object.keys(VIEWS)).join("button").text(d => d)
+    .classed("on", d => d === "World").on("click", (ev, v) => goto(v));
+  function goto(v) {
+    vbtn.classed("on", d => d === v);
+    let t = d3.zoomIdentity;
+    if (VIEWS[v]) {
+      const [[x0, y0], [x1, y1]] = VIEWS[v];
+      const a = proj([x0, y1]), b = proj([x1, y0]);
+      const k = 0.95 * Math.min(W / (b[0] - a[0]), H / (b[1] - a[1]));
+      t = d3.zoomIdentity.translate(W / 2, H / 2).scale(k).translate(-(a[0] + b[0]) / 2, -(a[1] + b[1]) / 2);
+    }
+    svg.transition().duration(900).call(zoom.transform, t);
+  }
+
+  // ----- labels: greedy, collision-free, in screen space
+  function placeLabels() {
+    const s = ppu() * K, fsPx = 12, fs = fsPx / s;
+    const tr = d3.zoomTransform(svg.node());
+    const [vx0, vy0] = tr.invert([0, 0]), [vx1, vy1] = tr.invert([W, H]);
+    const vis = d => !hidden.has(d.sector) && d.px >= vx0 && d.px <= vx1 && d.py >= vy0 && d.py <= vy1;
+    const pts = [home, ...others].filter(vis);
+    const placed = [], circles = pts.map(d => [d.px, d.py, (d === home ? 9 : d.r0) * shrink()]);
+    const free = b => {
+      if (b[0] < vx0 || b[2] > vx1 || b[1] < vy0 || b[3] > vy1) return false;
+      for (const p of placed) if (b[0] < p[2] && b[2] > p[0] && b[1] < p[3] && b[3] > p[1]) return false;
+      for (const [x, y, r] of circles) {
+        const dx = Math.max(b[0] - x, 0, x - b[2]), dy = Math.max(b[1] - y, 0, y - b[3]);
+        if (dx * dx + dy * dy < r * r) return false;
+      }
+      return true;
+    };
+    const out = [];
+    for (const d of pts) {
+      const txt = d === home ? `${d.short} (home)` : d.nPeople > 1 ? `${d.short} (${d.nPeople})` : d.short;
+      const w = 0.56 * fs * txt.length, h = fs * 1.1, r = (d === home ? 9 : d.r0) * shrink() + 3 / s;
+      for (const [dx, dy, a] of [[r, -h / 2, "start"], [-r, -h / 2, "end"], [0, -r - h, "middle"], [0, r, "middle"],
+                                  [r * .7, -r * .7 - h, "start"], [r * .7, r * .7, "start"], [-r * .7, -r * .7 - h, "end"], [-r * .7, r * .7, "end"]]) {
+        const x0 = a === "start" ? d.px + dx : a === "end" ? d.px + dx - w : d.px - w / 2;
+        const b = [x0, d.py + dy, x0 + w, d.py + dy + h];
+        if (free(b)) { placed.push(b); out.push({d, txt, x: a === "middle" ? d.px : d.px + dx, y: d.py + dy + h * .8, a}); break; }
+      }
+    }
+    gLab.selectAll("text").data(out, o => o.d.key).join("text").attr("class", "lab")
+      .attr("x", o => o.x).attr("y", o => o.y).attr("text-anchor", o => o.a).attr("font-size", fs)
+      .attr("stroke-width", 3 / s).attr("font-weight", o => o.d === home ? 600 : 400).text(o => o.txt);
+  }
+
+  // ----- hover / pin
+  const tip = document.getElementById("tip"), stage = document.getElementById("stage");
+  const panel = document.getElementById("panel"), pbody = document.getElementById("pbody");
+  const esc = s => String(s).replace(/[&<>"]/g, c => ({"&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;"}[c]));
+  const ppl = (d, max) => d.people.slice(0, max || 999).map(([n, k]) => `<li>${esc(n)} <span class="meta">· ${k} paper${k > 1 ? "s" : ""}</span></li>`).join("");
+  const head = d => `<b>${esc(d.name)}</b><div class="meta">${esc(d.city)}, ${esc(d.country)} · ${d.sector}</div>
+    <div>${d.nPeople} co-author${d.nPeople > 1 ? "s" : ""} · ${d.nPapers} joint publication${d.nPapers > 1 ? "s" : ""}</div>`;
+  function focus(d) {
+    svg.classed("focus", !!d);
+    arcs.classed("hl", a => a === d); dots.classed("hl", a => a === d); star.classed("hl", true);
+  }
+  let pinned = null;
+  [dots, star].forEach(sel => sel.on("mouseenter", (ev, d) => {
+    if (!pinned) focus(d);
+    tip.innerHTML = head(d) + `<ul>${ppl(d, 8)}</ul>` + (d.people.length > 8 ? `<div class="meta">+${d.people.length - 8} more · click to see all</div>` : "");
+    tip.style.opacity = 1; move(ev);
+  }).on("mousemove", move).on("mouseleave", () => { tip.style.opacity = 0; if (!pinned) focus(null); })
+    .on("click", (ev, d) => {
+      ev.stopPropagation(); pinned = d; focus(d); tip.style.opacity = 0;
+      pbody.innerHTML = head(d).replace("<b>", "<h2>").replace("</b>", "</h2>") + `<ul>${ppl(d)}</ul>`;
+      panel.style.display = "block";
+    }));
+  function move(ev) {
+    const r = stage.getBoundingClientRect();
+    let x = ev.clientX - r.left + 14, y = ev.clientY - r.top + 14;
+    if (x + 320 > r.width) x = ev.clientX - r.left - 334;
+    if (y + tip.offsetHeight > r.height) y = Math.max(4, r.height - tip.offsetHeight - 4);
+    tip.style.left = x + "px"; tip.style.top = y + "px";
+  }
+  const unpin = () => { pinned = null; panel.style.display = "none"; focus(null); };
+  document.getElementById("close").onclick = unpin;
+  svg.on("click", unpin);
+
+  // ----- sector filter
+  const chipHTML = s => `<span class="dot" style="background:${SITE.sector(s, sectorColor[s])}"></span>${s[0].toUpperCase() + s.slice(1)} (${others.filter(d => d.sector === s).length + (home.sector === s ? 1 : 0)})`;
+  const chipSel = d3.select("#chips").selectAll("span").data(sectors).join("span").attr("class", "chip").attr("tabindex", 0)
+    .on("keydown", function (ev) { if (ev.key === "Enter" || ev.key === " ") { ev.preventDefault(); this.click(); } })
+    .html(s => `<span class="dot" style="background:${SITE.sector(s, sectorColor[s])}"></span>${s[0].toUpperCase() + s.slice(1)} (${others.filter(d => d.sector === s).length + (home.sector === s ? 1 : 0)})`)
+    .on("click", function (ev, s) {
+      hidden.has(s) ? hidden.delete(s) : hidden.add(s);
+      d3.select(this).classed("off", hidden.has(s));
+      arcs.attr("display", d => hidden.has(d.sector) ? "none" : null);
+      dots.attr("display", d => hidden.has(d.sector) ? "none" : null);
+      placeLabels();
+    });
+
+  // size legend
+  const sz = d3.select("#sizes"); let ox = 4;
+  const LH = 2 * Math.sqrt(18 + 26 * 50) / 1.6 + 4;
+  [1, 5, 20, 50].forEach(v => {
+    const r = Math.sqrt(18 + 26 * v) / 1.6;
+    sz.append("circle").attr("cx", ox + r).attr("cy", LH - 2 - r).attr("r", r).style("fill", "var(--swatch)");
+    sz.append("text").attr("x", ox + 2 * r + 3).attr("y", LH - 3).attr("font-size", 11).style("fill", "var(--text2)").text(v);
+    ox += 2 * r + 24;
+  });
+  sz.attr("width", ox).attr("height", LH).attr("viewBox", `0 0 ${ox} ${LH}`);
+
+  SITE.onTheme(() => {
+    arcs.attr("stroke", d => SITE.sector(d.sector, sectorColor[d.sector]));
+    dots.attr("fill", d => SITE.sector(d.sector, sectorColor[d.sector]));
+    chipSel.html(chipHTML);
+  });
+
+  resize(); placeLabels();
+  window.addEventListener("resize", placeLabels);
+})();
+</script>
+</body>
+</html>

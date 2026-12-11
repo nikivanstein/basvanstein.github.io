@@ -1,0 +1,307 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Co-author network by research theme</title>
+<!--SITE-->
+<style>
+  .search input { width: 220px; }
+  .chips { display: flex; flex-wrap: wrap; gap: 6px; }
+  .chip.on { background: var(--on); border-color: var(--on); color: var(--on-fg); }
+  .search input { border-radius: 999px; padding: 5px 14px; }
+  svg { display: block; width: 100%; height: min(calc(var(--vh, 1vh) * 78), 860px); min-height: 520px; cursor: grab; }
+  svg:active { cursor: grabbing; }
+  .hull { stroke-width: 1; stroke-dasharray: 4 3; vector-effect: non-scaling-stroke; }
+  .edge { fill: none; stroke-linecap: round; vector-effect: non-scaling-stroke; transition: opacity .15s; }
+  .node { stroke: var(--halo); vector-effect: non-scaling-stroke; cursor: pointer; transition: opacity .15s; }
+  .tlab rect { fill: var(--bg); stroke-width: 1.6; vector-effect: non-scaling-stroke; }
+  .tlab text { fill: var(--strong); font-weight: 600; font-family: var(--sans); }
+  .tlab { cursor: pointer; }
+  svg.focus .node:not(.hl) { opacity: .12; }
+  svg.focus .edge:not(.hl) { opacity: .03 !important; }
+  svg.focus .lab:not(.hl) { opacity: .15; }
+  .tip { max-width: 340px; }
+  .bar { display: flex; height: 8px; border-radius: 4px; overflow: hidden; margin: 6px 0 4px; gap: 1px; }
+  .panel { width: 360px; }
+  .panel ol { padding-left: 18px; margin: 8px 0 0; }
+  .panel li { margin-bottom: 6px; }
+  .panel li .v { color: var(--text2); font-size: 12px; }
+  .legend svg { width: auto; height: 22px; min-height: 0; cursor: default; vertical-align: middle; }
+  @media (max-width: 640px) { .panel { left: 10px; width: auto; } .search input { width: 160px; } }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <h1 id="title">Co-author network by research theme</h1>
+  <p class="sub" id="sub"></p>
+  <div class="controls">
+    <div class="search"><input id="q" list="names" placeholder="Find a co-author…" autocomplete="off"><datalist id="names"></datalist></div>
+    <div class="chips" id="chips"></div>
+    <button class="btn" id="reset">Reset view</button>
+  </div>
+  <div class="stage" id="stage">
+    <svg id="svg"></svg>
+    <div class="tip" id="tip"></div>
+    <div class="panel" id="panel"><button class="close" id="close" aria-label="Close">×</button><div id="pbody"></div></div>
+  </div>
+  <div class="legend">
+    <span>Circle size: joint publications <svg id="sizes"></svg></span>
+    <span>Link: shared paper; coloured when both are in the same theme</span>
+    <span class="hint">Scroll to zoom · drag to pan · hover for details · click to pin</span>
+  </div>
+</div>
+<!--LIBS-->
+<script>
+const DATA = /*__DATA__*/null;
+(function () {
+  const S = 400;                                   // data units -> svg units
+  const {nodes, edges, themes, papers} = DATA;
+  const themeBy = Object.fromEntries(themes.map(t => [t.key, t]));
+  const byId = new Map(nodes.map(n => [n.id, n]));
+  themes.forEach((t, i) => { t.light = t.color; t.idx = i; });
+  const recolorThemes = () => themes.forEach(t => { t.color = SITE.themeColor(t.idx, t.light); });
+  recolorThemes();
+  nodes.forEach(n => { n.X = n.x * S; n.Y = n.y * S; n.r0 = 0.56 * Math.sqrt(28 + 55 * Math.sqrt(n.n)); n.nb = new Set(); });
+  edges.forEach(e => { e.a = byId.get(e.s); e.b = byId.get(e.t); e.a.nb.add(e.b); e.b.nb.add(e.a); });
+
+  document.getElementById("title").textContent = `${DATA.ego}'s co-author network by research theme`;
+  document.getElementById("sub").textContent =
+    `${nodes.length} co-authors on ${DATA.nPubs} publications (${DATA.years[0]}–${DATA.years[1]}). ` +
+    `${DATA.ego} is left out, since she is linked to everyone. Two co-authors are linked when they share a paper; ` +
+    `colour shows each co-author's dominant research theme.`;
+
+  // ----- view box
+  const cx = DATA.centre[0] * S, cy = DATA.centre[1] * S, R = DATA.radius * S;
+  const padX = 0.62 * S, padY = 0.16 * S;
+  const vb = [cx - R - padX, cy - R - padY, 2 * (R + padX), 2 * (R + padY)];
+  const svg = d3.select("#svg").attr("viewBox", vb.join(" ")).attr("preserveAspectRatio", "xMidYMid meet");
+  const root = svg.append("g");
+  const gHull = root.append("g"), gEdge = root.append("g"), gNode = root.append("g"),
+        gLab = root.append("g"), gTheme = root.append("g");
+
+  // hulls
+  const hSel = gHull.selectAll("path").data(themes.filter(t => t.hull.length)).join("path").attr("class", "hull")
+    .attr("d", t => "M" + t.hull.map(p => [p[0] * S, p[1] * S].join(",")).join("L") + "Z")
+    .attr("fill", t => t.color).attr("fill-opacity", .07).attr("stroke", t => t.color).attr("stroke-opacity", .35);
+
+  // edges
+  const sortedE = edges.slice().sort((a, b) => a.w - b.w);
+  const eSel = gEdge.selectAll("line").data(sortedE).join("line").attr("class", "edge")
+    .attr("x1", e => e.a.X).attr("y1", e => e.a.Y).attr("x2", e => e.b.X).attr("y2", e => e.b.Y)
+    .style("stroke", e => e.a.th === e.b.th ? themeBy[e.a.th].color : "var(--edge)")
+    .attr("stroke-width", e => 0.6 + 1.3 * Math.log(e.w))
+    .attr("opacity", e => 0.22 + 0.1 * Math.min(e.w - 1, 3));
+
+  // nodes
+  const nSel = gNode.selectAll("circle").data(nodes.slice().sort((a, b) => a.n - b.n)).join("circle")
+    .attr("class", "node").attr("cx", n => n.X).attr("cy", n => n.Y)
+    .attr("fill", n => themeBy[n.th].color).attr("stroke-width", 1.2);
+
+  // theme labels on the ring (font size fixed in screen pixels at zoom 1)
+  const tSel = gTheme.selectAll("g").data(themes).join("g").attr("class", "tlab");
+  function drawThemeLabels() {
+    const fs = 12.5 / pxPerUnit();
+    tSel.selectAll("*").remove();
+    tSel.each(function (t) {
+      const g = d3.select(this);
+      const lines = [...t.lines, `${t.nPeople} co-authors · ${t.nPapers} papers`];
+      const side = Math.abs(t.ux) > 0.3 ? Math.sign(t.ux) : 0;
+      const x = side ? cx + side * (R + padX - 14 / pxPerUnit()) : t.lx * S;
+      const y = side ? t.ly * S : cy + Math.sign(t.ly * S - cy) * (R + padY - 30 / pxPerUnit());
+      const anchor = side < 0 ? "start" : side > 0 ? "end" : "middle";
+      const txt = g.append("text").attr("font-size", fs).attr("text-anchor", anchor);
+      lines.forEach((l, i) => txt.append("tspan").attr("x", x).attr("y", y + (i - (lines.length - 1) / 2) * fs * 1.25 + fs * .35)
+        .text(l).attr("font-weight", i === lines.length - 1 ? 400 : 600).style("fill", i === lines.length - 1 ? "var(--text2)" : null));
+      const bb = txt.node().getBBox(), m = 7 / pxPerUnit();
+      g.insert("rect", "text").attr("x", bb.x - m).attr("y", bb.y - m * .7).attr("width", bb.width + 2 * m)
+        .attr("height", bb.height + 1.4 * m).attr("rx", 6 / pxPerUnit()).attr("stroke", t.color);
+      t.box = [bb.x - m, bb.y - m, bb.x + bb.width + m, bb.y + bb.height + m];
+    });
+  }
+
+  // ----- labels: greedy placement, recomputed after each zoom
+  let K = 1;
+  function pxPerUnit() {
+    const r = svg.node().getBoundingClientRect();
+    return Math.min(r.width / vb[2], r.height / vb[3]);
+  }
+  function placeLabels(extra) {
+    const ppu = pxPerUnit() * K;
+    const minN = K < 1.6 ? 4 : K < 2.6 ? 2 : 1;
+    const placed = themes.map(t => t.box);
+    const circles = nodes.map(n => [n.X, n.Y, n.r]);
+    const free = (b, boxesOnly) => {
+      for (const p of placed) if (b[0] < p[2] && b[2] > p[0] && b[1] < p[3] && b[3] > p[1]) return false;
+      if (boxesOnly) return true;
+      for (const [x, y, r] of circles) {
+        const dx = Math.max(b[0] - x, 0, x - b[2]), dy = Math.max(b[1] - y, 0, y - b[3]);
+        if (dx * dx + dy * dy < r * r * 0.9) return false;
+      }
+      return true;
+    };
+    const cand = (extra ? nodes.filter(n => extra.has(n)) : nodes.filter(n => n.n >= minN))
+      .sort((a, b) => (b === pinned) - (a === pinned) || b.n - a.n);
+    const out = [];
+    for (const n of cand) {
+      const fsPx = Math.min(16, 11 + 1.6 * Math.log1p(n.n / 3));
+      const fs = fsPx / ppu, w = 0.56 * fs * n.id.length, h = fs * 1.05, g = n.r + 2 / ppu;
+      const opts = [[g, -h / 2, "start"], [-g, -h / 2, "end"], [0, -g - h, "middle"], [0, g, "middle"],
+                    [g * .75, -g * .75 - h, "start"], [g * .75, g * .75, "start"], [-g * .75, -g * .75 - h, "end"],
+                    [-g * .75, g * .75, "end"]];
+      const must = n === pinned || n.n >= 30;           // pinned node and the main hubs are always named
+      for (const [pass, [dx, dy, a]] of [...opts.map(o => [0, o]), ...(must ? opts.map(o => [1, o]) : [])]) {
+        const x0 = a === "start" ? n.X + dx : a === "end" ? n.X + dx - w : n.X - w / 2;
+        const b = [x0, n.Y + dy, x0 + w, n.Y + dy + h];
+        if (free(b, pass === 1)) {
+          placed.push(b);
+          out.push({n, x: a === "start" ? n.X + dx : a === "end" ? n.X + dx : n.X, y: n.Y + dy + h * 0.8, a, fs,
+                    bold: n.n >= 10});
+          break;
+        }
+      }
+    }
+    gLab.selectAll("text").data(out, d => d.n.id).join("text").attr("class", "lab")
+      .attr("x", d => d.x).attr("y", d => d.y).attr("text-anchor", d => d.a)
+      .attr("font-size", d => d.fs).attr("stroke-width", d => 3 / ppu)
+      .attr("font-weight", d => d.bold ? 600 : 400).text(d => d.n.id)
+      .classed("hl", d => focusSet && focusSet.has(d.n));
+  }
+  function sizeNodes() {
+    nodes.forEach(n => n.r = n.r0 / Math.pow(K, 0.6) * 1.0 * (S / pxPerUnit() / S));
+    nSel.attr("r", n => n.r);
+  }
+
+  // ----- zoom
+  const zoom = d3.zoom().scaleExtent([0.8, 10]).on("zoom", ev => {
+    root.attr("transform", ev.transform); K = ev.transform.k; sizeNodes();
+  }).on("end", () => placeLabels(focusExtra()));
+  svg.call(zoom).on("dblclick.zoom", null);
+
+  // ----- focus / hover / pin
+  let focusSet = null, pinned = null, themeOn = null;
+  const tip = document.getElementById("tip"), stage = document.getElementById("stage");
+  function focusExtra() { return pinned ? new Set([pinned, ...pinned.nb]) : themeOn ? themeSet(themeOn) : null; }
+  function applyFocus(set) {
+    focusSet = set;
+    svg.classed("focus", !!set);
+    nSel.classed("hl", n => !!set && set.has(n));
+    eSel.classed("hl", e => !!set && set.has(e.a) && set.has(e.b) &&
+      (themeOn ? (e.a.th === themeOn && e.b.th === themeOn) : (e.a === pinned || e.b === pinned || e.a === hovered || e.b === hovered)));
+    gLab.selectAll("text").classed("hl", d => !!set && set.has(d.n));
+  }
+  let hovered = null;
+  function setFor(n) { return new Set([n, ...n.nb]); }
+  function themeBar(tc) {
+    const tot = Object.values(tc).reduce((a, b) => a + b, 0);
+    return `<div class="bar">${themes.filter(t => tc[t.key]).map(t =>
+      `<span title="${t.label}: ${tc[t.key]}" style="background:${t.color};flex:${tc[t.key] / tot}"></span>`).join("")}</div>`;
+  }
+  function paperList(ids, max) {
+    const ps = ids.map(i => ({id: i, ...papers[i]})).sort((a, b) => (b.y || 0) - (a.y || 0));
+    const shown = max ? ps.slice(0, max) : ps;
+    return {html: shown.map(p => `<li>${esc(p.t)} <span class="v">${p.y || ""}${p.v ? " · " + esc(p.v) : ""}</span></li>`).join(""),
+            more: ps.length - shown.length};
+  }
+  const esc = s => String(s).replace(/[&<>"]/g, c => ({"&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;"}[c]));
+  function tipHTML(n) {
+    const pl = paperList(n.p, 3);
+    return `<b>${esc(n.id)}</b><div class="meta">${esc(n.inst || "affiliation unknown")}${n.ctry ? " · " + esc(n.ctry) : ""}</div>
+      <div>${n.n} joint paper${n.n > 1 ? "s" : ""}${n.y0 ? ` · ${n.y0}${n.y1 !== n.y0 ? "–" + n.y1 : ""}` : ""} · ${n.nb.size} shared co-authors</div>
+      ${themeBar(n.tc)}<div class="meta">Mostly: ${themeBy[n.th].label}</div>
+      <ol style="padding-left:16px;margin:6px 0 0">${pl.html}</ol>${pl.more ? `<div class="meta">+${pl.more} more · click to see all</div>` : ""}`;
+  }
+  nSel.on("mouseenter", (ev, n) => {
+    hovered = n;
+    if (!pinned && !themeOn) applyFocus(setFor(n));
+    tip.innerHTML = tipHTML(n); tip.style.opacity = 1; moveTip(ev);
+  }).on("mousemove", moveTip).on("mouseleave", () => {
+    hovered = null; tip.style.opacity = 0;
+    if (!pinned && !themeOn) applyFocus(null);
+  }).on("click", (ev, n) => { ev.stopPropagation(); pin(n); });
+  function moveTip(ev) {
+    const r = stage.getBoundingClientRect();
+    let x = ev.clientX - r.left + 14, y = ev.clientY - r.top + 14;
+    if (x + 340 > r.width) x = ev.clientX - r.left - 354;
+    if (y + tip.offsetHeight > r.height) y = Math.max(4, r.height - tip.offsetHeight - 4);
+    tip.style.left = x + "px"; tip.style.top = y + "px";
+  }
+  const panel = document.getElementById("panel"), pbody = document.getElementById("pbody");
+  function pin(n) {
+    pinned = n; themeOn = null; updateChips();
+    applyFocus(setFor(n)); placeLabels(focusExtra());
+    const pl = paperList(n.p, 0);
+    const nbs = [...n.nb].sort((a, b) => b.n - a.n);
+    pbody.innerHTML = `<h2>${esc(n.id)}</h2><div class="meta">${esc(n.inst || "affiliation unknown")}${n.ctry ? " · " + esc(n.ctry) : ""}</div>
+      <p style="margin:6px 0">${n.n} joint paper${n.n > 1 ? "s" : ""} with ${esc(DATA.ego)}${n.y0 ? ` (${n.y0}${n.y1 !== n.y0 ? "–" + n.y1 : ""})` : ""}.</p>
+      ${themeBar(n.tc)}<div class="meta" style="font-size:12px">${themes.filter(t => n.tc[t.key]).map(t => `${t.label}: ${n.tc[t.key]}`).join(" · ")}</div>
+      <h3 style="font-size:14px;margin:12px 0 0">Joint publications</h3><ol>${pl.html}</ol>
+      ${nbs.length ? `<h3 style="font-size:14px;margin:12px 0 4px">Also wrote with (${nbs.length})</h3><div class="chips">${nbs.map(m =>
+        `<span class="chip" data-id="${esc(m.id)}"><span class="dot" style="background:${themeBy[m.th].color}"></span>${esc(m.id)}</span>`).join("")}</div>` : ""}`;
+    pbody.querySelectorAll(".chip[data-id]").forEach(c => c.onclick = () => focusNode(byId.get(c.dataset.id)));
+    panel.style.display = "block"; tip.style.opacity = 0;
+  }
+  function unpin() { pinned = null; panel.style.display = "none"; applyFocus(themeOn ? themeSet(themeOn) : null); placeLabels(focusExtra()); }
+  document.getElementById("close").onclick = unpin;
+  svg.on("click", () => { if (pinned) unpin(); else if (themeOn) { themeOn = null; updateChips(); applyFocus(null); } });
+
+  function focusNode(n) {
+    const r = svg.node().getBoundingClientRect(), k = 3;
+    const t = d3.zoomIdentity.translate(vb[0] + vb[2] / 2, vb[1] + vb[3] / 2).scale(k).translate(-n.X, -n.Y);
+    svg.transition().duration(650).call(zoom.transform, t).on("end", () => pin(n));
+  }
+
+  // ----- theme chips
+  const themeSet = key => new Set(nodes.filter(n => n.th === key));
+  const chips = d3.select("#chips").selectAll("span").data(themes).join("span").attr("class", "chip")
+    .attr("tabindex", 0).on("keydown", (ev, t) => { if (ev.key === "Enter" || ev.key === " ") { ev.preventDefault(); toggleTheme(t.key); } })
+    .html(t => `<span class="dot" style="background:${t.color}"></span>${t.label}`)
+    .on("click", (ev, t) => toggleTheme(t.key))
+    .on("mouseenter", (ev, t) => { if (!pinned && !themeOn) applyFocus(themeSet(t.key)); })
+    .on("mouseleave", () => { if (!pinned && !themeOn) applyFocus(null); });
+  tSel.on("click", (ev, t) => { ev.stopPropagation(); toggleTheme(t.key); });
+  function toggleTheme(key) {
+    if (pinned) { pinned = null; panel.style.display = "none"; }
+    themeOn = themeOn === key ? null : key; updateChips();
+    applyFocus(themeOn ? themeSet(themeOn) : null); placeLabels(focusExtra());
+  }
+  function updateChips() { chips.classed("on", t => t.key === themeOn); }
+
+  // ----- search
+  const dl = document.getElementById("names");
+  nodes.slice().sort((a, b) => a.id.localeCompare(b.id)).forEach(n => { const o = document.createElement("option"); o.value = n.id; dl.appendChild(o); });
+  document.getElementById("q").addEventListener("change", e => {
+    const n = byId.get(e.target.value.trim()) ||
+      nodes.find(m => m.id.toLowerCase().includes(e.target.value.trim().toLowerCase()));
+    if (n) focusNode(n);
+  });
+  document.getElementById("reset").onclick = () => {
+    themeOn = null; updateChips(); unpin(); document.getElementById("q").value = "";
+    svg.transition().duration(500).call(zoom.transform, d3.zoomIdentity);
+  };
+
+  // size legend
+  const sz = d3.select("#sizes"); let ox = 4;
+  [1, 5, 20, 100].forEach(v => {
+    const r = 0.56 * Math.sqrt(28 + 55 * Math.sqrt(v)) * 0.8;
+    sz.append("circle").attr("cx", ox + r).attr("cy", 11).attr("r", r).style("fill", "var(--swatch)");
+    sz.append("text").attr("x", ox + 2 * r + 3).attr("y", 15).attr("font-size", 11).style("fill", "var(--text2)").text(v);
+    ox += 2 * r + 24;
+  });
+  sz.attr("width", ox).attr("viewBox", `0 0 ${ox} 22`);
+
+  SITE.onTheme(() => {
+    recolorThemes();
+    hSel.attr("fill", t => t.color).attr("stroke", t => t.color);
+    eSel.style("stroke", e => e.a.th === e.b.th ? themeBy[e.a.th].color : "var(--edge)");
+    nSel.attr("fill", n => themeBy[n.th].color);
+    chips.html(t => `<span class="dot" style="background:${t.color}"></span>${t.label}`);
+    drawThemeLabels(); if (pinned) pin(pinned);
+  });
+
+  drawThemeLabels(); sizeNodes(); placeLabels(null);
+  window.addEventListener("resize", () => { drawThemeLabels(); sizeNodes(); placeLabels(focusExtra()); });
+})();
+</script>
+</body>
+</html>

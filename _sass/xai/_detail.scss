@@ -863,3 +863,23 @@ html[data-theme="dark"] .x-dateblock {
   .x-dateblock__day { font-size: 48px; }
   .x-feature__body { padding: 28px 24px; }
 }
+
+/* Co-author networks page (/coauthors/): two interactive graphs in iframes.
+   The pages inside (assets/coauthors/, built by scripts/coauthor_networks) set
+   their own height and follow the light/dark theme of this page. */
+.x-coauthors {
+  .x-section__inner { padding-top: 64px; padding-bottom: 64px; gap: 20px; }
+
+  &__frame {
+    display: block;
+    width: 100%;
+    border: 0;
+    background: transparent;
+  }
+
+  &__note {
+    max-width: 720px;
+    color: var(--x-muted);
+    font-size: 14px;
+  }
+}

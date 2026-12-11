@@ -1,0 +1,72 @@
+key,name,short,city,country,lat,lon,sector,n_coauthors,n_joint_authorships,coauthors,n_joint_papers
+leiden,Leiden University (LIACS),Leiden Univ.,Leiden,Netherlands,52.1686,4.4594,academia,71,343,Thomas Bäck; Anna V. Kononova; Qi Huang; Elena Raponi; Aske Plaat; Hao Wang; Kirill Antonov; Sofoklis Kitharidis; Matthijs van Leeuwen; Haoran Yin; Wojtek Kowalczyk; Lincen Yang; Zhong Li; Alexander Zeiser; Annie Wong; Ananta Shahane; André Thomaser; Christiaan Lamers; Suzan Verberne; Anthonie Schaap; Bernd Wagner; Cor Veenman; Ivan Olarte Rodriguez; Koen Ponse; Lucas Correia; Marios Kefalas; Max van Duijn; Yali Wang; Yingjie Fan; Yuxuan Zhu; Bas Milatz; Ben van Werkhoven; Christoph Kracke; Farrukh Baratov; Florian Neukart; Floris-Jan Willemsen; Georgios Laskaris; Gideon Hanse; Jacob de Nobel; Jan N. van Rijn; Jelle Westra; Jiahuizi Luo; Jiawen Kong; Johana Chen; Joost Broekens; Kees Joost Batenburg; L van Rooij; Marcel van der Holst; Maria Loleyt; Marius Ottolini; Martijn Halsema; Matīss Kalnāre; Michiel T. van der Meer; Mike Preuss; Mitra Baratchi; Mounir Hader; Peiwen Xing; Pepijn van Heiningen; Peter van der Putten; Po-Kai Chen; Robert Cabri; Sai Krishna Reddy Mulakkayala; Suzan Al-Nassar; Tarik Začiragić; Thierry van der Spek; Thomas M. Moerland; Wei Chen; Wenhu Li; Xi Chen; Xin Guo; Zahra Sadeghi,152
+sorbonne,"Sorbonne Université / LIP6, CNRS",Sorbonne / LIP6,Paris,France,48.8467,2.3566,academia,4,24,Diederick Vermetten; Furong Ye; Carola Doerr; Shadnan Azwad Khan,22
+tudelft,Delft University of Technology,TU Delft,Delft,Netherlands,52.0022,4.3736,academia,4,16,Roy de Winter; Jerome Loicq; Johannes Algera; Nandini Bhattacharya,14
+bmw,BMW Group,BMW Group,Munich,Germany,48.1771,11.5562,industry,11,32,Fu Xing Long; Markus Gitterle; Moritz Frenzel; Adrian König; Tobias Preintner; Marc Eric Vogt; Weixuan Yuan; Josef Meinhardt; Sebastian Illing; Sebastian Kreissl; Stephan Purr,14
+hri,Honda Research Institute Europe,Honda RI Europe,Offenbach,Germany,50.105,8.766,industry,7,34,Bernhard Sendhoff; Stefan Menzel; Thiago Rios; Patricia Wollstadt; Markus Olhofer; Ali Raza; Sneha Saha,11
+jyu,University of Jyväskylä,Univ. Jyväskylä,Jyväskylä,Finland,62.2373,25.7377,academia,1,8,Michael T.M. Emmerich,8
+swansea,Swansea University,Swansea Univ.,Swansea,United Kingdom,51.609,-3.98,academia,1,5,Fabio Caraffini,5
+divis,divis intelligent solutions,divis,Dortmund,Germany,51.5136,7.4653,industry,1,5,Peter Krause,5
+asml,ASML,ASML,Veldhoven,Netherlands,51.4053,5.4155,industry,3,7,Teus Tukker; Tiago Botari; Vidya Prasad,4
+napier,Edinburgh Napier University,Edinburgh Napier,Edinburgh,United Kingdom,55.933,-3.213,academia,3,5,Sarah L. Thomson; Emma Hart; Quentin Renau,3
+standrews,University of St Andrews,St Andrews,St Andrews,United Kingdom,56.3398,-2.7967,academia,3,4,Lars Kotthoff; Nguyen Dang; Phong Le,3
+vu,Vrije Universiteit Amsterdam,VU Amsterdam,Amsterdam,Netherlands,52.334,4.866,academia,4,4,Daan van den Berg; Emanuele Mezzi; Miltiadis Kofinas; Zhao Yang,3
+westlake,Westlake University,Westlake Univ.,Hangzhou,China,30.15,120.08,academia,1,3,Yaochu Jin,3
+adelaide,Adelaide University,Adelaide Univ.,Adelaide,Australia,-34.9206,138.6062,academia,2,3,Indu Bala; Frank Neumann,3
+rwth,RWTH Aachen University,RWTH Aachen,Aachen,Germany,50.7779,6.0778,academia,1,3,Roman Kalkreuth,3
+bielefeld,Bielefeld University,Bielefeld Univ.,Bielefeld,Germany,52.0373,8.4931,academia,2,6,Barbara Hammer; Christian Internò,3
+norce,NORCE Norwegian Research Centre,NORCE,Bergen,Norway,60.383,5.333,research institute,1,3,Ahmed Nabil Belbachir,3
+jsi,Jožef Stefan Institute,Jožef Stefan Inst.,Ljubljana,Slovenia,46.0424,14.4877,research institute,5,9,Ana Nikolikj; Gašper Petelin; Gjorgjina Cenikj; Tome Eftimov; Urban Škvorc,3
+esc,Netherlands eScience Center,eScience Center,Amsterdam,Netherlands,52.3567,4.9536,research institute,2,2,Elena Ranguelova; Sander van Rijn,2
+brno,Brno University of Technology,Brno UT,Brno,Czechia,49.2265,16.5947,academia,1,2,Jakub Kudela,2
+klm,KLM Royal Dutch Airlines,KLM,Amstelveen,Netherlands,52.3105,4.8556,industry,3,4,Asteris Apostolidis; Dirk van den Herik; Juan de Santiago Rojo Jr.,2
+cjob,C-Job Naval Architects,C-Job,Hoofddorp,Netherlands,52.3025,4.6889,industry,2,2,Matthys Dijkman; P Bronkhorst,2
+kuleuven,KU Leuven,KU Leuven,Leuven,Belgium,50.8798,4.7005,academia,2,2,Cees van Leeuwen; Yuhang Wang,2
+stirling,University of Stirling,Univ. Stirling,Stirling,United Kingdom,56.1458,-3.9203,academia,2,2,Alexander E.I. Brownlee; Gabriela Ochoa,2
+cro,CRO Aviano National Cancer Institute,CRO Aviano,Aviano,Italy,46.07,12.59,research institute,1,2,Francesca Da Ros,2
+tudarmstadt,TU Darmstadt,TU Darmstadt,Darmstadt,Germany,49.8728,8.6512,academia,1,2,Bekir Özcan,2
+birmingham,University of Birmingham,Univ. Birmingham,Birmingham,United Kingdom,52.4508,-1.9305,academia,1,2,Leandro Minku,2
+nus,National University of Singapore,NUS,Singapore,Singapore,1.2966,103.7764,academia,2,4,Bapi Dutta; Dikshit Chauhan,2
+nwafu,Northwest A&F University,NWAFU,Yangling,China,34.27,108.07,academia,1,2,Kaifeng Yang,2
+rpi,Rensselaer Polytechnic Institute,RPI,Troy,United States,42.7298,-73.6789,academia,1,2,Mohammad Mohammadi Amiri,2
+nitj,NIT Jalandhar,NIT Jalandhar,Jalandhar,India,31.3963,75.5357,academia,1,2,Anupam Yadav,2
+zurich,University of Zurich & ETH Zurich,UZH / ETH,Zurich,Switzerland,47.3769,8.5417,academia,1,2,Fei Liu,2
+tno,TNO,TNO,Delft,Netherlands,52.0,4.37,research institute,5,6,Marijn Siemons; Irina Malysheva; Martijn Veen; Ralf Kohlhaas; Stefan Philippi,2
+paderborn,Paderborn University,Paderborn Univ.,Paderborn,Germany,51.7069,8.7713,academia,3,4,Moritz Seiler; Britta Grimme; Heike Trautmann,2
+cwi,Centrum Wiskunde & Informatica,CWI,Amsterdam,Netherlands,52.3563,4.9516,research institute,1,1,Jiayang Shi,1
+keygene,KeyGene,KeyGene,Wageningen,Netherlands,51.9692,5.69,industry,2,2,Niek Bouman; Roeland C.H.J. van Ham,1
+wur,Wageningen University & Research,WUR,Wageningen,Netherlands,51.9851,5.6656,academia,1,1,Osman Mutlu,1
+nec,NEC Laboratories Europe,NEC Labs Europe,Heidelberg,Germany,49.4093,8.6942,industry,1,1,Zhao Xu,1
+mercedes,Mercedes-Benz AG,Mercedes-Benz,Stuttgart,Germany,48.783,9.221,industry,2,2,JC Goos; P Klein,1
+polito,Politecnico di Torino,PoliTo,Turin,Italy,45.0628,7.6624,academia,1,1,Cristina Rossetti,1
+fhv,Vorarlberg University of Applied Sciences,FH Vorarlberg,Dornbirn,Austria,47.4058,9.7442,academia,1,1,Michael Hellwig,1
+trento,University of Trento,Univ. Trento,Trento,Italy,46.0667,11.15,academia,1,1,Giovanni Iacca,1
+parma,University of Parma,Univ. Parma,Parma,Italy,44.8015,10.3279,academia,1,1,Stefano Cagnoni,1
+terraquantum,Terra Quantum,Terra Quantum,St. Gallen,Switzerland,47.4245,9.3767,industry,1,1,Reuben Brasher,1
+tum,Technical University of Munich,TU Munich,Munich,Germany,48.1497,11.5679,academia,1,1,Yunfei Deng,1
+augsburg,University of Augsburg,Univ. Augsburg,Augsburg,Germany,48.3333,10.9,academia,1,1,Phillip Müller,1
+fraunhofer_iof,Fraunhofer IOF,Fraunhofer IOF,Jena,Germany,50.933,11.581,research institute,1,1,René Berlich,1
+hbrs,Hochschule Bonn-Rhein-Sieg,H-BRS,Sankt Augustin,Germany,50.7807,7.1826,academia,1,1,Olaf Mersmann,1
+bochum,Ruhr University Bochum,RU Bochum,Bochum,Germany,51.4446,7.2617,academia,1,1,Tobias Glasmachers,1
+gwdg,GWDG,GWDG,Göttingen,Germany,51.558,9.946,research institute,1,1,Sebastian Krey,1
+thkoeln,TH Köln,TH Köln,Cologne,Germany,50.9353,6.9314,academia,2,2,Boris Naujoks; Thomas Bartz-Beielstein,1
+dnv,DNV,DNV,Hamburg,Germany,53.545,9.96,industry,1,1,V Bertram,1
+warwick,University of Warwick,Univ. Warwick,Coventry,United Kingdom,52.3793,-1.5615,academia,1,1,Paris Giampouras,1
+nottingham,University of Nottingham,Univ. Nottingham,Nottingham,United Kingdom,52.9387,-1.1965,academia,1,1,Rong Qu,1
+utb,Tomas Bata University in Zlín,TBU Zlín,Zlín,Czechia,49.2306,17.6573,academia,2,2,Adam Viktorin; Roman Senkerik,1
+queens,Queen's University,Queen's Univ.,Kingston,Canada,44.2253,-76.4951,academia,2,2,Ryan Zhou; Ting Hu,1
+rgu,Robert Gordon University,Robert Gordon Univ.,Aberdeen,United Kingdom,57.1186,-2.1386,academia,2,2,John McCall; Martin Fyvie,1
+newcastle,Newcastle University,Newcastle Univ.,Newcastle,United Kingdom,54.9799,-1.6147,academia,1,1,Jaume Bacardit,1
+edinburgh,University of Edinburgh,Univ. Edinburgh,Edinburgh,United Kingdom,55.9444,-3.1883,academia,1,1,Elizabeth Polgreen,1
+exeter,University of Exeter,Univ. Exeter,Exeter,United Kingdom,50.736,-3.534,academia,1,1,David Walker,1
+agh,AGH University of Krakow,AGH Krakow,Kraków,Poland,50.0647,19.9234,academia,1,1,Michal Pluháček,1
+upenn,University of Pennsylvania,UPenn,Philadelphia,United States,39.9522,-75.1932,academia,1,1,Rene Vidal,1
+alabama,University of Alabama,Univ. Alabama,Tuscaloosa,United States,33.214,-87.5391,academia,1,1,Kalyanmoy Deb,1
+ntu,Nanyang Technological University,NTU,Singapore,Singapore,1.3483,103.6831,academia,1,1,Yew-Soon Ong,1
+astar,A*STAR,A*STAR,Singapore,Singapore,1.2995,103.7872,research institute,3,3,Jian Cheng Wong; Shuaiqun Pan; Zhao Wei,1
+msu,Michigan State University,Michigan State,East Lansing,United States,42.7018,-84.4822,academia,1,1,Julian Blank,1
+nudt,National University of Defense Technology,NUDT,Changsha,China,28.22,112.99,academia,1,1,Zhiwei Yang,1
+greatbay,Great Bay University,Great Bay Univ.,Dongguan,China,22.9,113.87,academia,1,1,Yang Cao,1
+beihang,Beihang University,Beihang Univ.,Beijing,China,39.98,116.35,academia,3,3,Chuan Luo; Jianqiang Wang; Yi Chu,1
+pku,Peking University,Peking Univ.,Beijing,China,39.999,116.31,academia,1,1,Zaiwen Wen,1
+lingnan,Lingnan University,Lingnan Univ.,Hong Kong,China,22.41,113.98,academia,1,1,Xin Yao,1

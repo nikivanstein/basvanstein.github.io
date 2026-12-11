@@ -1,0 +1,73 @@
+key,name,short,city,country,lat,lon,sector
+leiden,"Leiden University (LIACS)",Leiden Univ.,Leiden,Netherlands,52.1686,4.4594,academia
+tudelft,Delft University of Technology,TU Delft,Delft,Netherlands,52.0022,4.3736,academia
+vu,Vrije Universiteit Amsterdam,VU Amsterdam,Amsterdam,Netherlands,52.3340,4.8660,academia
+cwi,Centrum Wiskunde & Informatica,CWI,Amsterdam,Netherlands,52.3563,4.9516,research institute
+esc,Netherlands eScience Center,eScience Center,Amsterdam,Netherlands,52.3567,4.9536,research institute
+wur,Wageningen University & Research,WUR,Wageningen,Netherlands,51.9851,5.6656,academia
+keygene,KeyGene,KeyGene,Wageningen,Netherlands,51.9692,5.6900,industry
+asml,ASML,ASML,Veldhoven,Netherlands,51.4053,5.4155,industry
+klm,KLM Royal Dutch Airlines,KLM,Amstelveen,Netherlands,52.3105,4.8556,industry
+cjob,C-Job Naval Architects,C-Job,Hoofddorp,Netherlands,52.3025,4.6889,industry
+tno,TNO,TNO,Delft,Netherlands,52.0000,4.3700,research institute
+kuleuven,KU Leuven,KU Leuven,Leuven,Belgium,50.8798,4.7005,academia
+sorbonne,"Sorbonne Université / LIP6, CNRS",Sorbonne / LIP6,Paris,France,48.8467,2.3566,academia
+hri,Honda Research Institute Europe,Honda RI Europe,Offenbach,Germany,50.1050,8.7660,industry
+bmw,BMW Group,BMW Group,Munich,Germany,48.1771,11.5562,industry
+mercedes,Mercedes-Benz AG,Mercedes-Benz,Stuttgart,Germany,48.7830,9.2210,industry
+divis,divis intelligent solutions,divis,Dortmund,Germany,51.5136,7.4653,industry
+nec,NEC Laboratories Europe,NEC Labs Europe,Heidelberg,Germany,49.4093,8.6942,industry
+dnv,DNV,DNV,Hamburg,Germany,53.5450,9.9600,industry
+rwth,RWTH Aachen University,RWTH Aachen,Aachen,Germany,50.7779,6.0778,academia
+bielefeld,Bielefeld University,Bielefeld Univ.,Bielefeld,Germany,52.0373,8.4931,academia
+paderborn,Paderborn University,Paderborn Univ.,Paderborn,Germany,51.7069,8.7713,academia
+munster,University of Münster,Univ. Münster,Münster,Germany,51.9636,7.6131,academia
+thkoeln,TH Köln,TH Köln,Cologne,Germany,50.9353,6.9314,academia
+hbrs,Hochschule Bonn-Rhein-Sieg,H-BRS,Sankt Augustin,Germany,50.7807,7.1826,academia
+bochum,Ruhr University Bochum,RU Bochum,Bochum,Germany,51.4446,7.2617,academia
+gwdg,GWDG,GWDG,Göttingen,Germany,51.5580,9.9460,research institute
+tudarmstadt,TU Darmstadt,TU Darmstadt,Darmstadt,Germany,49.8728,8.6512,academia
+tum,Technical University of Munich,TU Munich,Munich,Germany,48.1497,11.5679,academia
+augsburg,University of Augsburg,Univ. Augsburg,Augsburg,Germany,48.3333,10.9000,academia
+fraunhofer_iof,Fraunhofer IOF,Fraunhofer IOF,Jena,Germany,50.9330,11.5810,research institute
+zurich,University of Zurich & ETH Zurich,UZH / ETH,Zurich,Switzerland,47.3769,8.5417,academia
+terraquantum,Terra Quantum,Terra Quantum,St. Gallen,Switzerland,47.4245,9.3767,industry
+fhv,Vorarlberg University of Applied Sciences,FH Vorarlberg,Dornbirn,Austria,47.4058,9.7442,academia
+trento,University of Trento,Univ. Trento,Trento,Italy,46.0667,11.1500,academia
+parma,University of Parma,Univ. Parma,Parma,Italy,44.8015,10.3279,academia
+polito,Politecnico di Torino,PoliTo,Turin,Italy,45.0628,7.6624,academia
+cro,CRO Aviano National Cancer Institute,CRO Aviano,Aviano,Italy,46.0700,12.5900,research institute
+jsi,Jožef Stefan Institute,Jožef Stefan Inst.,Ljubljana,Slovenia,46.0424,14.4877,research institute
+brno,Brno University of Technology,Brno UT,Brno,Czechia,49.2265,16.5947,academia
+utb,Tomas Bata University in Zlín,TBU Zlín,Zlín,Czechia,49.2306,17.6573,academia
+agh,AGH University of Krakow,AGH Krakow,Kraków,Poland,50.0647,19.9234,academia
+jyu,University of Jyväskylä,Univ. Jyväskylä,Jyväskylä,Finland,62.2373,25.7377,academia
+norce,NORCE Norwegian Research Centre,NORCE,Bergen,Norway,60.3830,5.3330,research institute
+swansea,Swansea University,Swansea Univ.,Swansea,United Kingdom,51.6090,-3.9800,academia
+birmingham,University of Birmingham,Univ. Birmingham,Birmingham,United Kingdom,52.4508,-1.9305,academia
+warwick,University of Warwick,Univ. Warwick,Coventry,United Kingdom,52.3793,-1.5615,academia
+nottingham,University of Nottingham,Univ. Nottingham,Nottingham,United Kingdom,52.9387,-1.1965,academia
+exeter,University of Exeter,Univ. Exeter,Exeter,United Kingdom,50.7360,-3.5340,academia
+newcastle,Newcastle University,Newcastle Univ.,Newcastle,United Kingdom,54.9799,-1.6147,academia
+napier,Edinburgh Napier University,Edinburgh Napier,Edinburgh,United Kingdom,55.9330,-3.2130,academia
+edinburgh,University of Edinburgh,Univ. Edinburgh,Edinburgh,United Kingdom,55.9444,-3.1883,academia
+stirling,University of Stirling,Univ. Stirling,Stirling,United Kingdom,56.1458,-3.9203,academia
+standrews,University of St Andrews,St Andrews,St Andrews,United Kingdom,56.3398,-2.7967,academia
+rgu,Robert Gordon University,Robert Gordon Univ.,Aberdeen,United Kingdom,57.1186,-2.1386,academia
+queens,Queen's University,Queen's Univ.,Kingston,Canada,44.2253,-76.4951,academia
+alabama,University of Alabama,Univ. Alabama,Tuscaloosa,United States,33.2140,-87.5391,academia
+msu,Michigan State University,Michigan State,East Lansing,United States,42.7018,-84.4822,academia
+upenn,University of Pennsylvania,UPenn,Philadelphia,United States,39.9522,-75.1932,academia
+rpi,Rensselaer Polytechnic Institute,RPI,Troy,United States,42.7298,-73.6789,academia
+nitj,NIT Jalandhar,NIT Jalandhar,Jalandhar,India,31.3963,75.5357,academia
+nus,National University of Singapore,NUS,Singapore,Singapore,1.2966,103.7764,academia
+astar,A*STAR,A*STAR,Singapore,Singapore,1.2995,103.7872,research institute
+ntu,Nanyang Technological University,NTU,Singapore,Singapore,1.3483,103.6831,academia
+westlake,Westlake University,Westlake Univ.,Hangzhou,China,30.1500,120.0800,academia
+nwafu,Northwest A&F University,NWAFU,Yangling,China,34.2700,108.0700,academia
+nudt,National University of Defense Technology,NUDT,Changsha,China,28.2200,112.9900,academia
+greatbay,Great Bay University,Great Bay Univ.,Dongguan,China,22.9000,113.8700,academia
+beihang,Beihang University,Beihang Univ.,Beijing,China,39.9800,116.3500,academia
+pku,Peking University,Peking Univ.,Beijing,China,39.9990,116.3100,academia
+lingnan,Lingnan University,Lingnan Univ.,Hong Kong,China,22.4100,113.9800,academia
+adelaide,Adelaide University,Adelaide Univ.,Adelaide,Australia,-34.9206,138.6062,academia
