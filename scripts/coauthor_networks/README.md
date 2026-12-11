@@ -75,7 +75,6 @@ run `npm install d3@7 topojson-client@3 world-atlas@2` and then
 - Two Thomaser papers do not list the ego (Scholar truncated the author list). They are kept and marked `ego_listed=False`.
 - Each co-author is placed at their **current** primary affiliation (as on Scholar), not their affiliation at the time of the paper.
 - 62 affiliations are marked `assumed`, mostly students placed at Leiden and industry partners inferred from the paper topic. Rows with confidence `low` should be checked.
-- Marc Eric Vogt has no location yet: add an institution for him.
 
 ## Customising
 - Network labels: `python scripts/plot_network.py --min-label 3` labels more names; `--seed` gives an alternative layout.
