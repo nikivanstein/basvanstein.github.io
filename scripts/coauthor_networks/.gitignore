@@ -1,0 +1,5 @@
+figures/
+cache/
+web/
+node_modules/
+__pycache__/

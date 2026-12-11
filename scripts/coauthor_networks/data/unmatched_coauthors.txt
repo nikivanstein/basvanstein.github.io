@@ -1,0 +1,5 @@
+People without an affiliation row:
+Marc Eric Vogt
+
+Institution keys not in institutions.csv:
+

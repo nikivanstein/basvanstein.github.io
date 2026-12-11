@@ -1,0 +1,840 @@
+pub_id,position,raw_name,name,include,kind,year,themes,in_network
+P001,1,"Van Stein, Bas",Niki van Stein,True,paper,2013,bench;surrogate,True
+P001,2,"Emmerich, Michael",Michael T.M. Emmerich,True,paper,2013,bench;surrogate,True
+P001,3,"Yang, Zhiwei",Zhiwei Yang,True,paper,2013,bench;surrogate,True
+P002,1,"van Stein, Bas",Niki van Stein,True,paper,2015,surrogate;dl,True
+P002,2,"Wang, Hao",Hao Wang,True,paper,2015,surrogate;dl,True
+P002,3,"Kowalczyk, Wojtek",Wojtek Kowalczyk,True,paper,2015,surrogate;dl,True
+P002,4,"Bäck, Thomas",Thomas Bäck,True,paper,2015,surrogate;dl,True
+P002,5,"Emmerich, Michael",Michael T.M. Emmerich,True,paper,2015,surrogate;dl,True
+P003,1,"van Stein, Bas",Niki van Stein,True,paper,2016,industry,True
+P003,2,"Kowalczyk, Wojtek",Wojtek Kowalczyk,True,paper,2016,industry,True
+P003,3,"Bäck, Thomas",Thomas Bäck,True,paper,2016,industry,True
+P004,1,"Van Stein, Bas",Niki van Stein,True,paper,2016,industry,True
+P004,2,"Kowalczyk, Wojtek",Wojtek Kowalczyk,True,paper,2016,industry,True
+P005,1,"Van Stein, Bas",Niki van Stein,True,paper,2016,industry,True
+P005,2,"Van Leeuwen, Matthijs",Matthijs van Leeuwen,True,paper,2016,industry,True
+P005,3,"Bäck, Thomas",Thomas Bäck,True,paper,2016,industry,True
+P006,1,"van Stein, Bas",Niki van Stein,True,paper,2016,surrogate;dl,True
+P006,2,"Wang, Hao",Hao Wang,True,paper,2016,surrogate;dl,True
+P006,3,"Kowalczyk, Wojtek",Wojtek Kowalczyk,True,paper,2016,surrogate;dl,True
+P006,4,"Emmerich, Michael",Michael T.M. Emmerich,True,paper,2016,surrogate;dl,True
+P006,5,"Bäck, Thomas",Thomas Bäck,True,paper,2016,surrogate;dl,True
+P007,1,"Van Heiningen, Pepijn",Pepijn van Heiningen,True,paper,2016,surrogate,True
+P007,2,"van Stein, Bas",Niki van Stein,True,paper,2016,surrogate,True
+P007,3,"Bäck, Thomas",Thomas Bäck,True,paper,2016,surrogate,True
+P008,1,"Van Stein, Bas",Niki van Stein,True,paper,2020,surrogate,True
+P008,2,"Wang, Hao",Hao Wang,True,paper,2020,surrogate,True
+P008,3,"Kowalczyk, Wojtek",Wojtek Kowalczyk,True,paper,2020,surrogate,True
+P008,4,"Emmerich, Michael",Michael T.M. Emmerich,True,paper,2020,surrogate,True
+P008,5,"Bäck, Thomas",Thomas Bäck,True,paper,2020,surrogate,True
+P009,1,"Van Stein, Bas",Niki van Stein,True,paper,2016,industry,True
+P009,2,"Van Leeuwen, Matthijs",Matthijs van Leeuwen,True,paper,2016,industry,True
+P009,3,"Wang, Hao",Hao Wang,True,paper,2016,industry,True
+P009,4,"Purr, Stephan",Stephan Purr,True,paper,2016,industry,True
+P009,5,"Kreissl, Sebastian",Sebastian Kreissl,True,paper,2016,industry,True
+P009,6,"Meinhardt, Josef",Josef Meinhardt,True,paper,2016,industry,True
+P009,7,"Bäck, Thomas",Thomas Bäck,True,paper,2016,industry,True
+P010,1,"van Rijn, Sander",Sander van Rijn,True,paper,2017,bench,True
+P010,2,"Wang, Hao",Hao Wang,True,paper,2017,bench,True
+P010,3,"van Stein, Bas",Niki van Stein,True,paper,2017,bench,True
+P010,4,"Bäck, Thomas",Thomas Bäck,True,paper,2017,bench,True
+P011,1,"Stein, B",Niki van Stein,True,thesis/report,2011,,True
+P012,1,"Wang, Hao",Hao Wang,True,paper,2017,surrogate,True
+P012,2,"van Stein, Bas",Niki van Stein,True,paper,2017,surrogate,True
+P012,3,"Emmerich, Michael",Michael T.M. Emmerich,True,paper,2017,surrogate,True
+P012,4,"Bäck, Thomas",Thomas Bäck,True,paper,2017,surrogate,True
+P013,1,"Wang, Hao",Hao Wang,True,paper,2017,surrogate,True
+P013,2,"van Stein, Bas",Niki van Stein,True,paper,2017,surrogate,True
+P013,3,"Emmerich, Michael",Michael T.M. Emmerich,True,paper,2017,surrogate,True
+P013,4,"Back, Thomas",Thomas Bäck,True,paper,2017,surrogate,True
+P014,1,"van der Spek, Thierry",Thierry van der Spek,True,paper,2017,industry,True
+P014,2,"van Stein, Bas",Niki van Stein,True,paper,2017,industry,True
+P014,3,"van der Holst, Marcel",Marcel van der Holst,True,paper,2017,industry,True
+P014,4,"Bäck, Thomas",Thomas Bäck,True,paper,2017,industry,True
+P015,1,"van Stein, Bas",Niki van Stein,True,paper,2018,surrogate,True
+P015,2,"Wang, Hao",Hao Wang,True,paper,2018,surrogate,True
+P015,3,"Kowalczyk, Wojtek",Wojtek Kowalczyk,True,paper,2018,surrogate,True
+P015,4,"Bäck, Thomas",Thomas Bäck,True,paper,2018,surrogate,True
+P016,1,"De Winter, Roy",Roy de Winter,True,paper,2018,surrogate;eng,True
+P016,2,"Van Stein, Bas",Niki van Stein,True,paper,2018,surrogate;eng,True
+P016,3,"Dijkman, Matthys",Matthys Dijkman,True,paper,2018,surrogate;eng,True
+P016,4,"Bäck, Thomas",Thomas Bäck,True,paper,2018,surrogate;eng,True
+P017,1,"Hader, Mounir",Mounir Hader,True,thesis/report,2019,surrogate,True
+P017,2,"van Stein, Bas",Niki van Stein,True,thesis/report,2019,surrogate,True
+P017,3,"Verberne, Suzan",Suzan Verberne,True,thesis/report,2019,surrogate,True
+P018,1,"Rios, Thiago",Thiago Rios,True,paper,2019,eng;dl,True
+P018,2,"Wollstadt, Patricia",Patricia Wollstadt,True,paper,2019,eng;dl,True
+P018,3,"Van Stein, Bas",Niki van Stein,True,paper,2019,eng;dl,True
+P018,4,"Bäck, Thomas",Thomas Bäck,True,paper,2019,eng;dl,True
+P018,5,"Xu, Zhao",Zhao Xu,True,paper,2019,eng;dl,True
+P018,6,"Sendhoff, Bernhard",Bernhard Sendhoff,True,paper,2019,eng;dl,True
+P018,7,"Menzel, Stefan",Stefan Menzel,True,paper,2019,eng;dl,True
+P019,1,"Rios, Thiago",Thiago Rios,True,paper,2019,eng;dl,True
+P019,2,"Sendhoff, Bernhard",Bernhard Sendhoff,True,paper,2019,eng;dl,True
+P019,3,"Menzel, Stefan",Stefan Menzel,True,paper,2019,eng;dl,True
+P019,4,"Bäck, Thomas",Thomas Bäck,True,paper,2019,eng;dl,True
+P019,5,"Van Stein, Bas",Niki van Stein,True,paper,2019,eng;dl,True
+P020,1,"van Stein, Bas",Niki van Stein,True,paper,2019,surrogate,True
+P020,2,"Wang, Hao",Hao Wang,True,paper,2019,surrogate,True
+P020,3,"Bäck, Thomas",Thomas Bäck,True,paper,2019,surrogate,True
+P021,1,"Guo, Xin",Xin Guo,True,paper,2019,surrogate,True
+P021,2,"van Stein, Bas",Niki van Stein,True,paper,2019,surrogate,True
+P021,3,"Bäck, Thomas",Thomas Bäck,True,paper,2019,surrogate,True
+P022,1,"Rios, Thiago",Thiago Rios,True,paper,2020,eng;dl,True
+P022,2,"van Stein, Bas",Niki van Stein,True,paper,2020,eng;dl,True
+P022,3,"Menzel, Stefan",Stefan Menzel,True,paper,2020,eng;dl,True
+P022,4,"Back, Thomas",Thomas Bäck,True,paper,2020,eng;dl,True
+P022,5,"Sendhoff, Bernhard",Bernhard Sendhoff,True,paper,2020,eng;dl,True
+P022,6,"Wollstadt, Patricia",Patricia Wollstadt,True,paper,2020,eng;dl,True
+P023,1,"Wang, Yali",Yali Wang,True,paper,2020,surrogate,True
+P023,2,"van Stein, Bas",Niki van Stein,True,paper,2020,surrogate,True
+P023,3,"Bäck, Thomas",Thomas Bäck,True,paper,2020,surrogate,True
+P023,4,"Emmerich, Michael",Michael T.M. Emmerich,True,paper,2020,surrogate,True
+P024,1,"Rios, Thiago",Thiago Rios,True,paper,2020,eng;dl,True
+P024,2,"Kong, Jiawen",Jiawen Kong,True,paper,2020,eng;dl,True
+P024,3,"van Stein, Bas",Niki van Stein,True,paper,2020,eng;dl,True
+P024,4,"Bäck, Thomas",Thomas Bäck,True,paper,2020,eng;dl,True
+P024,5,"Wollstadt, Patricia",Patricia Wollstadt,True,paper,2020,eng;dl,True
+P024,6,"Sendhoff, Bernhard",Bernhard Sendhoff,True,paper,2020,eng;dl,True
+P024,7,"Menzel, Stefan",Stefan Menzel,True,paper,2020,eng;dl,True
+P025,1,"van Stein, Bas",Niki van Stein,True,paper,2020,surrogate,True
+P025,2,"Wang, Hao",Hao Wang,True,paper,2020,surrogate,True
+P025,3,"Bäck, Thomas",Thomas Bäck,True,paper,2020,surrogate,True
+P026,1,"Wang, Yali",Yali Wang,True,paper,2020,surrogate,True
+P026,2,"van Stein, Bas",Niki van Stein,True,paper,2020,surrogate,True
+P026,3,"Bäck, Thomas",Thomas Bäck,True,paper,2020,surrogate,True
+P026,4,"Emmerich, Michael",Michael T.M. Emmerich,True,paper,2020,surrogate,True
+P027,1,"de Winter, Roy",Roy de Winter,True,paper,2021,surrogate,True
+P027,2,"van Stein, Bas",Niki van Stein,True,paper,2021,surrogate,True
+P027,3,"Bäck, Thomas",Thomas Bäck,True,paper,2021,surrogate,True
+P028,1,"Stein, B van",Niki van Stein,True,thesis/report,2018,industry,True
+P029,1,"van Stein, Bas",Niki van Stein,True,paper,2021,bench,True
+P029,2,"Caraffini, Fabio",Fabio Caraffini,True,paper,2021,bench,True
+P029,3,"Kononova, Anna V",Anna V. Kononova,True,paper,2021,bench,True
+P030,1,"Zeiser, Alexander",Alexander Zeiser,True,paper,2021,industry,True
+P030,2,"van Stein, Bas",Niki van Stein,True,paper,2021,industry,True
+P030,3,"Bäck, Thomas",Thomas Bäck,True,paper,2021,industry,True
+P031,1,"Rios, Thiago",Thiago Rios,True,paper,2021,eng;dl,True
+P031,2,"van Stein, Bas",Niki van Stein,True,paper,2021,eng;dl,True
+P031,3,"Bäck, Thomas",Thomas Bäck,True,paper,2021,eng;dl,True
+P031,4,"Sendhoff, Bernhard",Bernhard Sendhoff,True,paper,2021,eng;dl,True
+P031,5,"Menzel, Stefan",Stefan Menzel,True,paper,2021,eng;dl,True
+P032,1,"Rios, Thiago",Thiago Rios,True,paper,2021,eng;dl,True
+P032,2,"van Stein, Bas",Niki van Stein,True,paper,2021,eng;dl,True
+P032,3,"Wollstadt, Patricia",Patricia Wollstadt,True,paper,2021,eng;dl,True
+P032,4,"Bäck, Thomas",Thomas Bäck,True,paper,2021,eng;dl,True
+P032,5,"Sendhoff, Bernhard",Bernhard Sendhoff,True,paper,2021,eng;dl,True
+P032,6,"Menzel, Stefan",Stefan Menzel,True,paper,2021,eng;dl,True
+P033,1,"Winter, R de",Roy de Winter,True,paper,2021,eng,True
+P033,2,"Stein, B",Niki van Stein,True,paper,2021,eng,True
+P033,3,"Bäck, T. H. W.",Thomas Bäck,True,paper,2021,eng,True
+P033,4,"Bertram, V",V Bertram,True,paper,2021,eng,True
+P034,1,"Vermetten, Diederick",Diederick Vermetten,True,paper,2022,bench,True
+P034,2,"van Stein, Bas",Niki van Stein,True,paper,2022,bench,True
+P034,3,"Caraffini, Fabio",Fabio Caraffini,True,paper,2022,bench,True
+P034,4,"Minku, Leandro L",Leandro Minku,True,paper,2022,bench,True
+P034,5,"Kononova, Anna V",Anna V. Kononova,True,paper,2022,bench,True
+P035,1,"Rios, Thiago",Thiago Rios,True,paper,2021,eng;industry,True
+P035,2,"Van Stein, Bas",Niki van Stein,True,paper,2021,eng;industry,True
+P035,3,"Bäck, Thomas",Thomas Bäck,True,paper,2021,eng;industry,True
+P035,4,"Sendhoff, Bernhard",Bernhard Sendhoff,True,paper,2021,eng;industry,True
+P035,5,"Menzel, Stefan",Stefan Menzel,True,paper,2021,eng;industry,True
+P036,1,"Ponse, Koen",Koen Ponse,True,paper,2021,eng,True
+P036,2,"Kononova, Anna V",Anna V. Kononova,True,paper,2021,eng,True
+P036,3,"Loleyt, Maria",Maria Loleyt,True,paper,2021,eng,True
+P036,4,"Van Stein, Bas",Niki van Stein,True,paper,2021,eng,True
+P037,1,"Kefalas, Marios",Marios Kefalas,True,paper,2022,xai;industry,True
+P037,2,"Santiago Rojo Jr, Juan de",Juan de Santiago Rojo Jr.,True,paper,2022,xai;industry,True
+P037,3,"Apostolidis, Asteris",Asteris Apostolidis,True,paper,2022,xai;industry,True
+P037,4,"Van Den Herik, Dirk",Dirk van den Herik,True,paper,2022,xai;industry,True
+P037,5,"van Stein, Bas",Niki van Stein,True,paper,2022,xai;industry,True
+P037,6,"Bäck, Thomas",Thomas Bäck,True,paper,2022,xai;industry,True
+P038,1,"Vermetten, Diederick",Diederick Vermetten,True,paper,2022,bench,True
+P038,2,"van Stein, Bas",Niki van Stein,True,paper,2022,bench,True
+P038,3,"Kononova, Anna V",Anna V. Kononova,True,paper,2022,bench,True
+P038,4,"Caraffini, Fabio",Fabio Caraffini,True,paper,2022,bench,True
+P039,1,"Kefalas, Marios",Marios Kefalas,True,paper,2022,industry,True
+P039,2,"van Stein, Bas",Niki van Stein,True,paper,2022,industry,True
+P039,3,"Baratchi, Mitra",Mitra Baratchi,True,paper,2022,industry,True
+P039,4,"Apostolidis, Asteris",Asteris Apostolidis,True,paper,2022,industry,True
+P039,5,"Bäck, Thomas",Thomas Bäck,True,paper,2022,industry,True
+P040,1,"Long, Fu Xing",Fu Xing Long,True,paper,2022,eng;industry,True
+P040,2,"van Stein, Bas",Niki van Stein,True,paper,2022,eng;industry,True
+P040,3,"Frenzel, Moritz",Moritz Frenzel,True,paper,2022,eng;industry,True
+P040,4,"Krause, Peter",Peter Krause,True,paper,2022,eng;industry,True
+P040,5,"Gitterle, Markus",Markus Gitterle,True,paper,2022,eng;industry,True
+P040,6,"Bäck, Thomas",Thomas Bäck,True,paper,2022,eng;industry,True
+P041,1,"de Winter, Roy",Roy de Winter,True,paper,2022,surrogate,True
+P041,2,"van Stein, Bas",Niki van Stein,True,paper,2022,surrogate,True
+P041,3,"Bäck, Thomas",Thomas Bäck,True,paper,2022,surrogate,True
+P042,1,"Vermetten, Diederick",Diederick Vermetten,True,paper,2022,bench,True
+P042,2,"Caraffini, Fabio",Fabio Caraffini,True,paper,2022,bench,True
+P042,3,"van Stein, Bas",Niki van Stein,True,paper,2022,bench,True
+P042,4,"Kononova, Anna V",Anna V. Kononova,True,paper,2022,bench,True
+P043,1,"Van Stein, Bas",Niki van Stein,True,paper,2022,xai,True
+P043,2,"Raponi, Elena",Elena Raponi,True,paper,2022,xai,True
+P043,3,"Sadeghi, Zahra",Zahra Sadeghi,True,paper,2022,xai,True
+P043,4,"Bouman, Niek",Niek Bouman,True,paper,2022,xai,True
+P043,5,"Van Ham, Roeland CHJ",Roeland C.H.J. van Ham,True,paper,2022,xai,True
+P043,6,"Bäck, Thomas",Thomas Bäck,True,paper,2022,xai,True
+P044,1,"Zeiser, Alexander",Alexander Zeiser,True,paper,2023,industry,True
+P044,2,"Özcan, Bekir",Bekir Özcan,True,paper,2023,industry,True
+P044,3,"Kracke, Christoph",Christoph Kracke,True,paper,2023,industry,True
+P044,4,"van Stein, Bas",Niki van Stein,True,paper,2023,industry,True
+P044,5,"Bäck, Thomas",Thomas Bäck,True,paper,2023,industry,True
+P045,1,"Long, Fu Xing",Fu Xing Long,True,paper,2023,bench,True
+P045,2,"Vermetten, Diederick",Diederick Vermetten,True,paper,2023,bench,True
+P045,3,"van Stein, Bas",Niki van Stein,True,paper,2023,bench,True
+P045,4,"Kononova, Anna V",Anna V. Kononova,True,paper,2023,bench,True
+P046,1,"Huang, Qi",Qi Huang,True,paper,2022,surrogate,True
+P046,2,"De Winter, Roy",Roy de Winter,True,paper,2022,surrogate,True
+P046,3,"Van Stein, Bas",Niki van Stein,True,paper,2022,surrogate,True
+P046,4,"Bäck, Thomas",Thomas Bäck,True,paper,2022,surrogate,True
+P046,5,"Kononova, Anna V",Anna V. Kononova,True,paper,2022,surrogate,True
+P047,1,"Van Stein, Bas",Niki van Stein,True,paper,2022,xai,True
+P047,2,"Raponi, Elena",Elena Raponi,True,paper,2022,xai,True
+P048,1,"Hanse, Gideon",Gideon Hanse,True,paper,2021,surrogate,True
+P048,2,"de Winter, Roy",Roy de Winter,True,paper,2021,surrogate,True
+P048,3,"van Stein, Bas",Niki van Stein,True,paper,2021,surrogate,True
+P048,4,"Bäck, Thomas",Thomas Bäck,True,paper,2021,surrogate,True
+P049,1,"Saha, Sneha",Sneha Saha,True,paper,2021,eng;dl,True
+P049,2,"Rios, Thiago",Thiago Rios,True,paper,2021,eng;dl,True
+P049,3,"Minku, Leandro L",Leandro Minku,True,paper,2021,eng;dl,True
+P049,4,"Stein, Bas Vas",Niki van Stein,True,paper,2021,eng;dl,True
+P049,5,"Wollstadt, Patricia",Patricia Wollstadt,True,paper,2021,eng;dl,True
+P049,6,"Yao, Xin",Xin Yao,True,paper,2021,eng;dl,True
+P049,7,"Back, Thomas",Thomas Bäck,True,paper,2021,eng;dl,True
+P049,8,"Sendhoff, Bernhard",Bernhard Sendhoff,True,paper,2021,eng;dl,True
+P049,9,"Menzel, Stefan",Stefan Menzel,True,paper,2021,eng;dl,True
+P050,1,"Zeiser, Alexander",Alexander Zeiser,True,paper,2023,industry,True
+P050,2,"Özcan, Bekir",Bekir Özcan,True,paper,2023,industry,True
+P050,3,"van Stein, Bas",Niki van Stein,True,paper,2023,industry,True
+P050,4,"Bäck, Thomas",Thomas Bäck,True,paper,2023,industry,True
+P051,1,"Van Stein, Bas",Niki van Stein,True,paper,2023,xai;bench,True
+P051,2,"Vermetten, Diederick",Diederick Vermetten,True,paper,2023,xai;bench,True
+P051,3,"Caraffini, Fabio",Fabio Caraffini,True,paper,2023,xai;bench,True
+P051,4,"Kononova, Anna V",Anna V. Kononova,True,paper,2023,xai;bench,True
+P052,1,"van Stein, Bas",Niki van Stein,True,paper,2023,bench,True
+P052,2,"Long, Fu Xing",Fu Xing Long,True,paper,2023,bench,True
+P052,3,"Frenzel, Moritz",Moritz Frenzel,True,paper,2023,bench,True
+P052,4,"Krause, Peter",Peter Krause,True,paper,2023,bench,True
+P052,5,"Gitterle, Markus",Markus Gitterle,True,paper,2023,bench,True
+P052,6,"Bäck, Thomas",Thomas Bäck,True,paper,2023,bench,True
+P053,1,"Long, Fu Xing",Fu Xing Long,True,paper,2023,bench,True
+P053,2,"Vermetten, Diederick",Diederick Vermetten,True,paper,2023,bench,True
+P053,3,"Kononova, Anna V",Anna V. Kononova,True,paper,2023,bench,True
+P053,4,"Kalkreuth, Roman",Roman Kalkreuth,True,paper,2023,bench,True
+P053,5,"Yang, Kaifeng",Kaifeng Yang,True,paper,2023,bench,True
+P053,6,"Bäck, Thomas",Thomas Bäck,True,paper,2023,bench,True
+P053,7,"van Stein, Niki",Niki van Stein,True,paper,2023,bench,True
+P054,1,"Bäck, Thomas HW",Thomas Bäck,True,paper,2023,bench,True
+P054,2,"Kononova, Anna V",Anna V. Kononova,True,paper,2023,bench,True
+P054,3,"van Stein, Bas",Niki van Stein,True,paper,2023,bench,True
+P054,4,"Wang, Hao",Hao Wang,True,paper,2023,bench,True
+P054,5,"Antonov, Kirill A",Kirill Antonov,True,paper,2023,bench,True
+P054,6,"Kalkreuth, Roman T",Roman Kalkreuth,True,paper,2023,bench,True
+P054,7,"de Nobel, Jacob",Jacob de Nobel,True,paper,2023,bench,True
+P054,8,"Vermetten, Diederick",Diederick Vermetten,True,paper,2023,bench,True
+P054,9,"de Winter, Roy",Roy de Winter,True,paper,2023,bench,True
+P054,10,"Ye, Furong",Furong Ye,True,paper,2023,bench,True
+P055,1,"Zeiser, Alexander",Alexander Zeiser,True,paper,2022,industry;dl,True
+P055,2,"van Stein, Bas",Niki van Stein,True,paper,2022,industry;dl,True
+P055,3,"Bäck, Thomas",Thomas Bäck,True,paper,2022,industry;dl,True
+P056,1,"Antonov, Kirill",Kirill Antonov,True,paper,2023,bench,True
+P056,2,"Kononova, Anna V",Anna V. Kononova,True,paper,2023,bench,True
+P056,3,"Bäck, Thomas",Thomas Bäck,True,paper,2023,bench,True
+P056,4,"van Stein, Niki",Niki van Stein,True,paper,2023,bench,True
+P057,1,"Huang, Qi",Qi Huang,True,paper,2023,industry,True
+P057,2,"Bäck, Thomas",Thomas Bäck,True,paper,2023,industry,True
+P057,3,"van Stein, Niki",Niki van Stein,True,paper,2023,industry,True
+P058,1,"van Stein, Niki",Niki van Stein,True,paper,2023,surrogate,True
+P058,2,"de Winter, Roy",Roy de Winter,True,paper,2023,surrogate,True
+P058,3,"Bäck, Thomas",Thomas Bäck,True,paper,2023,surrogate,True
+P058,4,"Kononova, Anna V",Anna V. Kononova,True,paper,2023,surrogate,True
+P059,1,"Antonov, Kirill",Kirill Antonov,True,paper,2023,eng,True
+P059,2,"Botari, Tiago",Tiago Botari,True,paper,2023,eng,True
+P059,3,"Tukker, Teuss",Teus Tukker,True,paper,2023,eng,True
+P059,4,"Bäck, Thomas",Thomas Bäck,True,paper,2023,eng,True
+P059,5,"van Stein, Niki",Niki van Stein,True,paper,2023,eng,True
+P059,6,"Kononova, Anna V",Anna V. Kononova,True,paper,2023,eng,True
+P060,1,"Lamers, Christiaan",Christiaan Lamers,True,paper,2023,dl,True
+P060,2,"Vidal, René",Rene Vidal,True,paper,2023,dl,True
+P060,3,"Belbachir, Nabil",Ahmed Nabil Belbachir,True,paper,2023,dl,True
+P060,4,"Van Stein, Niki",Niki van Stein,True,paper,2023,dl,True
+P060,5,"Bäeck, Thomas",Thomas Bäck,True,paper,2023,dl,True
+P060,6,"Giampouras, Paris",Paris Giampouras,True,paper,2023,dl,True
+P061,1,"Stein, B van",Niki van Stein,True,thesis/report,2013,industry,True
+P062,1,"Lamers, Christiaan",Christiaan Lamers,False,paper,2023,dl,False
+P062,2,"Vidal, René",Rene Vidal,False,paper,2023,dl,False
+P062,3,"Belbachir, Nabil",Ahmed Nabil Belbachir,False,paper,2023,dl,False
+P062,4,"van Stein, Niki",Niki van Stein,False,paper,2023,dl,False
+P062,5,"Bäck, Thomas",Thomas Bäck,False,paper,2023,dl,False
+P062,6,"Giampouras, Paris",Paris Giampouras,False,paper,2023,dl,False
+P062,7,"Memory, A Averaged Gradient Episodic",A Averaged Gradient Episodic Memory,False,paper,2023,dl,False
+P063,1,"Thomson, Sarah L",Sarah L. Thomson,True,paper,2023,xai,True
+P063,2,"van Stein, Niki",Niki van Stein,True,paper,2023,xai,True
+P063,3,"van den Berg, Daan",Daan van den Berg,True,paper,2023,xai,True
+P063,4,"van Leeuwen, Cees",Cees van Leeuwen,True,paper,2023,xai,True
+P064,1,"van Stein, Niki",Niki van Stein,True,paper,2025,xai;bench,True
+P064,2,"Vermetten, Diederick",Diederick Vermetten,True,paper,2025,xai;bench,True
+P064,3,"V. Kononova, Anna",Anna V. Kononova,True,paper,2025,xai;bench,True
+P064,4,"Bäck, Thomas",Thomas Bäck,True,paper,2025,xai;bench,True
+P065,1,"Huang, Qi",Qi Huang,True,paper,2024,xai;industry,True
+P065,2,"Chen, Wei",Wei Chen,True,paper,2024,xai;industry,True
+P065,3,"Bäck, Thomas",Thomas Bäck,True,paper,2024,xai;industry,True
+P065,4,"van Stein, Niki",Niki van Stein,True,paper,2024,xai;industry,True
+P066,1,"Antonov, Kirill",Kirill Antonov,True,paper,2024,bench;dl,True
+P066,2,"Kalkreuth, Roman",Roman Kalkreuth,True,paper,2024,bench;dl,True
+P066,3,"Yang, Kaifeng",Kaifeng Yang,True,paper,2024,bench;dl,True
+P066,4,"Bäck, Thomas",Thomas Bäck,True,paper,2024,bench;dl,True
+P066,5,"Stein, Niki",Niki van Stein,True,paper,2024,bench;dl,True
+P066,6,"Kononova, Anna",Anna V. Kononova,True,paper,2024,bench;dl,True
+P067,1,"De Winter, Roy",Roy de Winter,True,paper,2024,surrogate,True
+P067,2,"Milatz, Bas",Bas Milatz,True,paper,2024,surrogate,True
+P067,3,"Blank, Julian",Julian Blank,True,paper,2024,surrogate,True
+P067,4,"Van Stein, Niki",Niki van Stein,True,paper,2024,surrogate,True
+P067,5,"Bäck, Thomas",Thomas Bäck,True,paper,2024,surrogate,True
+P067,6,"Deb, Kalyanmoy",Kalyanmoy Deb,True,paper,2024,surrogate,True
+P068,1,"Winter, R de",Roy de Winter,True,paper,2022,surrogate,True
+P068,2,"Bronkhorst, P",P Bronkhorst,True,paper,2022,surrogate,True
+P068,3,"Stein, B",Niki van Stein,True,paper,2022,surrogate,True
+P068,4,"Bäck, T.H.W.",Thomas Bäck,True,paper,2022,surrogate,True
+P069,1,"Rooij, L van",L van Rooij,True,paper,2022,xai;eng,True
+P069,2,"Winter, R de",Roy de Winter,True,paper,2022,xai;eng,True
+P069,3,"Kononova, AV",Anna V. Kononova,True,paper,2022,xai;eng,True
+P069,4,"Stein, N van",Niki van Stein,True,paper,2022,xai;eng,True
+P070,1,"Thomaser, André",André Thomaser,True,paper,2023,bench;eng,True
+P070,2,"Vogt, Marc-Eric",Marc Eric Vogt,True,paper,2023,bench;eng,True
+P070,3,"Bäck, Thomas",Thomas Bäck,True,paper,2023,bench;eng,True
+P070,4,"Kononova, Anna V",Anna V. Kononova,True,paper,2023,bench;eng,True
+P071,1,"de Winter, Roy",Roy de Winter,False,paper,,,False
+P071,2,"Milatz, Bas",Bas Milatz,False,paper,,,False
+P071,3,"Blank, Julian",Julian Blank,False,paper,,,False
+P071,4,"van Stein, Niki",Niki van Stein,False,paper,,,False
+P071,5,"Bäck, Thomas",Thomas Bäck,False,paper,,,False
+P071,6,"Deb, Kalyanmoy",Kalyanmoy Deb,False,paper,,,False
+P072,1,"van Stein, Niki",Niki van Stein,True,paper,2024,bench,True
+P072,2,"Thomson, Sarah L",Sarah L. Thomson,True,paper,2024,bench,True
+P072,3,"Kononova, Anna V",Anna V. Kononova,True,paper,2024,bench,True
+P073,1,"Internò, Christian",Christian Internò,True,paper,2024,dl,True
+P073,2,"Raponi, Elena",Elena Raponi,True,paper,2024,dl,True
+P073,3,"van Stein, Niki",Niki van Stein,True,paper,2024,dl,True
+P073,4,"Bäck, Thomas",Thomas Bäck,True,paper,2024,dl,True
+P073,5,"Olhofer, Markus",Markus Olhofer,True,paper,2024,dl,True
+P073,6,"Jin, Yaochu",Yaochu Jin,True,paper,2024,dl,True
+P073,7,"Hammer, Barbara",Barbara Hammer,True,paper,2024,dl,True
+P074,1,"Van Stein, Niki",Niki van Stein,True,paper,2024,llm_aad,True
+P074,2,"Bäck, Thomas",Thomas Bäck,True,paper,2024,llm_aad,True
+P075,1,"Cenikj, Gjorgjina",Gjorgjina Cenikj,True,paper,2024,bench,True
+P075,2,"Nikolikj, Ana",Ana Nikolikj,True,paper,2024,bench,True
+P075,3,"Petelin, Gašper",Gašper Petelin,True,paper,2024,bench,True
+P075,4,"van Stein, Niki",Niki van Stein,True,paper,2024,bench,True
+P075,5,"Doerr, Carola",Carola Doerr,True,paper,2024,bench,True
+P075,6,"Eftimov, Tome",Tome Eftimov,True,paper,2024,bench,True
+P076,1,"Interno, Christian",Christian Internò,False,paper,2024,dl,False
+P076,2,"Raponi, Elena",Elena Raponi,False,paper,2024,dl,False
+P076,3,"van Stein, Niki",Niki van Stein,False,paper,2024,dl,False
+P076,4,"Bäck, Thomas",Thomas Bäck,False,paper,2024,dl,False
+P076,5,"Olhofer, Markus",Markus Olhofer,False,paper,2024,dl,False
+P076,6,"Jin, Yaochu",Yaochu Jin,False,paper,2024,dl,False
+P076,7,"Hammer, Barbara",Barbara Hammer,False,paper,2024,dl,False
+P077,1,"Antonov, Kirill",Kirill Antonov,True,paper,2024,eng,True
+P077,2,"Tukker, Teus",Teus Tukker,True,paper,2024,eng,True
+P077,3,"Botari, Tiago",Tiago Botari,True,paper,2024,eng,True
+P077,4,"Bäck, Thomas",Thomas Bäck,True,paper,2024,eng,True
+P077,5,"Kononova, Anna V",Anna V. Kononova,True,paper,2024,eng,True
+P077,6,"van Stein, Niki",Niki van Stein,True,paper,2024,eng,True
+P078,1,"Thomaser, André",André Thomaser,True,paper,2023,bench,True
+P078,2,"Vogt, Marc-Eric",Marc Eric Vogt,True,paper,2023,bench,True
+P078,3,"Bäck, Thomas",Thomas Bäck,True,paper,2023,bench,True
+P078,4,"Kononova, Anna V",Anna V. Kononova,True,paper,2023,bench,True
+P079,1,"de Winter, Roy",Roy de Winter,True,paper,2024,bench;industry,True
+P079,2,"Long, Fu Xing",Fu Xing Long,True,paper,2024,bench;industry,True
+P079,3,"Thomaser, Andre",André Thomaser,True,paper,2024,bench;industry,True
+P079,4,"Bäck, Thomas HW",Thomas Bäck,True,paper,2024,bench;industry,True
+P079,5,"van Stein, Niki",Niki van Stein,True,paper,2024,bench;industry,True
+P079,6,"Kononova, Anna V",Anna V. Kononova,True,paper,2024,bench;industry,True
+P080,1,"Long, Fu Xing",Fu Xing Long,True,paper,2024,surrogate;eng,True
+P080,2,"van Stein, Bas",Niki van Stein,True,paper,2024,surrogate;eng,True
+P080,3,"Frenzel, Moritz",Moritz Frenzel,True,paper,2024,surrogate;eng,True
+P080,4,"Krause, Peter",Peter Krause,True,paper,2024,surrogate;eng,True
+P080,5,"Gitterle, Markus",Markus Gitterle,True,paper,2024,surrogate;eng,True
+P080,6,"Bäck, Thomas",Thomas Bäck,True,paper,2024,surrogate;eng,True
+P081,1,"Huang, Qi",Qi Huang,True,paper,2024,xai,True
+P081,2,"Mezzi, Emanuele",Emanuele Mezzi,True,paper,2024,xai,True
+P081,3,"Mutlu, Osman",Osman Mutlu,True,paper,2024,xai,True
+P081,4,"Kofinas, Miltiadis",Miltiadis Kofinas,True,paper,2024,xai,True
+P081,5,"Prasad, Vidya",Vidya Prasad,True,paper,2024,xai,True
+P081,6,"Khan, Shadnan Azwad",Shadnan Azwad Khan,True,paper,2024,xai,True
+P081,7,"Ranguelova, Elena",Elena Ranguelova,True,paper,2024,xai,True
+P081,8,"van Stein, Niki",Niki van Stein,True,paper,2024,xai,True
+P082,1,"de Winter, Roy",Roy de Winter,True,paper,2024,surrogate,True
+P082,2,"Bäck, Thomas",Thomas Bäck,True,paper,2024,surrogate,True
+P082,3,"Van Stein, Niki",Niki van Stein,True,paper,2024,surrogate,True
+P083,1,"Halsema, Martijn",Martijn Halsema,True,paper,2024,bench,True
+P083,2,"Vermetten, Diederick",Diederick Vermetten,True,paper,2024,bench,True
+P083,3,"Bäck, Thomas",Thomas Bäck,True,paper,2024,bench,True
+P083,4,"Van Stein, Niki",Niki van Stein,True,paper,2024,bench,True
+P084,1,"Shahane, Ananta",Ananta Shahane,True,paper,2024,surrogate,True
+P084,2,"Van Stein, Niki",Niki van Stein,True,paper,2024,surrogate,True
+P084,3,"Fan, Yingjie",Yingjie Fan,True,paper,2024,surrogate,True
+P085,1,"Long, Fu Xing",Fu Xing Long,True,paper,2024,bench;dl,True
+P085,2,"Frenzel, Moritz",Moritz Frenzel,True,paper,2024,bench;dl,True
+P085,3,"Krause, Peter",Peter Krause,True,paper,2024,bench;dl,True
+P085,4,"Gitterle, Markus",Markus Gitterle,True,paper,2024,bench;dl,True
+P085,5,"Bäck, Thomas",Thomas Bäck,True,paper,2024,bench;dl,True
+P085,6,"Stein, Niki van",Niki van Stein,True,paper,2024,bench;dl,True
+P086,1,"Antonov, Kirill",Kirill Antonov,True,paper,2024,eng,True
+P086,2,"Siemons, Marijn",Marijn Siemons,True,paper,2024,eng,True
+P086,3,"van Stein, Niki",Niki van Stein,True,paper,2024,eng,True
+P086,4,"Bäck, Thomas HW",Thomas Bäck,True,paper,2024,eng,True
+P086,5,"Kohlhaas, Ralf",Ralf Kohlhaas,True,paper,2024,eng,True
+P086,6,"Kononova, Anna V",Anna V. Kononova,True,paper,2024,eng,True
+P087,1,"Van Stein, Niki",Niki van Stein,True,paper,2024,llm_aad;surrogate,True
+P087,2,"Vermetten, Diederick",Diederick Vermetten,True,paper,2024,llm_aad;surrogate,True
+P087,3,"Bäck, Thomas",Thomas Bäck,True,paper,2024,llm_aad;surrogate,True
+P088,1,"Zhou, Ryan",Ryan Zhou,True,paper,2024,xai,True
+P088,2,"Bacardit, Jaume",Jaume Bacardit,True,paper,2024,xai,True
+P088,3,"Brownlee, Alexander Edward Ian",Alexander E.I. Brownlee,True,paper,2024,xai,True
+P088,4,"Cagnoni, Stefano",Stefano Cagnoni,True,paper,2024,xai,True
+P088,5,"Fyvie, Martin",Martin Fyvie,True,paper,2024,xai,True
+P088,6,"Iacca, Giovanni",Giovanni Iacca,True,paper,2024,xai,True
+P088,7,"McCall, John",John McCall,True,paper,2024,xai,True
+P088,8,"van Stein, Niki",Niki van Stein,True,paper,2024,xai,True
+P088,9,"Walker, David",David Walker,True,paper,2024,xai,True
+P088,10,"Hu, Ting",Ting Hu,True,paper,2024,xai,True
+P089,1,"Ponse, Koen",Koen Ponse,True,paper,2024,llm,True
+P089,2,"Plaat, Aske",Aske Plaat,True,paper,2024,llm,True
+P089,3,"van Stein, Niki",Niki van Stein,True,paper,2024,llm,True
+P089,4,"Moerland, Thomas M",Thomas M. Moerland,True,paper,2024,llm,True
+P090,1,"Siemons, Marijn",Marijn Siemons,True,paper,2025,eng,True
+P090,2,"Veen, Martijn",Martijn Veen,True,paper,2025,eng,True
+P090,3,"Malysheva, Irina",Irina Malysheva,True,paper,2025,eng,True
+P090,4,"Algera, Johannes",Johannes Algera,True,paper,2025,eng,True
+P090,5,"Philippi, Stefan",Stefan Philippi,True,paper,2025,eng,True
+P090,6,"Antonov, Kirill",Kirill Antonov,True,paper,2025,eng,True
+P090,7,"van Stein, Niki",Niki van Stein,True,paper,2025,eng,True
+P090,8,"Loicq, Jérôme",Jerome Loicq,True,paper,2025,eng,True
+P090,9,"Bhattacharya, Nandini",Nandini Bhattacharya,True,paper,2025,eng,True
+P090,10,"Berlich, René",René Berlich,True,paper,2025,eng,True
+P091,1,"Thomson, Sarah L",Sarah L. Thomson,True,paper,2025,bench,True
+P091,2,"Renau, Quentin",Quentin Renau,True,paper,2025,bench,True
+P091,3,"Vermetten, Diederick",Diederick Vermetten,True,paper,2025,bench,True
+P091,4,"Hart, Emma",Emma Hart,True,paper,2025,bench,True
+P091,5,"Stein, Niki van",Niki van Stein,True,paper,2025,bench,True
+P091,6,"Kononova, Anna V",Anna V. Kononova,True,paper,2025,bench,True
+P092,1,"Schaap, Anthonie",Anthonie Schaap,True,paper,2024,xai;dl,True
+P092,2,"Kitharidis, Sofoklis",Sofoklis Kitharidis,True,paper,2024,xai;dl,True
+P092,3,"van Stein, Niki",Niki van Stein,True,paper,2024,xai;dl,True
+P093,1,"Li, Zhong",Zhong Li,False,paper,2025,dl,False
+P093,2,"Huang, Qi",Qi Huang,False,paper,2025,dl,False
+P093,3,"Yang, Lincen",Lincen Yang,False,paper,2025,dl,False
+P093,4,"Shi, Jiayang",Jiayang Shi,False,paper,2025,dl,False
+P093,5,"Yang, Zhao",Zhao Yang,False,paper,2025,dl,False
+P093,6,"van Stein, Niki",Niki van Stein,False,paper,2025,dl,False
+P093,7,"Bäck, Thomas",Thomas Bäck,False,paper,2025,dl,False
+P093,8,"van Leeuwen, Matthijs",Matthijs van Leeuwen,False,paper,2025,dl,False
+P094,1,"Al-Nassar, Suzan",Suzan Al-Nassar,True,paper,2024,surrogate,True
+P094,2,"Van Stein, Niki",Niki van Stein,True,paper,2024,surrogate,True
+P094,3,"Fan, Yingjie",Yingjie Fan,True,paper,2024,surrogate,True
+P095,1,"van Stein, Niki",Niki van Stein,True,paper,2025,llm_aad,True
+P095,2,"V. Kononova, Anna",Anna V. Kononova,True,paper,2025,llm_aad,True
+P095,3,"Kotthoff, Lars",Lars Kotthoff,True,paper,2025,llm_aad,True
+P095,4,"Bäck, Thomas",Thomas Bäck,True,paper,2025,llm_aad,True
+P096,1,"Yin, Haoran",Haoran Yin,True,paper,2025,llm_aad;eng,True
+P096,2,"Kononova, Anna V",Anna V. Kononova,True,paper,2025,llm_aad;eng,True
+P096,3,"Bäck, Thomas",Thomas Bäck,True,paper,2025,llm_aad;eng,True
+P096,4,"van Stein, Niki",Niki van Stein,True,paper,2025,llm_aad;eng,True
+P097,1,"Plaat, Aske",Aske Plaat,True,paper,2025,llm,True
+P097,2,"Van Duijn, Max",Max van Duijn,True,paper,2025,llm,True
+P097,3,"Van Stein, Niki",Niki van Stein,True,paper,2025,llm,True
+P097,4,"Preuss, Mike",Mike Preuss,True,paper,2025,llm,True
+P097,5,"Van der Putten, Peter",Peter van der Putten,True,paper,2025,llm,True
+P097,6,"Batenburg, Kees Joost",Kees Joost Batenburg,True,paper,2025,llm,True
+P098,1,"Long, Fu Xing",Fu Xing Long,True,paper,2025,surrogate;eng,True
+P098,2,"van Stein, Niki",Niki van Stein,True,paper,2025,surrogate;eng,True
+P098,3,"Frenzel, Moritz",Moritz Frenzel,True,paper,2025,surrogate;eng,True
+P098,4,"Krause, Peter",Peter Krause,True,paper,2025,surrogate;eng,True
+P098,5,"Gitterle, Markus",Markus Gitterle,True,paper,2025,surrogate;eng,True
+P098,6,"Bäck, Thomas",Thomas Bäck,True,paper,2025,surrogate;eng,True
+P099,1,"Yin, Haoran",Haoran Yin,True,paper,2025,llm_aad,True
+P099,2,"Kononova, Anna V",Anna V. Kononova,True,paper,2025,llm_aad,True
+P099,3,"Bäck, Thomas",Thomas Bäck,True,paper,2025,llm_aad,True
+P099,4,"van Stein, Niki",Niki van Stein,True,paper,2025,llm_aad,True
+P100,1,"van Stein, Niki",Niki van Stein,True,paper,2025,llm_aad;bench,True
+P100,2,"V. Kononova, Anna",Anna V. Kononova,True,paper,2025,llm_aad;bench,True
+P100,3,"Yin, Haoran",Haoran Yin,True,paper,2025,llm_aad;bench,True
+P100,4,"Bäck, Thomas",Thomas Bäck,True,paper,2025,llm_aad;bench,True
+P101,1,"van Stein, Niki",Niki van Stein,True,paper,2025,xai,True
+P101,2,"Huang, Qi",Qi Huang,True,paper,2025,xai,True
+P101,3,"Raponi, Elena",Elena Raponi,True,paper,2025,xai,True
+P102,1,"Raponi, Elena",Elena Raponi,True,paper,2025,xai;industry,True
+P102,2,"Rodriguez, Ivan Olarte",Ivan Olarte Rodriguez,True,paper,2025,xai;industry,True
+P102,3,"van Stein, Niki",Niki van Stein,True,paper,2025,xai;industry,True
+P103,1,"Kononova, Anna V",Anna V. Kononova,True,paper,2025,xai;bench,True
+P103,2,"Vermetten, Diederick",Diederick Vermetten,True,paper,2025,xai;bench,True
+P103,3,"van Stein, Niki",Niki van Stein,True,paper,2025,xai;bench,True
+P104,1,"van Stein, Niki",Niki van Stein,True,paper,2025,xai,True
+P104,2,"Kononova, Anna V",Anna V. Kononova,True,paper,2025,xai,True
+P105,1,"van Stein, Niki",Niki van Stein,True,paper,2025,xai,True
+P105,2,"Kononova, Anna V",Anna V. Kononova,True,paper,2025,xai,True
+P106,1,"Preintner, Tobias",Tobias Preintner,True,paper,2025,xai;eng;llm,True
+P106,2,"Yuan, Weixuan",Weixuan Yuan,True,paper,2025,xai;eng;llm,True
+P106,3,"Huang, Qi",Qi Huang,True,paper,2025,xai;eng;llm,True
+P106,4,"König, Adrian",Adrian König,True,paper,2025,xai;eng;llm,True
+P106,5,"Bäck, Thomas",Thomas Bäck,True,paper,2025,xai;eng;llm,True
+P106,6,"Raponi, Elena",Elena Raponi,True,paper,2025,xai;eng;llm,True
+P106,7,"van Stein, Niki",Niki van Stein,True,paper,2025,xai;eng;llm,True
+P107,1,"Wong, Annie",Annie Wong,True,paper,2025,llm,True
+P107,2,"Bäck, Thomas",Thomas Bäck,True,paper,2025,llm,True
+P107,3,"Plaat, Aske",Aske Plaat,True,paper,2025,llm,True
+P107,4,"van Stein, Niki",Niki van Stein,True,paper,2025,llm,True
+P107,5,"Kononova, Anna V",Anna V. Kononova,True,paper,2025,llm,True
+P108,1,"Chauhan, Dikshit",Dikshit Chauhan,True,paper,2025,llm_aad,True
+P108,2,"Dutta, Bapi",Bapi Dutta,True,paper,2025,llm_aad,True
+P108,3,"Bala, Indu",Indu Bala,True,paper,2025,llm_aad,True
+P108,4,"van Stein, Niki",Niki van Stein,True,paper,2025,llm_aad,True
+P108,5,"Bäck, Thomas",Thomas Bäck,True,paper,2025,llm_aad,True
+P108,6,"Yadav, Anupam",Anupam Yadav,True,paper,2025,llm_aad,True
+P109,1,"Li, Wenhu",Wenhu Li,True,paper,2026,llm_aad;surrogate,True
+P109,2,"van Stein, Niki",Niki van Stein,True,paper,2026,llm_aad;surrogate,True
+P109,3,"Bäck, Thomas",Thomas Bäck,True,paper,2026,llm_aad;surrogate,True
+P109,4,"Raponi, Elena",Elena Raponi,True,paper,2026,llm_aad;surrogate,True
+P110,1,"Lamers, Christiaan",Christiaan Lamers,True,paper,2025,dl,True
+P110,2,"Belbachir, Ahmed Nabil",Ahmed Nabil Belbachir,True,paper,2025,dl,True
+P110,3,"Bäck, Thomas",Thomas Bäck,True,paper,2025,dl,True
+P110,4,"van Stein, Niki",Niki van Stein,True,paper,2025,dl,True
+P111,1,"van Stein, Niki",Niki van Stein,True,paper,2025,llm_aad,True
+P111,2,"Yin, Haoran",Haoran Yin,True,paper,2025,llm_aad,True
+P111,3,"Kononova, Anna V",Anna V. Kononova,True,paper,2025,llm_aad,True
+P111,4,"Bäck, Thomas",Thomas Bäck,True,paper,2025,llm_aad,True
+P111,5,"Ochoa, Gabriela",Gabriela Ochoa,True,paper,2025,llm_aad,True
+P112,1,"Internò, Christian",Christian Internò,True,paper,2024,dl,True
+P112,2,"Raponi, Elena",Elena Raponi,True,paper,2024,dl,True
+P112,3,"van Stein, Niki",Niki van Stein,True,paper,2024,dl,True
+P112,4,"Bäck, Thomas",Thomas Bäck,True,paper,2024,dl,True
+P112,5,"Olhofer, Markus",Markus Olhofer,True,paper,2024,dl,True
+P112,6,"Jin, Yaochu",Yaochu Jin,True,paper,2024,dl,True
+P112,7,"Hammer, Barbara",Barbara Hammer,True,paper,2024,dl,True
+P113,1,"Bäck, Thomas",Thomas Bäck,True,edited proceedings,2025,,False
+P113,2,"van Stein, Niki",Niki van Stein,True,edited proceedings,2025,,False
+P113,3,"Wagner, Christian",Christian Wagner,True,edited proceedings,2025,,False
+P113,4,"Garibaldi, Jonathan M",Jonathan M. Garibaldi,True,edited proceedings,2025,,False
+P113,5,"Marcelloni, Francesco",Francesco Marcelloni,True,edited proceedings,2025,,False
+P113,6,"Lam, Hak-Keung",Hak-Keung Lam,True,edited proceedings,2025,,False
+P113,7,"Cottrell, Marie",Marie Cottrell,True,edited proceedings,2025,,False
+P113,8,"Doctor, Faiyaz",Faiyaz Doctor,True,edited proceedings,2025,,False
+P113,9,"Filipe, Joaquim",Joaquim Filipe,True,edited proceedings,2025,,False
+P113,10,"Warwick, Kevin",Kevin Warwick,True,edited proceedings,2025,,False
+P114,1,"Chen, Xi",Xi Chen,True,paper,2026,xai;llm,True
+P114,2,"Plaat, Aske",Aske Plaat,True,paper,2026,xai;llm,True
+P114,3,"van Stein, Niki",Niki van Stein,True,paper,2026,xai;llm,True
+P115,1,"Kononova, Anna V",Anna V. Kononova,True,paper,2025,bench,True
+P115,2,"van Stein, Niki",Niki van Stein,True,paper,2025,bench,True
+P116,1,"Stein, N van",Niki van Stein,True,paper,2025,bench,True
+P117,1,"Xing, Peiwen",Peiwen Xing,True,paper,2025,llm,True
+P117,2,"Plaat, Aske",Aske Plaat,True,paper,2025,llm,True
+P117,3,"van Stein, Niki",Niki van Stein,True,paper,2025,llm,True
+P118,1,"Ferreira Correia, L",Lucas Correia,True,paper,2025,industry;dl,True
+P118,2,"Goos, JC",JC Goos,True,paper,2025,industry;dl,True
+P118,3,"Klein, P",P Klein,True,paper,2025,industry;dl,True
+P118,4,"Bäck, THW",Thomas Bäck,True,paper,2025,industry;dl,True
+P118,5,"Kononova, AV",Anna V. Kononova,True,paper,2025,industry;dl,True
+P118,6,"Stein, N van",Niki van Stein,True,paper,2025,industry;dl,True
+P119,1,"Preintner, Tobias",Tobias Preintner,True,paper,2025,eng,True
+P119,2,"Yuan, Weixuan",Weixuan Yuan,True,paper,2025,eng,True
+P119,3,"König, Adrian",Adrian König,True,paper,2025,eng,True
+P119,4,"Bäck, Thomas",Thomas Bäck,True,paper,2025,eng,True
+P119,5,"Raponi, Elena",Elena Raponi,True,paper,2025,eng,True
+P119,6,"Van Stein, Niki",Niki van Stein,True,paper,2025,eng,True
+P120,1,"Li, Zhong",Zhong Li,True,paper,2026,xai;industry;dl,True
+P120,2,"Huang, Qi",Qi Huang,True,paper,2026,xai;industry;dl,True
+P120,3,"Zhu, Yuxuan",Yuxuan Zhu,True,paper,2026,xai;industry;dl,True
+P120,4,"Yang, Lincen",Lincen Yang,True,paper,2026,xai;industry;dl,True
+P120,5,"Mohammadi Amiri, Mohammad",Mohammad Mohammadi Amiri,True,paper,2026,xai;industry;dl,True
+P120,6,"van Stein, Niki",Niki van Stein,True,paper,2026,xai;industry;dl,True
+P120,7,"van Leeuwen, Matthijs",Matthijs van Leeuwen,True,paper,2026,xai;industry;dl,True
+P121,1,"Willemsen, Floris-Jan",Floris-Jan Willemsen,True,paper,2026,llm_aad,True
+P121,2,"van Stein, Niki",Niki van Stein,True,paper,2026,llm_aad,True
+P121,3,"van Werkhoven, Ben",Ben van Werkhoven,True,paper,2026,llm_aad,True
+P122,1,"Kitharidis, Sofoklis",Sofoklis Kitharidis,True,paper,2025,xai,True
+P122,2,"Veenman, Cor J",Cor Veenman,True,paper,2025,xai,True
+P122,3,"Bäck, Thomas",Thomas Bäck,True,paper,2025,xai,True
+P122,4,"van Stein, Niki",Niki van Stein,True,paper,2025,xai,True
+P123,1,"Huang, Qi",Qi Huang,False,paper,2025,industry,False
+P123,2,"Correia, Lucas",Lucas Correia,False,paper,2025,industry,False
+P123,3,"Bäck, Thomas",Thomas Bäck,False,paper,2025,industry,False
+P123,4,"Kononova, Anna",Anna V. Kononova,False,paper,2025,industry,False
+P123,5,"Stein, Niki Van",Niki van Stein,False,paper,2025,industry,False
+P123,6,"Wagner, Bernd G",Bernd Wagner,False,paper,2025,industry,False
+P124,1,"van Stein, Niki",Niki van Stein,True,paper,2026,llm_aad;xai,True
+P124,2,"Kononova, Anna V",Anna V. Kononova,True,paper,2026,llm_aad;xai,True
+P124,3,"Bäck, Thomas",Thomas Bäck,True,paper,2026,llm_aad;xai,True
+P125,1,"Kalnāre, Matīss",Matīss Kalnāre,True,paper,2025,xai;industry,True
+P125,2,"Kitharidis, Sofoklis",Sofoklis Kitharidis,True,paper,2025,xai;industry,True
+P125,3,"Bäck, Thomas",Thomas Bäck,True,paper,2025,xai;industry,True
+P125,4,"van Stein, Niki",Niki van Stein,True,paper,2025,xai;industry,True
+P126,1,"Winter, R de",Roy de Winter,False,thesis/report,2024,surrogate;eng,False
+P127,1,"Plaat, Aske",Aske Plaat,True,paper,2025,llm,True
+P127,2,"Wong, Annie",Annie Wong,True,paper,2025,llm,True
+P127,3,"Verberne, Suzan",Suzan Verberne,True,paper,2025,llm,True
+P127,4,"Broekens, Joost",Joost Broekens,True,paper,2025,llm,True
+P127,5,"Van Stein, Niki",Niki van Stein,True,paper,2025,llm,True
+P128,1,"Goodman, Erik",Erik Goodman,False,paper,2025,,False
+P129,1,"Cenikj, Gjorgjina",Gjorgjina Cenikj,True,paper,2026,bench,True
+P129,2,"Nikolikj, Ana",Ana Nikolikj,True,paper,2026,bench,True
+P129,3,"Petelin, Gašper",Gašper Petelin,True,paper,2026,bench,True
+P129,4,"Van Stein, Niki",Niki van Stein,True,paper,2026,bench,True
+P129,5,"Doerr, Carola",Carola Doerr,True,paper,2026,bench,True
+P129,6,"Eftimov, Tome",Tome Eftimov,True,paper,2026,bench,True
+P130,1,"Skvorc, Urban",Urban Škvorc,True,paper,2026,llm_aad,True
+P130,2,"van Stein, Niki",Niki van Stein,True,paper,2026,llm_aad,True
+P130,3,"Seiler, Moritz",Moritz Seiler,True,paper,2026,llm_aad,True
+P130,4,"Grimme, Britta",Britta Grimme,True,paper,2026,llm_aad,True
+P130,5,"Bäck, Thomas",Thomas Bäck,True,paper,2026,llm_aad,True
+P130,6,"Trautmann, Heike",Heike Trautmann,True,paper,2026,llm_aad,True
+P131,1,"Marcelloni, Francesco",Francesco Marcelloni,True,edited proceedings,2026,,False
+P131,2,"Madani, Kurosh",Kurosh Madani,True,edited proceedings,2026,,False
+P131,3,"van Stein, Niki",Niki van Stein,True,edited proceedings,2026,,False
+P131,4,"Filipe, Joaquim",Joaquim Filipe,True,edited proceedings,2026,,False
+P132,1,"van Stein, Niki",Niki van Stein,True,paper,2026,llm_aad;xai,True
+P132,2,"Kononova, Anna V",Anna V. Kononova,True,paper,2026,llm_aad;xai,True
+P132,3,"Kotthoff, Lars",Lars Kotthoff,True,paper,2026,llm_aad;xai,True
+P132,4,"Bäck, Thomas",Thomas Bäck,True,paper,2026,llm_aad;xai,True
+P133,1,"Antonov, Kirill",Kirill Antonov,True,paper,2026,eng,True
+P133,2,"Tukker, Teus",Teus Tukker,True,paper,2026,eng,True
+P133,3,"Botari, Tiago",Tiago Botari,True,paper,2026,eng,True
+P133,4,"Bäck, Thomas HW",Thomas Bäck,True,paper,2026,eng,True
+P133,5,"Kononova, Anna V",Anna V. Kononova,True,paper,2026,eng,True
+P133,6,"van Stein, Niki",Niki van Stein,True,paper,2026,eng,True
+P134,1,"Westra, Jelle",Jelle Westra,True,paper,2026,eng,True
+P134,2,"Rodriguez, Ivan Olarte",Ivan Olarte Rodriguez,True,paper,2026,eng,True
+P134,3,"van Stein, Niki",Niki van Stein,True,paper,2026,eng,True
+P134,4,"Bäck, Thomas",Thomas Bäck,True,paper,2026,eng,True
+P134,5,"Raponi, Elena",Elena Raponi,True,paper,2026,eng,True
+P135,1,"Yin, Haoran",Haoran Yin,True,paper,2026,llm_aad;bench,True
+P135,2,"Pan, Shuaiqun",Shuaiqun Pan,True,paper,2026,llm_aad;bench,True
+P135,3,"Wei, Zhao",Zhao Wei,True,paper,2026,llm_aad;bench,True
+P135,4,"Wong, Jian Cheng",Jian Cheng Wong,True,paper,2026,llm_aad;bench,True
+P135,5,"Ong, Yew-Soon",Yew-Soon Ong,True,paper,2026,llm_aad;bench,True
+P135,6,"Kononova, Anna",Anna V. Kononova,True,paper,2026,llm_aad;bench,True
+P135,7,"Bäck, Thomas",Thomas Bäck,True,paper,2026,llm_aad;bench,True
+P135,8,"Stein, Niki",Niki van Stein,True,paper,2026,llm_aad;bench,True
+P136,1,"Kudela, Jakub",Jakub Kudela,True,paper,2026,bench;surrogate,True
+P136,2,"van Stein, Niki",Niki van Stein,True,paper,2026,bench;surrogate,True
+P136,3,"Bäck, Thomas",Thomas Bäck,True,paper,2026,bench;surrogate,True
+P136,4,"Kononova, Anna",Anna V. Kononova,True,paper,2026,bench;surrogate,True
+P137,1,"Wong, Annie",Annie Wong,True,paper,2025,llm,True
+P137,2,"Bäck, Thomas",Thomas Bäck,True,paper,2025,llm,True
+P137,3,"Plaat, Aske",Aske Plaat,True,paper,2025,llm,True
+P137,4,"van Stein, Niki",Niki van Stein,True,paper,2025,llm,True
+P137,5,"Kononova, Anna V",Anna V. Kononova,True,paper,2025,llm,True
+P138,1,"Da Ros, Francesca",Francesca Da Ros,True,paper,2026,bench,True
+P138,2,"Začiragić, Tarik",Tarik Začiragić,True,paper,2026,bench,True
+P138,3,"Plaat, Aske",Aske Plaat,True,paper,2026,bench,True
+P138,4,"Bäck, Thomas",Thomas Bäck,True,paper,2026,bench,True
+P138,5,"van Stein, Niki",Niki van Stein,True,paper,2026,bench,True
+P139,1,"Lamers, Christiaan",Christiaan Lamers,True,paper,2025,dl,True
+P139,2,"Belbachir, Ahmed Nabil",Ahmed Nabil Belbachir,True,paper,2025,dl,True
+P139,3,"Bäck, Thomas",Thomas Bäck,True,paper,2025,dl,True
+P139,4,"van Stein, Niki",Niki van Stein,True,paper,2025,dl,True
+P140,1,"Wong, Annie",Annie Wong,True,paper,2026,llm,True
+P140,2,"Plaat, Aske",Aske Plaat,True,paper,2026,llm,True
+P140,3,"Bäck, Thomas",Thomas Bäck,True,paper,2026,llm,True
+P140,4,"van Stein, Niki",Niki van Stein,True,paper,2026,llm,True
+P140,5,"Kononova, Anna V",Anna V. Kononova,True,paper,2026,llm,True
+P141,1,"Huang, Qi",Qi Huang,True,paper,2026,llm_aad,True
+P141,2,"Ye, Furong",Furong Ye,True,paper,2026,llm_aad,True
+P141,3,"Shahane, Ananta",Ananta Shahane,True,paper,2026,llm_aad,True
+P141,4,"Bäck, Thomas",Thomas Bäck,True,paper,2026,llm_aad,True
+P141,5,"van Stein, Niki",Niki van Stein,True,paper,2026,llm_aad,True
+P142,1,"Huang, Qi",Qi Huang,True,paper,2025,xai;industry,True
+P142,2,"Kitharidis, Sofoklis",Sofoklis Kitharidis,True,paper,2025,xai;industry,True
+P142,3,"Ye, Furong",Furong Ye,True,paper,2025,xai;industry,True
+P142,4,"Ottolini, Marius",Marius Ottolini,True,paper,2025,xai;industry,True
+P142,5,"Bäck, Thomas",Thomas Bäck,True,paper,2025,xai;industry,True
+P142,6,"van Stein, Niki",Niki van Stein,True,paper,2025,xai;industry,True
+P143,1,"Kalnāre, M",Matīss Kalnāre,False,paper,,xai;industry,False
+P143,2,"Kitharidis, S",Sofoklis Kitharidis,False,paper,,xai;industry,False
+P143,3,"Bäck, THW",Thomas Bäck,False,paper,,xai;industry,False
+P143,4,"Stein, N",Niki van Stein,False,paper,,xai;industry,False
+P144,1,"Yin, Haoran",Haoran Yin,True,paper,2024,bench,True
+P144,2,"Vermetten, DL",Diederick Vermetten,True,paper,2024,bench,True
+P144,3,"Ye, Furong",Furong Ye,True,paper,2024,bench,True
+P144,4,"Bäck, Thomas HW",Thomas Bäck,True,paper,2024,bench,True
+P144,5,"Kononova, Anna V",Anna V. Kononova,True,paper,2024,bench,True
+P144,6,"Stein, N van",Niki van Stein,True,paper,2024,bench,True
+P145,1,"Kitharidis, Sofoklis",Sofoklis Kitharidis,True,paper,2026,xai,True
+P145,2,"Schaap, Anthonie",Anthonie Schaap,True,paper,2026,xai,True
+P145,3,"Bäck, Thomas",Thomas Bäck,True,paper,2026,xai,True
+P145,4,"van Stein, Niki",Niki van Stein,True,paper,2026,xai,True
+P146,1,"Ye, Furong",Furong Ye,True,paper,2026,bench,True
+P146,2,"Neumann, Frank",Frank Neumann,True,paper,2026,bench,True
+P146,3,"Bäck, Thomas",Thomas Bäck,True,paper,2026,bench,True
+P146,4,"van Stein, Niki",Niki van Stein,True,paper,2026,bench,True
+P147,1,"Kononova, Anna V",Anna V. Kononova,True,paper,2026,bench,True
+P147,2,"van Stein, Niki",Niki van Stein,True,paper,2026,bench,True
+P147,3,"Mersmann, Olaf",Olaf Mersmann,True,paper,2026,bench,True
+P147,4,"Bäck, Thomas",Thomas Bäck,True,paper,2026,bench,True
+P147,5,"Bartz-Beielstein, Thomas",Thomas Bartz-Beielstein,True,paper,2026,bench,True
+P147,6,"Glasmachers, Tobias",Tobias Glasmachers,True,paper,2026,bench,True
+P147,7,"Hellwig, Michael",Michael Hellwig,True,paper,2026,bench,True
+P147,8,"Krey, Sebastian",Sebastian Krey,True,paper,2026,bench,True
+P147,9,"Kůdela, Jakub",Jakub Kudela,True,paper,2026,bench,True
+P147,10,"Naujoks, Boris",Boris Naujoks,True,paper,2026,bench,True
+P148,1,"Stein, N van",Niki van Stein,False,paper,2025,xai,False
+P148,2,"Kononova, AV",Anna V. Kononova,False,paper,2025,xai,False
+P149,1,"Internò, Christian",Christian Internò,True,paper,2026,dl,True
+P149,2,"Raponi, Elena",Elena Raponi,True,paper,2026,dl,True
+P149,3,"Olhofer, Markus",Markus Olhofer,True,paper,2026,dl,True
+P149,4,"Raza, Ali",Ali Raza,True,paper,2026,dl,True
+P149,5,"Bäck, Thomas",Thomas Bäck,True,paper,2026,dl,True
+P149,6,"Van Stein, Niki",Niki van Stein,True,paper,2026,dl,True
+P149,7,"Jin, Yaochu",Yaochu Jin,True,paper,2026,dl,True
+P149,8,"Hammer, Barbara",Barbara Hammer,True,paper,2026,dl,True
+P150,1,"Li, Zhong",Zhong Li,True,paper,2026,bench,True
+P150,2,"Huang, Qi",Qi Huang,True,paper,2026,bench,True
+P150,3,"Zhu, Yuxuan",Yuxuan Zhu,True,paper,2026,bench,True
+P150,4,"Amiri, Mohammad Mohammadi",Mohammad Mohammadi Amiri,True,paper,2026,bench,True
+P150,5,"van Stein, Niki",Niki van Stein,True,paper,2026,bench,True
+P150,6,"Bäck, Thomas",Thomas Bäck,True,paper,2026,bench,True
+P150,7,"van Leeuwen, Matthijs",Matthijs van Leeuwen,True,paper,2026,bench,True
+P150,8,"Wen, Zaiwen",Zaiwen Wen,True,paper,2026,bench,True
+P150,9,"Yang, Lincen",Lincen Yang,True,paper,2026,bench,True
+P151,1,"Chen, Po-Kai",Po-Kai Chen,True,paper,2026,llm,True
+P151,2,"van Stein, Niki",Niki van Stein,True,paper,2026,llm,True
+P151,3,"Plaat, Aske",Aske Plaat,True,paper,2026,llm,True
+P152,1,"Preintner, Tobias",Tobias Preintner,True,paper,2026,eng,True
+P152,2,"Deng, Yunfei",Yunfei Deng,True,paper,2026,eng,True
+P152,3,"Müller, Phillip",Phillip Müller,True,paper,2026,eng,True
+P152,4,"Illing, Sebastian",Sebastian Illing,True,paper,2026,eng,True
+P152,5,"König, Adrian",Adrian König,True,paper,2026,eng,True
+P152,6,"Bäck, Thomas",Thomas Bäck,True,paper,2026,eng,True
+P152,7,"Raponi, Elena",Elena Raponi,True,paper,2026,eng,True
+P152,8,"van Stein, Niki",Niki van Stein,True,paper,2026,eng,True
+P153,1,"Wagner, Bernd",Bernd Wagner,True,paper,2026,industry,True
+P153,2,"Kitharidis, Sofoklis",Sofoklis Kitharidis,True,paper,2026,industry,True
+P153,3,"Ye, Furong",Furong Ye,True,paper,2026,industry,True
+P153,4,"Bäck, Thomas",Thomas Bäck,True,paper,2026,industry,True
+P153,5,"van Stein, Niki",Niki van Stein,True,paper,2026,industry,True
+P154,1,"Laskaris, Georgios",Georgios Laskaris,True,paper,2026,llm_aad;surrogate,True
+P154,2,"Brasher, Reuben",Reuben Brasher,True,paper,2026,llm_aad;surrogate,True
+P154,3,"van Stein, Niki",Niki van Stein,True,paper,2026,llm_aad;surrogate,True
+P154,4,"Raponi, Elena",Elena Raponi,True,paper,2026,llm_aad;surrogate,True
+P154,5,"Bäck, Thomas",Thomas Bäck,True,paper,2026,llm_aad;surrogate,True
+P154,6,"Neukart, Florian",Florian Neukart,True,paper,2026,llm_aad;surrogate,True
+P155,1,"Simonides, Koen",Koen Simonides,False,thesis/report,2026,llm_aad,False
+P156,1,"Huang, Q",Qi Huang,True,paper,2025,xai;surrogate,True
+P156,2,"Kitharidis, S",Sofoklis Kitharidis,True,paper,2025,xai;surrogate,True
+P156,3,"Bäck, THW",Thomas Bäck,True,paper,2025,xai;surrogate,True
+P156,4,"Stein, N",Niki van Stein,True,paper,2025,xai;surrogate,True
+P157,1,"van Stein, Niki",Niki van Stein,True,edited proceedings,2026,,False
+P157,2,"Marcelloni, Francesco",Francesco Marcelloni,True,edited proceedings,2026,,False
+P157,3,"Madani, Kurosh",Kurosh Madani,True,edited proceedings,2026,,False
+P157,4,"Filipe, Joaquim",Joaquim Filipe,True,edited proceedings,2026,,False
+P158,1,"Li, Zhong",Zhong Li,True,paper,2025,dl,True
+P158,2,"Huang, Qi",Qi Huang,True,paper,2025,dl,True
+P158,3,"Yang, Lincen",Lincen Yang,True,paper,2025,dl,True
+P158,4,"Shi, Jiayang",Jiayang Shi,True,paper,2025,dl,True
+P158,5,"Yang, Zhao",Zhao Yang,True,paper,2025,dl,True
+P158,6,"van Stein, Niki",Niki van Stein,True,paper,2025,dl,True
+P158,7,"Bäck, Thomas",Thomas Bäck,True,paper,2025,dl,True
+P158,8,"van Leeuwen, Matthijs",Matthijs van Leeuwen,True,paper,2025,dl,True
+P159,1,"Huang, Qi",Qi Huang,True,paper,,llm_aad;bench,True
+P159,2,"Ye, Furong",Furong Ye,True,paper,,llm_aad;bench,True
+P159,3,"Bäck, Thomas",Thomas Bäck,True,paper,,llm_aad;bench,True
+P159,4,"van Stein, Niki",Niki van Stein,True,paper,,llm_aad;bench,True
+P160,1,"Chen, Johana",Johana Chen,True,paper,2026,llm_aad,True
+P160,2,"van Stein, Niki",Niki van Stein,True,paper,2026,llm_aad,True
+P160,3,"Cabri, Robert",Robert Cabri,True,paper,2026,llm_aad,True
+P160,4,"Bäck, Thomas",Thomas Bäck,True,paper,2026,llm_aad,True
+P160,5,"Kononova, Anna V",Anna V. Kononova,True,paper,2026,llm_aad,True
+P161,1,"Senkerik, Roman",Roman Senkerik,True,paper,2026,llm_aad;bench,True
+P161,2,"Stein, Niki van",Niki van Stein,True,paper,2026,llm_aad;bench,True
+P161,3,"Viktorin, Adam",Adam Viktorin,True,paper,2026,llm_aad;bench,True
+P161,4,"Pluhacek, Michal",Michal Pluháček,True,paper,2026,llm_aad;bench,True
+P161,5,"Back, Thomas",Thomas Bäck,True,paper,2026,llm_aad;bench,True
+P162,1,"Shahane, Ananta A",Ananta Shahane,True,paper,2026,llm_aad;bench,True
+P162,2,"Stein, N van",Niki van Stein,True,paper,2026,llm_aad;bench,True
+P163,1,"Kitharidis, Sofoklis",Sofoklis Kitharidis,True,paper,2026,llm_aad,True
+P163,2,"Veenman, Cor J",Cor Veenman,True,paper,2026,llm_aad,True
+P163,3,"van Rijn, Jan N",Jan N. van Rijn,True,paper,2026,llm_aad,True
+P163,4,"Bäck, Thomas",Thomas Bäck,True,paper,2026,llm_aad,True
+P163,5,"van Stein, Niki",Niki van Stein,True,paper,2026,llm_aad,True
+P164,1,"Chauhan, Dikshit",Dikshit Chauhan,True,paper,2027,llm_aad,True
+P164,2,"Dutta, Bapi",Bapi Dutta,True,paper,2027,llm_aad,True
+P164,3,"Bala, Indu",Indu Bala,True,paper,2027,llm_aad,True
+P164,4,"van Stein, Niki",Niki van Stein,True,paper,2027,llm_aad,True
+P164,5,"Bäck, Thomas",Thomas Bäck,True,paper,2027,llm_aad,True
+P164,6,"Yadav, Anupam",Anupam Yadav,True,paper,2027,llm_aad,True
+P165,1,"Mulakkayala, Sai Krishna Reddy",Sai Krishna Reddy Mulakkayala,True,paper,2026,llm,True
+P165,2,"van Stein, Niki",Niki van Stein,True,paper,2026,llm,True
+P165,3,"Plaat, Aske",Aske Plaat,True,paper,2026,llm,True
+P166,1,"Rossetti, Cristina",Cristina Rossetti,True,paper,2026,llm_aad,True
+P166,2,"Kononova, Anna V",Anna V. Kononova,True,paper,2026,llm_aad,True
+P166,3,"Bäck, Thomas",Thomas Bäck,True,paper,2026,llm_aad,True
+P166,4,"Liu, Fei",Fei Liu,True,paper,2026,llm_aad,True
+P166,5,"Van Stein, Niki",Niki van Stein,True,paper,2026,llm_aad,True
+P167,1,"Mulakkayala, Sai Krishna Reddy",Sai Krishna Reddy Mulakkayala,False,paper,,llm,False
+P167,2,"Plaat, Aske",Aske Plaat,False,paper,,llm,False
+P167,3,"van Stein, Niki",Niki van Stein,False,paper,,llm,False
+P168,1,"Baratov, Farrukh",Farrukh Baratov,True,paper,2026,llm,True
+P168,2,"van Stein, Niki",Niki van Stein,True,paper,2026,llm,True
+P168,3,"Verberne, Suzan",Suzan Verberne,True,paper,2026,llm,True
+P169,1,"Liang, MaoMao",MaoMao Liang,False,paper,2024,,False
+P169,2,"Shavazipour, Babooshka",Babooshka shavazipour,False,paper,2024,,False
+P169,3,"Saini, Bhupinder",Bhupinder Saini,False,paper,2024,,False
+P169,4,"Emmerich, Michael",Michael T.M. Emmerich,False,paper,2024,,False
+P169,5,"Miettinen, Kaisa",Kaisa Miettinen,False,paper,2024,,False
+P170,1,"van Duijn, Max",Max van Duijn,True,paper,2026,llm,True
+P170,2,"van der Meer, Michiel",Michiel T. van der Meer,True,paper,2026,llm,True
+P170,3,"Plaat, Aske",Aske Plaat,True,paper,2026,llm,True
+P170,4,"van Stein, Niki",Niki van Stein,True,paper,2026,llm,True
+P171,1,"Wagner, Bernd",Bernd Wagner,True,paper,2026,industry,True
+P171,2,"Huang, Qi",Qi Huang,True,paper,2026,industry,True
+P171,3,"Correia, Lucas",Lucas Correia,True,paper,2026,industry,True
+P171,4,"Bäck, Thomas",Thomas Bäck,True,paper,2026,industry,True
+P171,5,"Kononova, Anna V",Anna V. Kononova,True,paper,2026,industry,True
+P171,6,"Stein, Niki van",Niki van Stein,True,paper,2026,industry,True
+P172,1,"van Stein, Niki",Niki van Stein,False,paper,2024,llm_aad,False
+P172,2,"Kononova, Anna V",Anna V. Kononova,False,paper,2024,llm_aad,False
+P172,3,"Kotthoff, Lars",Lars Kotthoff,False,paper,2024,llm_aad,False
+P172,4,"Bäck, Thomas",Thomas Bäck,False,paper,2024,llm_aad,False
+P173,1,"Yang, Lincen",Lincen Yang,True,paper,2026,industry,True
+P173,2,"Huang, Qi",Qi Huang,True,paper,2026,industry,True
+P173,3,"van Stein, Niki",Niki van Stein,True,paper,2026,industry,True
+P173,4,"Bäck, Thomas",Thomas Bäck,True,paper,2026,industry,True
+P173,5,"van Leeuwen, Matthijs",Matthijs van Leeuwen,True,paper,2026,industry,True
+P173,6,"Li, Zhong",Zhong Li,True,paper,2026,industry,True
+P174,1,"Li, Zhong",Zhong Li,True,paper,2026,xai;industry;dl,True
+P174,2,"Huang, Qi",Qi Huang,True,paper,2026,xai;industry;dl,True
+P174,3,"Wang, Yuhang",Yuhang Wang,True,paper,2026,xai;industry;dl,True
+P174,4,"Cao, Yang",Yang Cao,True,paper,2026,xai;industry;dl,True
+P174,5,"Bäck, Thomas",Thomas Bäck,True,paper,2026,xai;industry;dl,True
+P174,6,"van Stein, Niki",Niki van Stein,True,paper,2026,xai;industry;dl,True
+P174,7,"van Leeuwen, Matthijs",Matthijs van Leeuwen,True,paper,2026,xai;industry;dl,True
+P174,8,"Yang, Lincen",Lincen Yang,True,paper,2026,xai;industry;dl,True
+P175,1,"Kůdela, J",Jakub Kudela,False,paper,2026,bench;surrogate,False
+P175,2,"Stein, N van",Niki van Stein,False,paper,2026,bench;surrogate,False
+P175,3,"Bäck, THW",Thomas Bäck,False,paper,2026,bench;surrogate,False
+P175,4,"Kononova, Anna V",Anna V. Kononova,False,paper,2026,bench;surrogate,False
+P176,1,"van Stein, Niki",Niki van Stein,True,paper,2026,llm_aad;bench,True
+P176,2,"Liu, Fei",Fei Liu,True,paper,2026,llm_aad;bench,True
+P176,3,"Bäck, Thomas HW",Thomas Bäck,True,paper,2026,llm_aad;bench,True
+P176,4,"Dang, Nguyen",Nguyen Dang,True,paper,2026,llm_aad;bench,True
+P176,5,"Da Ros, Francesca",Francesca Da Ros,True,paper,2026,llm_aad;bench,True
+P176,6,"Kononova, Anna V",Anna V. Kononova,True,paper,2026,llm_aad;bench,True
+P176,7,"Le, Phong",Phong Le,True,paper,2026,llm_aad;bench,True
+P176,8,"Polgreen, Elizabeth",Elizabeth Polgreen,True,paper,2026,llm_aad;bench,True
+P176,9,"Qu, Rong",Rong Qu,True,paper,2026,llm_aad;bench,True
+P176,10,"Seiler, Moritz",Moritz Seiler,True,paper,2026,llm_aad;bench,True
+P177,1,"Luo, Jiahuizi",Jiahuizi Luo,True,paper,2026,llm_aad;xai;industry,True
+P177,2,"Bäck, Thomas",Thomas Bäck,True,paper,2026,llm_aad;xai;industry,True
+P177,3,"van Stein, Niki",Niki van Stein,True,paper,2026,llm_aad;xai;industry,True
+P178,1,"Ye, Furong",Furong Ye,True,paper,2026,surrogate,True
+P178,2,"Wang, Jianqiang",Jianqiang Wang,True,paper,2026,surrogate,True
+P178,3,"Luo, Chuan",Chuan Luo,True,paper,2026,surrogate,True
+P178,4,"Chu, Yi",Yi Chu,True,paper,2026,surrogate,True
+P178,5,"Bäck, Thomas",Thomas Bäck,True,paper,2026,surrogate,True
+P178,6,"van Stein, Niki",Niki van Stein,True,paper,2026,surrogate,True

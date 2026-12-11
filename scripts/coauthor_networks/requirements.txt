@@ -1,0 +1,6 @@
+pandas
+numpy
+scipy
+matplotlib
+networkx
+adjustText>=1.0

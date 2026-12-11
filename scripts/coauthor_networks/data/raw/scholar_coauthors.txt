@@ -1,0 +1,594 @@
+Thomas Bäck
+Professor of Computer Science, Leiden University; Chief Scientist, NORCE Research Centre …
+Verified email at liacs.leidenuniv.nl
+Anna V Kononova
+Anna V Kononova
+LIACS, Leiden University
+Verified email at liacs.leidenuniv.nl
+Aske Plaat
+Aske Plaat
+Leiden University
+Verified email at liacs.leidenuniv.nl
+Diederick Vermetten
+Diederick Vermetten
+LIP6, Sorbonne University, CNRS
+Verified email at lip6.fr
+Roy de Winter
+Roy de Winter
+Assistant Professor of Algorithmic Ship Design
+Verified email at tudelft.nl
+Hao Wang
+Hao Wang
+Leiden University
+Verified email at liacs.leidenuniv.nl
+Elena Raponi
+Elena Raponi
+Leiden University (LIACS)
+Verified email at liacs.leidenuniv.nl
+Michael T.M. Emmerich (Prof. Dr. rer. nat.)
+Michael TM Emmerich (Prof. Dr. rer. nat.)
+Professor of Intelligent Computing, PostScriptum Fellow
+Verified email at jyu.fi
+Qi Huang
+Qi Huang
+Leiden University
+Verified email at liacs.leidenuniv.nl
+Annie Wong
+Annie Wong
+PhD Candidate, Leiden University
+Verified email at liacs.leidenuniv.nl
+Kirill Antonov
+Kirill Antonov
+PhD student, Leiden University
+Verified email at liacs.leidenuniv.nl
+Thiago Rios
+Thiago Rios
+Senior Scientist, Honda Research Institute Europe GmbH
+Verified email at honda-ri.de
+Bernhard Sendhoff
+Bernhard Sendhoff
+Honda Research Institute Europe
+Verified email at honda-ri.de
+Fabio Caraffini
+Fabio Caraffini
+Swansea University
+Verified email at swansea.ac.uk
+Matthijs van Leeuwen
+Matthijs van Leeuwen
+Professor of Explainable Machine Learning, Leiden University
+Verified email at liacs.leidenuniv.nl
+Sofoklis Kitharidis
+Sofoklis Kitharidis
+Verified email at liacs.leidenuniv.nl
+Furong Ye
+Furong Ye
+Postdoc, LIP6, Sorbonne University
+Verified email at lip6.fr
+Wojtek Kowalczyk
+Wojtek Kowalczyk
+Assistant Professor, LIACS, Leiden University
+Verified email at liacs.leidenuniv.nl
+Suzan Verberne
+Suzan Verberne
+Leiden Institute of Advanced Computer Science, Leiden University
+Verified email at liacs.leidenuniv.nl
+Max van Duijn
+Max van Duijn
+Assistant Professor, Leiden University
+Verified email at liacs.leidenuniv.nl
+Haoran Yin
+Haoran Yin
+Leiden University
+Verified email at liacs.leidenuniv.nl
+Joost Broekens
+Joost Broekens
+Associate Professor Affective Computing and Human Robot Interaction
+Verified email at liacs.leidenuniv.nl
+Patricia Wollstadt
+Patricia Wollstadt
+Honda Research Institute Europe GmbH
+Verified email at honda-ri.de
+Lincen Yang
+Lincen Yang
+Leiden University
+Verified email at liacs.leidenuniv.nl
+Zhong Li
+Zhong Li
+Leiden University, Great Bay University
+Verified email at liacs.leidenuniv.nl
+Peter van der Putten
+Peter van der Putten
+Assistant Professor, LIACS, Leiden University. Lead Scientist & Director AI Lab …
+Verified email at liacs.leidenuniv.nl
+Roman Kalkreuth
+Roman Kalkreuth
+Assistant Professor, Chair of Artificial Intelligence Methodology, RWTH Aachen University
+Verified email at rwth-aachen.de
+Mike Preuss
+Mike Preuss
+Universiteit Leiden
+Verified email at liacs.leidenuniv.nl
+Kees Joost Batenburg
+Kees Joost Batenburg
+Professor of Imaging and Visualization
+Verified email at liacs.leidenuniv.nl
+Ahmed Nabil Belbachir
+Ahmed Nabil Belbachir
+NORCE Norwegian Research Centre, Norway
+Verified email at norceresearch.no
+Leandro Minku
+Leandro Minku
+Associate Professor, University of Birmingham
+Verified email at bham.ac.uk
+Yaochu Jin, MAE, FIEEE, IEEE Frank Rosenblatt Awardee; A. v. Humboldt Professor
+Yaochu Jin, MAE, FIEEE, IEEE Frank Rosenblatt Awardee; A. v. Humboldt Professor
+Department of Artificial Intelligence, Westlake University, China
+Verified email at westlake.edu.cn
+Barbara Hammer
+Barbara Hammer
+Professor, Bielefeld University
+Verified email at techfak.uni-bielefeld.de
+Olhofer
+Olhofer
+Honda Research Institute Europe
+Verified email at honda-ri.de
+Bekir Özcan
+Bekir Özcan
+Generative AI engineer
+Verified email at stud.tu-darmstadt.de
+Lars Kotthoff
+Lars Kotthoff
+University of St Andrews
+Verified email at st-andrews.ac.uk
+Tiago Botari
+Tiago Botari
+ASML
+Verified email at asml.com
+Kalyanmoy Deb
+Kalyanmoy Deb
+Shelby Distinguished Professor, Computer Science, University of Alabama, Tuscaloosa, AL …
+Verified email at ua.edu
+Jacob de Nobel
+Jacob de Nobel
+PhD. Candidate, Leiden University
+Verified email at liacs.leidenuniv.nl
+Christian Internò
+Christian Internò
+Bielefeld University & WorldModelData
+Verified email at uni-bielefeld.de
+Jiayang Shi
+Jiayang Shi
+CWI, Leiden University
+Verified email at cwi.nl
+Roeland CHJ van Ham
+Roeland CHJ van Ham
+KeyGene NV & Delft Technical University
+Verified email at keygene.com
+Paris Giampouras
+Paris Giampouras
+Assistant Professor @ University of Warwick, Research Scientist @ FAIR, Meta AI
+Verified email at warwick.ac.uk
+Rene Vidal
+Rene Vidal
+Rachleff University Professor, University of Pennsylvania; Amazon Scholar; Chief Scientist …
+Verified email at seas.upenn.edu
+Quentin RENAU
+Quentin RENAU
+Edinburgh Napier University
+Verified email at napier.ac.uk
+Jakub Kudela
+Jakub Kudela
+Associate Professor, Brno University of Technology
+Verified email at vutbr.cz
+Yali Wang
+Yali Wang
+Leiden University
+Verified email at liacs.leidenuniv.nl
+Tobias Preintner
+Tobias Preintner
+BMW Group
+Verified email at bmw.de
+Jaume Bacardit
+Jaume Bacardit
+Professor of Artificial Intelligence, Newcastle University
+Verified email at newcastle.ac.uk
+Stefano Cagnoni
+Stefano Cagnoni
+University of Parma
+Verified email at ce.unipr.it
+Ting Hu
+Ting Hu
+Associate Professor, School of Computing, Queen's University, Canada
+Verified email at queensu.ca
+Alexander E.I. Brownlee
+Alexander EI Brownlee
+Associate Professor, University of Stirling, previously Loughborough, Robert Gordon
+Verified email at cs.stir.ac.uk
+John McCall
+John McCall
+Professor Emeritus, School of Computing Engineering and Technology, Robert Gordon …
+Verified email at rgu.ac.uk
+Martin Fyvie
+Martin Fyvie
+Robert Gordon University
+Verified email at rgu.ac.uk
+Giovanni Iacca
+Giovanni Iacca
+University of Trento
+Verified email at unitn.it
+Ryan Zhou
+Ryan Zhou
+Queen's University
+Verified email at queensu.ca
+David Walker
+David Walker
+Senior Lecturer in Computer Science, University of Exeter
+Verified email at exeter.ac.uk
+Kaifeng Yang
+Kaifeng Yang
+Associate Professor, Northwest A&F University
+Verified email at nwafu.edu.cn
+Dr Anupam Yadav
+Dr Anupam Yadav
+Ph.D. Mathematics, Associate Professor, NIT Jalandhar, India
+Verified email at nitj.ac.in
+Bapi Dutta
+Bapi Dutta
+National University of Singapore
+Verified email at nus.edu.sg
+Dikshit Chauhan (Ph.D.)
+Dikshit Chauhan (Ph.D.)
+Research Fellow @ National University of Singapore | Ph.D. @ NITJ | M.Sc (Maths) @ NITJ
+Verified email at nus.edu.sg
+Julian Blank
+Julian Blank
+Michigan State University, PhD
+Verified email at msu.edu
+Sarah L. Thomson
+Sarah L. Thomson
+Edinburgh Napier University
+Verified email at napier.ac.uk
+Gjorgjina Cenikj
+Gjorgjina Cenikj
+Young Researcher, Jožef Stefan Institute
+Verified email at ijs.si
+Carola Doerr
+Carola Doerr
+CNRS research director (DR) at Sorbonne Université, Paris, France
+Verified email at lip6.fr
+Gašper Petelin
+Gašper Petelin
+Verified email at ijs.si
+Tome Eftimov
+Tome Eftimov
+Computer Systems Department, Jožef Stefan Institute
+Verified email at ijs.si
+Asteris Apostolidis
+Asteris Apostolidis
+KLM Royal Dutch Airlines, Amsterdam University of Applied Sciences, Cranfield University
+Verified email at klm.com
+Marc Eric Vogt
+Marc Eric Vogt
+Dr.-Ing.
+Verified email at zwei.de
+Zhao Yang
+Zhao Yang
+VU Amsterdam
+Verified email at vu.nl
+Sander van Rijn
+Sander van Rijn
+Netherlands eScience Center
+Verified email at esciencecenter.nl
+Olaf Mersmann
+Olaf Mersmann
+Hochschule Bonn-Rhein-Sieg
+Verified email at p-value.net
+Leonard Papenmeier
+Leonard Papenmeier
+University of Münster
+Verified email at uni-muenster.de
+Dr. Michael Hellwig
+Dr. Michael Hellwig
+Vorarlberg University of Applied Sciences
+Verified email at fhv.at
+Thomas Bartz-Beielstein
+Thomas Bartz-Beielstein
+TH Koeln, Institute for Data Science, Engineering, and Analytics
+Verified email at th-koeln.de
+Boris Naujoks
+Boris Naujoks
+Cologne University of Applied Sciences
+Verified email at fh-koeln.de
+Daniela Zaharie
+Daniela Zaharie
+West University of Timisoara
+Verified email at e-uvt.ro
+Jeroen G. Rook
+Jeroen G. Rook
+Postdoctoral Researcher at Paderborn University
+Verified email at uni-paderborn.de
+Tobias Glasmachers
+Tobias Glasmachers
+Verified email at idsia.ch
+Lennart Schäpermeier
+Lennart Schäpermeier
+PostDoc @ University of Münster
+Verified email at uni-muenster.de
+Sebastian Krey
+Sebastian Krey
+GWDG
+Verified email at gwdg.de
+Joaquim B. L. Filipe
+Joaquim BL Filipe
+Professor of Informatics, Polytechnic Institute of Setubal
+Verified email at estsetubal.ips.pt
+Dr. Indu Bala
+Dr. Indu Bala
+Adelaide University
+Verified email at adelaide.edu.au
+Sneha Saha
+Sneha Saha
+Honda Research Institute
+Verified email at honda-ri.de
+Koen Ponse
+Koen Ponse
+PhD Candidate, Leiden University
+Verified email at liacs.leidenuniv.nl
+Francesca Da Ros
+Francesca Da Ros
+Research Fellow, CRO Aviano
+Verified email at cro.it
+Moritz Seiler
+Moritz Seiler
+PostDoc, Machine Learning and Optimisation, Paderborn University
+Verified email at uni-paderborn.de
+Urban Škvorc
+Urban Škvorc
+Researcher, Jožef Stefan Institute
+Verified email at ijs.si
+Gabriela Ochoa
+Gabriela Ochoa
+Professor of Computer Science, University of Stirling
+Verified email at cs.stir.ac.uk
+Zhiwei Yang
+Zhiwei Yang
+National University of Defence Tehnology
+Verified email at liacs.leidenuniv.nl
+Ana Nikolikj
+Ana Nikolikj
+Young researcher, Jozef Stefan Institute, Ljubljana, Slovenia
+Verified email at ijs.si
+Emma Hart
+Emma Hart
+Edinburgh Napier University
+Verified email at napier.ac.uk
+Tarik Začiragić
+Tarik Začiragić
+Leiden University
+Verified email at liacs.leidenuniv.nl
+Ivan Olarte Rodriguez
+Ivan Olarte Rodriguez
+Doktorand in Optimierung, LIACS
+Verified email at liacs.leidenuniv.nl
+Shadnan Azwad Khan
+Shadnan Azwad Khan
+Sorbonne University
+Verified email at etu.sorbonne-universite.fr
+Vidya Prasad
+Vidya Prasad
+ASML
+Verified email at tue.nl
+Miltiadis Kofinas
+Miltiadis Kofinas
+Postdoctoral researcher, Vrije Universiteit Amsterdam
+Verified email at vu.nl
+Osman Mutlu
+Osman Mutlu
+Wageningen University & Research
+Verified email at wur.nl
+E Mezzi
+E Mezzi
+VU Amsterdam
+Verified email at vu.nl
+Floris-Jan Willemsen
+Floris-Jan Willemsen
+PostDoc at Leiden University
+Verified email at liacs.leidenuniv.nl
+Ben van Werkhoven
+Ben van Werkhoven
+Leiden University
+Verified email at liacs.leidenuniv.nl
+Heike Trautmann
+Heike Trautmann
+Professor of Machine Learning and Optimisation, Paderborn University, Germany
+Verified email at uni-paderborn.de
+Inchul Choi
+Inchul Choi
+North Carolina State University
+Verified email at alumni.ncsu.edu
+Yingjie Fan
+Yingjie Fan
+Assistant Professor, Leiden University
+Verified email at liacs.leidenuniv.nl
+Francesco Marcelloni
+Francesco Marcelloni
+Professor of Data Mining and Machine Learning, University of Pisa, Circle U. Alliance
+Verified email at unipi.it
+Mitra Baratchi
+Mitra Baratchi
+Associate professor, Leiden University
+Verified email at liacs.leidenuniv.nl
+Thomas M. Moerland
+Thomas M. Moerland
+Assistant professor, Leiden Institute of Advanced Computer Science, Leiden University
+Verified email at liacs.leidenuniv.nl
+Jerome Loicq
+Jerome Loicq
+Faculty of Aerospace Engineering - TUDelft
+Verified email at tudelft.nl
+Günther Raidl
+Günther Raidl
+Professor, TU Wien
+Verified email at ac.tuwien.ac.at
+Nandini Bhattacharya
+Nandini Bhattacharya
+Delft University of Technology
+Verified email at tudelft.nl
+Johannes Algera
+Johannes Algera
+PhD candidate, Delft technical university
+Verified email at tudelft.nl
+Cor Veenman
+Cor Veenman
+TNO, Leiden University
+Verified email at liacs.leidenuniv.nl
+Fei Liu
+Fei Liu
+UZH & ETH Zurich
+Verified email at my.cityu.edu.hk
+Lucas Correia
+Lucas Correia
+PhD Student
+Verified email at liacs.leidenuniv.nl
+Wong Jian Cheng
+Wong Jian Cheng
+A*STAR Institute of Advanced Intelligence and Computing
+Verified email at a-star.edu.sg
+Zhao Wei
+Zhao Wei
+Scientist, Centre for Frontier AI Research (CFAR), A*STAR
+Verified email at a-star.edu.sg
+Shuaiqun (Daniel) Pan
+Shuaiqun (Daniel) Pan
+Agency for Science, Technology and Research (A*STAR) & Leiden University
+Verified email at liacs.leidenuniv.nl
+Babooshka shavazipour
+Babooshka shavazipour
+Multiobjective Optimization Group, Faculty of Information Technology, University of …
+Verified email at jyu.fi
+Bhupinder Saini
+Bhupinder Saini
+University of Jyvaskyla
+Verified email at jyu.fi
+Christian Wagner
+Christian Wagner
+University of Nottingham
+Verified email at nottingham.ac.uk
+Janusz Kacprzyk
+Janusz Kacprzyk
+Systems Research Institute, Polish Academy of Sciences
+Verified email at ibspan.waw.pl
+Kevin Warwick
+Kevin Warwick
+Emeritus Professor, Coventry University & University of Reading
+Verified email at coventry.ac.uk
+Jonathan M. Garibaldi
+Jonathan M. Garibaldi
+University of Nottingham
+Verified email at nottingham.ac.uk
+ALI RAZA
+ALI RAZA
+Honda Research Institute Europe
+Verified email at honda-ri.de
+Phillip Mueller
+Phillip Mueller
+University of Augsburg
+Verified email at uni-a.de
+Florian Neukart
+Florian Neukart
+Professor
+Verified email at umail.leidenuniv.nl
+Reuben Brasher
+Reuben Brasher
+Terra Quantum
+Verified email at terraquantum.swiss
+Yunfei Deng
+Yunfei Deng
+Verified email at tum.de
+Jan N. van Rijn
+Jan N. van Rijn
+Associate Professor, Leiden University
+Verified email at liacs.leidenuniv.nl
+Qingfu Zhang
+Qingfu Zhang
+Chair Professor, FIEEE, City University of Hong Kong
+Verified email at cityu.edu.hk
+Phong Le
+Phong Le
+School of Computer Science, University of St Andrews
+Verified email at st-andrews.ac.uk
+Nguyen Dang
+Nguyen Dang
+University of St Andrews
+Verified email at st-andrews.ac.uk
+Daan van den Berg
+Daan van den Berg
+Supervisor & Researcher @VU University
+Verified email at uva.nl
+Cees van Leeuwen
+Cees van Leeuwen
+Eugene J. Surowitz and Helen M. Teclaw Professor of Computational Neuroscience, CCNY …
+Verified email at kuleuven.be
+Frank Neumann
+Frank Neumann
+Optimisation and Logistics, School of Computer
+Verified email at adelaide.edu.au
+Adam Viktorin
+Adam Viktorin
+Tomas Bata University in Zlin
+Verified email at utb.cz
+Michal Pluháček
+Michal Pluháček
+AGH University of Krakow
+Verified email at agh.edu.pl
+Roman Senkerik
+Roman Senkerik
+Tomas Bata University in Zlin, Faculty of Applied Informatics
+Verified email at utb.cz
+Cristina Rossetti
+Cristina Rossetti
+National PhD student, Politecnico di Torino
+Verified email at polito.it
+Farrukh Baratov
+Farrukh Baratov
+Universiteit Leiden
+Verified email at liacs.leidenuniv.nl
+Michiel T. van der Meer
+Michiel T. van der Meer
+Postdoctoral Researcher, Leiden Instititute for Advanced Computer Science
+Verified email at liacs.leidenuniv.nl
+Yuhang Wang
+Yuhang Wang
+KU Leuven
+Verified email at kuleuven.be
+Yang Cao
+Yang Cao
+Great Bay University/SIGS@Tsinghua University
+Verified email at mail.tsinghua.edu.cn
+Chuan Luo
+Chuan Luo
+Beihang University, China
+Verified email at buaa.edu.cn
+Marios Kefalas
+Marios Kefalas
+PhD Leiden University
+Kaifeng Yang
+Kaifeng Yang
+Professor of Public Administration
+Verified email at ruc.edu.cn
+João Pedro Filipe
+João Pedro Filipe
+Department of Diagnostic and Interventional Neuroradiology, Centro Hospitalar …
+Verified email at chporto.min-saude.pt
+Jaume Reixach
+Jaume Reixach
+Postdoc, Chalmers tekniska högskola
+Verified email at chalmers.se
+Yew-Soon Ong
+Yew-Soon Ong
+Yidan Endowed Professor in Artificial Intelligence, FIEEE, FSNAE
+Verified email at ntu.edu.sg
+Georgios Laskaris
+Georgios Laskaris
+Deon Policy Institute
+Verified email at deonpolicy.org

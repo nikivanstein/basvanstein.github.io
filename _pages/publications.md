@@ -15,6 +15,8 @@ author_profile: true
 
 {% include base_path %}
 
+<p class="x-coauthors-link"><a href="{{ base_path }}/coauthors/">Explore my co-author networks →</a> who I write with, by research theme, and where in the world they work.</p>
+
 {% include featured-book.html %}
 
 {% for post in site.publications reversed %}
