@@ -10,7 +10,7 @@
   .chips { display: flex; flex-wrap: wrap; gap: 6px; }
   .chip.on { background: var(--on); border-color: var(--on); color: var(--on-fg); }
   .search input { border-radius: 999px; padding: 5px 14px; }
-  svg { display: block; width: 100%; height: min(calc(var(--vh, 1vh) * 78), 860px); min-height: 520px; cursor: grab; }
+  svg { display: block; width: 100%; height: calc(var(--vh, 1vh) * 78); min-height: 520px; cursor: grab; }
   svg:active { cursor: grabbing; }
   .hull { stroke-width: 1; stroke-dasharray: 4 3; vector-effect: non-scaling-stroke; }
   .edge { fill: none; stroke-linecap: round; vector-effect: non-scaling-stroke; transition: opacity .15s; }

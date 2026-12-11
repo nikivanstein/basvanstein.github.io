@@ -26,7 +26,8 @@
   }
   * { box-sizing: border-box; }
   body { margin: 0; background: var(--bg); color: var(--text); font: 14px/1.5 var(--sans); }
-  .wrap { max-width: 1200px; margin: 0 auto; padding: 24px 16px 8px; }
+  /* opened on its own ("Open full screen"): use the whole window width */
+  .wrap { max-width: none; margin: 0; padding: 20px 24px 12px; }
   h1 { font-size: 28px; font-weight: 600; letter-spacing: -.03em; color: var(--strong); margin: 0 0 6px; }
   .sub { color: var(--text2); margin: 0 0 14px; max-width: 900px; }
   .controls { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; margin-bottom: 10px; }
@@ -105,6 +106,7 @@ window.SITE = (function () {
   const THEME_DARK = ["#4D9BF0", "#F5874E", "#1FD1A8", "#F5B820", "#F291B8", "#2FB34A", "#8F78F0", "#F06566"];
   return {
     embed: !!host,
+    viewH: () => (host || window).innerHeight,
     theme: () => root.getAttribute("data-theme"),
     onTheme: f => subs.push(f),
     sector: (s, fallback) => SECTOR[root.getAttribute("data-theme")][s] || fallback,
