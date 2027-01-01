@@ -2,6 +2,8 @@
 title: "A survey of features used for representing black-box single-objective continuous optimization"
 collection: publications
 permalink: /publication/2026-02-01-A-survey-of-features-used-for-representing-black-box-single-objective-continuous-optimization
+redirect_from:
+- /publication/2024-06-10-A-Survey-of-Meta-features-Used-for-Automated-Selection-of-Algorithms-for-Black-box-Single-objective-Continuous-Optimization
 date: 2026-02-01
 venue: 'Swarm and Evolutionary Computation'
 citation: ' Gjorgjina Cenikj,  Ana Nikolikj,  Gašper Petelin,  Niki van Stein,  Carola Doerr,  Tome Eftimov, &quot;A survey of features used for representing black-box single-objective continuous optimization.&quot; Swarm and Evolutionary Computation, 2026.'
