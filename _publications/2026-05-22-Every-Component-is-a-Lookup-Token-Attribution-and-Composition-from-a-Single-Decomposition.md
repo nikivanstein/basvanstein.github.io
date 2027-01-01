@@ -1,10 +1,10 @@
 ---
-title: "Every Component is a Lookup: Token Attribution and Composition from a Single Decomposition"
+title: "Every Component Is a Lookup: One Linear Graph for Interaction, Composition and Attribution"
 collection: publications
 permalink: /publication/2026-05-22-Every-Component-is-a-Lookup-Token-Attribution-and-Composition-from-a-Single-Decomposition
 date: 2026-05-22
 venue: 'arXiv preprint arXiv:2605.23393'
-citation: ' Po-Kai Chen,  Aske Plaat,  Niki van Stein, &quot;Every Component is a Lookup: Token Attribution and Composition from a Single Decomposition.&quot; arXiv preprint arXiv:2605.23393, 2026.'
+citation: ' Po-Kai Chen,  Aske Plaat,  Niki van Stein, &quot;Every Component Is a Lookup: One Linear Graph for Interaction, Composition and Attribution.&quot; arXiv preprint arXiv:2605.23393, 2026.'
 authors:
 - Po-Kai Chen
 - Aske Plaat

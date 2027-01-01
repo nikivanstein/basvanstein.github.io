@@ -3,8 +3,8 @@ title: "MM-OptBench: A Solver-Grounded Benchmark for Multimodal Optimization Mod
 collection: publications
 permalink: /publication/2026-05-12-MM-OptBench-A-Solver-Grounded-Benchmark-for-Multimodal-Optimization-Modeling
 date: 2026-05-12
-venue: 'arXiv preprint arXiv:2605.12154'
-citation: ' Zhong Li,  Qi Huang,  Yuxuan Zhu,  Mohammad Mohammadi Amiri,  Niki van Stein,  Thomas Bäck,  Matthijs van Leeuwen,  Zaiwen Wen,  Lincen Yang, &quot;MM-OptBench: A Solver-Grounded Benchmark for Multimodal Optimization Modeling.&quot; arXiv preprint arXiv:2605.12154, 2026.'
+venue: 'Advances in Neural Information Processing Systems (NeurIPS 2026)'
+citation: ' Zhong Li,  Qi Huang,  Yuxuan Zhu,  Mohammad Mohammadi Amiri,  Niki van Stein,  Thomas Bäck,  Matthijs van Leeuwen,  Zaiwen Wen,  Lincen Yang, &quot;MM-OptBench: A Solver-Grounded Benchmark for Multimodal Optimization Modeling.&quot; Advances in Neural Information Processing Systems (NeurIPS 2026), 2026.'
 authors:
 - Zhong Li
 - Qi Huang
@@ -18,7 +18,7 @@ authors:
 paperurl: https://arxiv.org/abs/2605.12154
 arxiv: '2605.12154'
 pdf: https://arxiv.org/pdf/2605.12154
-venue_type: preprint
+venue_type: conference
 abstract: >-
   Optimization modeling translates real decision-making problems into mathematical optimization models
   and solver-executable implementations. Although language models are increasingly used to generate
